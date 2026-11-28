@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T23:50",
+ "generated_at": "2026-11-28T23:50",
  "modo": "paper",
  "diseno": {
   "modelo": "rotativo",
@@ -79,9 +79,9 @@
   "mes_senal": "2026-10",
   "fecha": "2026-11-01T15:10"
  },
- "equity": 1217.22,
+ "equity": 1213.16,
  "aportado": 1306.52,
- "pnl": -89.3,
+ "pnl": -93.36,
  "cash_espera": 0.0,
  "caja": 26.66,
  "semaforos": {
@@ -122,8 +122,8 @@
   "XLB": {
    "qty": 4.675250788150072,
    "cost": 256.57,
-   "px": 52.805,
-   "val": 246.88,
+   "px": 50.415,
+   "val": 235.7,
    "nombre": "Materiales EE.UU."
   }
  },
@@ -586,6 +586,11 @@
   {
    "d": "2026-11-27",
    "eq": 1217.22,
+   "aportado": 1306.52
+  },
+  {
+   "d": "2026-11-28",
+   "eq": 1213.16,
    "aportado": 1306.52
   }
  ],
