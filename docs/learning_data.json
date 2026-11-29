@@ -1,88 +1,88 @@
 {
- "generated": "2026-11-28T00:20:12Z",
+ "generated": "2026-11-29T00:20:12Z",
  "nota": "solo informativo; nada se aplica automaticamente",
  "metricas": {
   "todo": {
    "historico": {
-    "n": 150,
-    "win_rate": 26.0,
-    "pnl_total": -45.96,
-    "expectancy_usd": -0.306,
+    "n": 151,
+    "win_rate": 26.5,
+    "pnl_total": -45.8,
+    "expectancy_usd": -0.303,
     "expectancy_r": 0.01,
     "profit_factor": 0.86,
-    "payoff": 2.46,
+    "payoff": 2.4,
     "max_dd_usd": -99.53
    },
    "ult_20_trades": {
     "n": 20,
-    "win_rate": 30.0,
-    "pnl_total": -42.57,
-    "expectancy_usd": -2.128,
-    "expectancy_r": -0.37,
-    "profit_factor": 0.39,
-    "payoff": 0.92,
+    "win_rate": 35.0,
+    "pnl_total": -40.31,
+    "expectancy_usd": -2.015,
+    "expectancy_r": -0.33,
+    "profit_factor": 0.41,
+    "payoff": 0.76,
     "max_dd_usd": -56.48
    },
    "ult_30d": {
-    "n": 6,
-    "win_rate": 0.0,
-    "pnl_total": -34.68,
-    "expectancy_usd": -5.78,
-    "expectancy_r": -1.06,
-    "profit_factor": 0.0,
-    "payoff": null,
-    "max_dd_usd": -34.68
+    "n": 4,
+    "win_rate": 25.0,
+    "pnl_total": -16.88,
+    "expectancy_usd": -4.22,
+    "expectancy_r": -0.76,
+    "profit_factor": 0.01,
+    "payoff": 0.03,
+    "max_dd_usd": -17.04
    },
    "ult_90d": {
-    "n": 36,
-    "win_rate": 41.7,
-    "pnl_total": -13.85,
-    "expectancy_usd": -0.385,
-    "expectancy_r": 0.25,
+    "n": 37,
+    "win_rate": 43.2,
+    "pnl_total": -13.69,
+    "expectancy_usd": -0.37,
+    "expectancy_r": 0.24,
     "profit_factor": 0.88,
-    "payoff": 1.23,
+    "payoff": 1.16,
     "max_dd_usd": -56.48
    }
   },
   "ganesha": {
    "historico": {
-    "n": 142,
-    "win_rate": 26.1,
-    "pnl_total": -42.62,
-    "expectancy_usd": -0.3,
+    "n": 143,
+    "win_rate": 26.6,
+    "pnl_total": -42.46,
+    "expectancy_usd": -0.297,
     "expectancy_r": 0.01,
     "profit_factor": 0.87,
-    "payoff": 2.47,
+    "payoff": 2.41,
     "max_dd_usd": -93.19
    },
    "ult_20_trades": {
     "n": 20,
-    "win_rate": 30.0,
-    "pnl_total": -42.57,
-    "expectancy_usd": -2.128,
-    "expectancy_r": -0.37,
-    "profit_factor": 0.39,
-    "payoff": 0.92,
+    "win_rate": 35.0,
+    "pnl_total": -40.31,
+    "expectancy_usd": -2.015,
+    "expectancy_r": -0.33,
+    "profit_factor": 0.41,
+    "payoff": 0.76,
     "max_dd_usd": -56.48
    },
    "ult_30d": {
-    "n": 6,
-    "win_rate": 0.0,
-    "pnl_total": -34.68,
-    "expectancy_usd": -5.78,
-    "expectancy_r": -1.06,
-    "profit_factor": 0.0,
-    "payoff": null,
-    "max_dd_usd": -34.68
+    "n": 4,
+    "win_rate": 25.0,
+    "pnl_total": -16.88,
+    "expectancy_usd": -4.22,
+    "expectancy_r": -0.76,
+    "profit_factor": 0.01,
+    "payoff": 0.03,
+    "max_dd_usd": -17.04
    },
    "ult_90d": {
-    "n": 36,
-    "win_rate": 41.7,
-    "pnl_total": -13.85,
-    "expectancy_usd": -0.385,
-    "expectancy_r": 0.25,
+    "n": 37,
+    "win_rate": 43.2,
+    "pnl_total": -13.69,
+    "expectancy_usd": -0.37,
+    "expectancy_r": 0.24,
     "profit_factor": 0.88,
-    "payoff": 1.23,
+    "payoff": 1.16,
     "max_dd_usd": -56.48
    }
   },
@@ -117,57 +117,57 @@
  },
  "atribucion": [
   {
-   "n": 126,
-   "win_rate": 16.7,
-   "pnl_total": -195.84,
-   "expectancy_usd": -1.554,
-   "expectancy_r": -0.44,
+   "n": 127,
+   "win_rate": 17.3,
+   "pnl_total": -195.68,
+   "expectancy_usd": -1.541,
+   "expectancy_r": -0.43,
    "profit_factor": 0.4,
-   "payoff": 2.01,
+   "payoff": 1.92,
    "max_dd_usd": -203.29,
    "tag": "tp1_antes_del_stop=no"
   },
   {
-   "n": 125,
-   "win_rate": 22.4,
-   "pnl_total": -73.86,
-   "expectancy_usd": -0.591,
+   "n": 126,
+   "win_rate": 23.0,
+   "pnl_total": -73.7,
+   "expectancy_usd": -0.585,
    "expectancy_r": -0.14,
    "profit_factor": 0.76,
-   "payoff": 2.62,
+   "payoff": 2.53,
    "max_dd_usd": -91.44,
    "tag": "atr_bucket=atr>4%"
   },
   {
-   "n": 147,
-   "win_rate": 25.9,
-   "pnl_total": -46.09,
-   "expectancy_usd": -0.314,
+   "n": 148,
+   "win_rate": 26.4,
+   "pnl_total": -45.93,
+   "expectancy_usd": -0.31,
    "expectancy_r": 0.01,
    "profit_factor": 0.86,
-   "payoff": 2.47,
+   "payoff": 2.41,
    "max_dd_usd": -99.93,
    "tag": "regimen=neutral"
   },
   {
-   "n": 142,
-   "win_rate": 26.1,
-   "pnl_total": -42.62,
-   "expectancy_usd": -0.3,
+   "n": 143,
+   "win_rate": 26.6,
+   "pnl_total": -42.46,
+   "expectancy_usd": -0.297,
    "expectancy_r": 0.01,
    "profit_factor": 0.87,
-   "payoff": 2.47,
+   "payoff": 2.41,
    "max_dd_usd": -93.19,
    "tag": "strategy=ganesha"
   },
   {
-   "n": 142,
-   "win_rate": 26.1,
-   "pnl_total": -42.62,
-   "expectancy_usd": -0.3,
+   "n": 143,
+   "win_rate": 26.6,
+   "pnl_total": -42.46,
+   "expectancy_usd": -0.297,
    "expectancy_r": 0.01,
    "profit_factor": 0.87,
-   "payoff": 2.47,
+   "payoff": 2.41,
    "max_dd_usd": -93.19,
    "tag": "signal=breakout24h+vol"
   },
@@ -183,13 +183,13 @@
    "tag": "mode=PAPER"
   },
   {
-   "n": 124,
-   "win_rate": 24.2,
-   "pnl_total": -22.34,
-   "expectancy_usd": -0.18,
+   "n": 125,
+   "win_rate": 24.8,
+   "pnl_total": -22.18,
+   "expectancy_usd": -0.177,
    "expectancy_r": 0.04,
    "profit_factor": 0.91,
-   "payoff": 2.84,
+   "payoff": 2.75,
    "max_dd_usd": -99.53,
    "tag": "mode=LIVE"
   },
@@ -319,73 +319,71 @@
  "propuestas": [
   {
    "id": "ganesha_pf_bajo",
-   "texto": "Ganesha lleva 20 trades con profit factor 0.39 (<0.7). Considerar volver a PAPER hasta recalibrar.",
+   "texto": "Ganesha lleva 20 trades con profit factor 0.41 (<0.7). Considerar volver a PAPER hasta recalibrar.",
    "evidencia": {
     "n": 20,
-    "win_rate": 30.0,
-    "pnl_total": -42.57,
-    "expectancy_usd": -2.128,
-    "expectancy_r": -0.37,
-    "profit_factor": 0.39,
-    "payoff": 0.92,
+    "win_rate": 35.0,
+    "pnl_total": -40.31,
+    "expectancy_usd": -2.015,
+    "expectancy_r": -0.33,
+    "profit_factor": 0.41,
+    "payoff": 0.76,
     "max_dd_usd": -56.48
    }
   }
  ],
- "abiertas_ganesha": [
-  "PORTAL/USDT"
- ],
- "n_trades_consolidados": 150,
+ "abiertas_ganesha": [],
+ "n_trades_consolidados": 151,
  "fondo": {
-  "generated": "2026-11-28T00:20",
+  "generated": "2026-11-29T00:20",
   "modo": "paper",
   "desde": "2026-08-28",
-  "hasta": "2026-11-27",
-  "dias": 92,
+  "hasta": "2026-11-28",
+  "dias": 93,
   "min_dias_evidencia": 90,
   "estado": "medible",
-  "veredicto": "92 dias de muestra. El Fondo le gana a 3 de 4 controles (congelado, btc_100, btc_eth_5050).",
-  "equity": 1217.22,
+  "veredicto": "93 dias de muestra. El Fondo le gana a 3 de 4 controles (congelado, btc_100, btc_eth_5050).",
+  "equity": 1213.16,
   "aportado": 1306.52,
-  "pnl": -89.3,
-  "pnl_pct": -6.83,
+  "pnl": -93.36,
+  "pnl_pct": -7.15,
   "comparativa": {
    "fondo": {
-    "ret_pct": -6.78,
+    "ret_pct": -7.09,
     "max_dd_pct": -22.18,
-    "vol_anual_pct": 33.6,
-    "n": 92
+    "vol_anual_pct": 33.5,
+    "n": 93
    },
    "congelado": {
-    "ret_pct": -27.38,
+    "ret_pct": -27.87,
     "max_dd_pct": -36.57,
-    "vol_anual_pct": 41.6,
-    "n": 92
+    "vol_anual_pct": 41.4,
+    "n": 93
    },
    "btc_100": {
-    "ret_pct": -23.02,
+    "ret_pct": -23.73,
     "max_dd_pct": -31.94,
-    "vol_anual_pct": 39.3,
-    "n": 92
+    "vol_anual_pct": 39.1,
+    "n": 93
    },
    "btc_eth_5050": {
-    "ret_pct": -27.48,
+    "ret_pct": -28.15,
     "max_dd_pct": -36.79,
-    "vol_anual_pct": 43.4,
-    "n": 92
+    "vol_anual_pct": 43.2,
+    "n": 93
    },
    "spy_100": {
     "ret_pct": -5.33,
     "max_dd_pct": -11.46,
-    "vol_anual_pct": 19.8,
-    "n": 92
+    "vol_anual_pct": 19.6,
+    "n": 93
    }
   },
   "vs_controles_pp": {
-   "congelado": 20.6,
-   "btc_100": 16.24,
-   "btc_eth_5050": 20.7,
-   "spy_100": -1.45
+   "congelado": 20.78,
+   "btc_100": 16.64,
+   "btc_eth_5050": 21.06,
+   "spy_100": -1.76
   },
   "bloques": {
    "nucleo": {
@@ -590,7 +588,8 @@
     1179.24,
     1213.45,
     1215.71,
-    1217.22
+    1217.22,
+    1213.16
    ],
    "congelado": [
     1307.76,
@@ -684,7 +683,8 @@
     941.09,
     947.15,
     948.74,
-    949.73
+    949.73,
+    943.32
    ],
    "btc_100": [
     1305.68,
@@ -778,7 +778,8 @@
     1003.54,
     1014.04,
     1016.04,
-    1005.07
+    1005.07,
+    995.85
    ],
    "btc_eth_5050": [
     1305.68,
@@ -872,7 +873,8 @@
     950.78,
     959.38,
     959.63,
-    946.83
+    946.83,
+    938.19
    ],
    "spy_100": [
     1305.68,
@@ -966,6 +968,7 @@
     1219.86,
     1216.33,
     1216.33,
+    1236.05,
     1236.05
    ]
   },
@@ -1061,7 +1064,8 @@
    "2026-11-24",
    "2026-11-25",
    "2026-11-26",
-   "2026-11-27"
+   "2026-11-27",
+   "2026-11-28"
   ]
  }
 }
