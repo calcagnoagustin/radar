@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-28T00:15:05Z",
+ "generated_at": "2026-11-29T00:15:05Z",
  "errores": [],
  "faro": {
-  "dias": 58,
+  "dias": 59,
   "estado": "OFF",
   "equity": 949.17,
-  "btc_hold": 705.97,
+  "btc_hold": 699.5,
   "transiciones": 1,
   "positivos": 0,
   "desde": "2026-10-01",
@@ -25,10 +25,10 @@
    }
   ],
   "upside_capture": 40.2,
-  "downside_capture": 25.6,
-  "btc_en_periodos_off_pct": -25.92,
-  "dias_off": 34,
-  "vs_hold_pct": 34.45,
+  "downside_capture": 25.2,
+  "btc_en_periodos_off_pct": -26.6,
+  "dias_off": 35,
+  "vs_hold_pct": 35.69,
   "gate": "SIN_COBERTURA (1/6 meses, 1/3 transiciones)",
   "curva": [
    {
@@ -378,12 +378,18 @@
     "eq": 949.17,
     "btc": 705.97,
     "on": false
+   },
+   {
+    "d": "2026-11-28",
+    "eq": 949.17,
+    "btc": 699.5,
+    "on": false
    }
   ]
  },
  "rs": {
   "desde": "2026-10-11",
-  "dias": 48,
+  "dias": 49,
   "gate_on": false,
   "RS": {
    "equity": 569.27,
@@ -477,7 +483,7 @@
   },
   "selection_alpha_vs_BTC_pct": -40.81,
   "selection_alpha_vs_VOL_pct": -37.75,
-  "estado": "SIN_MUESTRA (48/90 dias, 11/25 cierres)",
+  "estado": "SIN_MUESTRA (49/90 dias, 11/25 cierres)",
   "curva": [
    {
     "d": "2026-10-11",
@@ -763,6 +769,12 @@
    },
    {
     "d": "2026-11-27",
+    "RS": 569.27,
+    "BTC": 961.71,
+    "VOL": 914.53
+   },
+   {
+    "d": "2026-11-28",
     "RS": 569.27,
     "BTC": 961.71,
     "VOL": 914.53
@@ -1078,33 +1090,33 @@
   ]
  },
  "positioning": {
-  "hoy_simbolos": 20,
-  "dias_logueados": 58,
+  "hoy_simbolos": 24,
+  "dias_logueados": 59,
   "objetivo_dias": 90,
   "btc": {
-   "d": "2026-11-28",
+   "d": "2026-11-29",
    "sym": "BTC/USDT",
    "funding_8h": [
-    5.026e-05,
-    1.156e-05,
-    8.319e-05
+    7.071e-05,
+    3.174e-05,
+    6.056e-05
    ],
-   "top_ls_ratio": 2.0564,
-   "global_ls_ratio": 3.0016,
-   "oi_usd": 5895366277.626659
+   "top_ls_ratio": 2.0286,
+   "global_ls_ratio": 3.0177,
+   "oi_usd": 5858480603.097086
   },
   "eth": {
-   "d": "2026-11-28",
+   "d": "2026-11-29",
    "sym": "ETH/USDT",
    "funding_8h": [
-    7.048e-05,
-    -4.22e-06,
-    7.514e-05
+    3.01e-05,
+    2.226e-05,
+    7.807e-05
    ],
-   "top_ls_ratio": 1.8489,
-   "global_ls_ratio": 2.5211,
-   "oi_usd": 3955741114.113032
+   "top_ls_ratio": 1.8325,
+   "global_ls_ratio": 2.6792,
+   "oi_usd": 3987729542.14062
   },
-  "estado": "LOGGER (58/90 dias)"
+  "estado": "LOGGER (59/90 dias)"
  }
 }
