@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-11-29T21:10",
- "cuenta_total_usd": 130.05,
+ "actualizado": "2026-11-30T21:10",
+ "cuenta_total_usd": 130.02,
  "reservado_colchon_usd": 0.0,
- "saldo_usd": 130.05,
+ "saldo_usd": 130.02,
  "composicion": [
   {
    "activo": "Inviu IBKR · SATL, YOLO",
@@ -14,14 +14,14 @@
   },
   {
    "activo": "Binance · USDT, WLD, ETH, BANK",
-   "usd": 29.74
+   "usd": 29.71
   },
   {
    "activo": "Wallet 2 · DAI, MATIC",
    "usd": 11.27
   }
  ],
- "pnl_historico_usd": -2814.03,
+ "pnl_historico_usd": -2814.06,
  "aportes_netos_usd": 2944.09,
  "desde": "2018-01-30",
  "aportes_por_anio": {
@@ -40,8 +40,8 @@
   "fecha": "2026-11-02",
   "total_usd": 89.94,
   "flujos_posteriores_usd": 0,
-  "pnl_desde_baseline_usd": 40.11,
-  "pnl_desde_baseline_pct": 44.6
+  "pnl_desde_baseline_usd": 40.08,
+  "pnl_desde_baseline_pct": 44.57
  },
  "historial": [
   {
@@ -390,6 +390,20 @@
     "BANK": 2.71,
     "ETH": 8.29,
     "WLD": 8.37,
+    "USDT (Earn)": 10.11,
+    "Wallet Uli · ETH, LPT, POL": 36.9,
+    "Wallet 2 · DAI, MATIC": 11.27,
+    "Inviu IBKR · SATL, YOLO": 52.14
+   }
+  },
+  {
+   "d": "2026-11-30",
+   "total": 130.02,
+   "pnl_bl": 40.08,
+   "comp": {
+    "BANK": 2.73,
+    "ETH": 8.22,
+    "WLD": 8.39,
     "USDT (Earn)": 10.11,
     "Wallet Uli · ETH, LPT, POL": 36.9,
     "Wallet 2 · DAI, MATIC": 11.27,
