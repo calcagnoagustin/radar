@@ -30,7 +30,7 @@
     '@media(max-width:560px){#pvBrand .pvName{font-size:19px}#pvBrand svg{width:38px;height:38px}#pvTabs button{padding:9px 12px;font-size:12.5px}}',
     /* vistas */
     'body[data-vista="portfolio"] .bot-bar[data-g="lab"],body[data-vista="portfolio"] .bot-bar.sub,body[data-vista="portfolio"] [data-grupo="lab"]{display:none!important}',
-    'body[data-vista="lab"] .bot-bar[data-g="total"],body[data-vista="lab"] .bot-bar[data-g="colchon"],body[data-vista="lab"] .bot-bar[data-g="retiro"],body[data-vista="lab"] .bot-bar[data-g="binance"],body[data-vista="lab"] [data-grupo="total"],body[data-vista="lab"] [data-grupo="colchon"],body[data-vista="lab"] [data-grupo="retiro"],body[data-vista="lab"] [data-grupo="binance"]{display:none!important}',
+    'body[data-vista="lab"] .bot-bar[data-g="total"],body[data-vista="lab"] .bot-bar[data-g="colchon"],body[data-vista="lab"] .bot-bar[data-g="retiro"],body[data-vista="lab"] .bot-bar[data-g="binance"],body[data-vista="lab"] .bot-bar[data-g="riesgo"],body[data-vista="lab"] [data-grupo="riesgo"],body[data-vista="lab"] [data-grupo="total"],body[data-vista="lab"] [data-grupo="colchon"],body[data-vista="lab"] [data-grupo="retiro"],body[data-vista="lab"] [data-grupo="binance"]{display:none!important}',
     'body[data-vista="lab"] .bot-bar[data-g="lab"]{margin-top:0!important;border-style:solid!important;background:var(--surface)!important;cursor:default;opacity:1!important}',
     'body[data-vista="lab"] .bot-bar[data-g="lab"]:before{display:none}',
     'body[data-vista="lab"] .bot-bar[data-g="lab"] .ch{display:none}',
