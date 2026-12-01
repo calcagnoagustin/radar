@@ -2,7 +2,7 @@
    1) Colchón (grande, lo más importante: lo que realmente tiene)  2) Retiro  3) Total  y después Fondo Uli y Otros.
    El "Subtotal líquido" se oculta. Mueve bloques enteros (barra + contenido), no toca desplegables.js. Cargar DESPUÉS de desplegables.js. */
 (function(){
-  var ORDEN=["colchon","retiro","total","uli","binance"];
+  var ORDEN=["colchon","retiro","riesgo","total","uli","binance"];   // 01/12/2026: Fondo de riesgo despues del Retiro
   var st=document.createElement("style");
   st.textContent=[
     '.bot-bar[data-g="liquido"],[data-grupo="liquido"]{display:none!important}',
