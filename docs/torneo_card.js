@@ -22,7 +22,7 @@
   h.innerHTML='<hr class="gan-sep"><div class="gan-head"><div class="brand"><h1>Radar - Torneo</h1><div class="sub">Acciones de Binance &middot; muchas reglas a la vez &middot; se queda lo que funciona</div></div>'+
     '<div style="display:flex;align-items:center;gap:14px"><span class="badge dry">PAPER</span><div class="pulse"><span class="dot"></span><span id="torFresh">&mdash;</span></div></div></div>'+
     '<span id="torneoBal" style="display:none"></span><span id="torneoPnl" style="display:none"></span>'+
-    '<div class="lab-grid">'+card("torResumen","C&oacute;mo va","desde el 01/12/2026")+card("torReglas","Reglas, de mejor a peor","mediana de todas las acciones")+card("torTop","Mejores bots","clasificaci&oacute;n &middot; sin confirmar")+'</div>';
+    '<div class="lab-grid">'+card("torResumen","C&oacute;mo va","desde el 01/12/2026")+card("torReglas","Reglas, de mejor a peor","mediana de todas las acciones")+card("torTop","Mejores bots","clasificaci&oacute;n &middot; sin confirmar")+card("torAp","Apalancados e inversos","grupo aparte &middot; solo paper")+'</div>';
   var foot=document.querySelector("footer");
   if(foot&&foot.parentNode) foot.parentNode.insertBefore(h,foot); else document.body.appendChild(h);
   var $=function(i){return document.getElementById(i)};
@@ -59,9 +59,19 @@
     $("torResumen").innerHTML=r;
     var t=(d.tabla||[]), n0=8;
     $("torReglas").innerHTML=t.slice(0,n0).map(fila).join("")+(t.length>n0?'<div id="torMasR" style="display:none">'+t.slice(n0).map(fila).join("")+'</div><div class="mas" id="torBtnR">ver las '+t.length+' reglas</div>':'')+
-      '<div class="hint">Noche: compra al cierre de Nueva York y vende en la apertura. Ruptura: entra cuando rompe m&aacute;ximos y sale con un stop que va subiendo. Salto: entra despu&eacute;s de una suba fuerte con volumen. Intrad&iacute;a: rompe el rango del arranque de la rueda. Encendido: adentro solo con la tendencia prendida. Rebote: compra despu&eacute;s de una ca&iacute;da fuerte. Sin apalancamiento: no entran ETFs 2x/3x ni inversos.</div>';
+      '<div class="hint">Noche: compra al cierre de Nueva York y vende en la apertura. Ruptura: entra cuando rompe m&aacute;ximos y sale con un stop que va subiendo. Salto: entra despu&eacute;s de una suba fuerte con volumen. Intrad&iacute;a: rompe el rango del arranque de la rueda. Encendido: adentro solo con la tendencia prendida. Rebote: compra despu&eacute;s de una ca&iacute;da fuerte. Los ETFs 2x/3x y los inversos van en un grupo aparte, abajo.</div>';
     var b=$("torBtnR"); if(b) b.onclick=function(){$("torMasR").style.display="block";b.style.display="none";};
     var top=(vivo&&d.top_vivo&&d.top_vivo.length)?d.top_vivo:(d.top||[]);
     $("torTop").innerHTML=top.slice(0,10).map(filaBot).join("")+'<div class="hint">'+(vivo?"Ordenados por resultado en vivo.":"Todav&iacute;a no hay ruedas en vivo: esta lista sale de la historia y sirve solo para saber a qui&eacute;n mirar.")+' Ninguno pasa a plata real sin confirmarse en vivo.</div>';
+    var ap=d.apalancados;
+    if(ap&&ap.tabla){
+      var a=ap.tabla, m0=5, vv=d.vivo_dias>0, ta=(vv&&ap.top_vivo&&ap.top_vivo.length)?ap.top_vivo:(ap.top||[]);
+      $("torAp").innerHTML=kv("Bots",ap.bots+" &middot; "+(ap.activos||[]).join(", "))+kv("Resultado promedio por bot",vv?("$"+ap.equity_promedio.toFixed(2)+" de $1.000"):"&mdash;")+
+        '<div class="hint" style="margin-bottom:6px">Tu regla es no apalancarse con plata real. Estos bots usan ETFs 2x/3x e inversos (apuestan a la baja) y corren <b>solo en paper</b>, para tener el dato. No entran en el promedio ni en el ranking de arriba.</div>'+
+        a.slice(0,m0).map(fila).join("")+(a.length>m0?'<div id="torMasA" style="display:none">'+a.slice(m0).map(fila).join("")+'</div><div class="mas" id="torBtnA">ver las '+a.length+' reglas</div>':'')+
+        (ta.length?'<div class="hint" style="margin-top:14px">Mejores bots del grupo:</div>'+ta.slice(0,5).map(filaBot).join(""):'')+
+        '<div class="hint">Baja: compra un inverso cuando el mercado se debilita. Dos caras: la acci&oacute;n con tendencia prendida, su inverso con tendencia apagada.</div>';
+      var ba=$("torBtnA"); if(ba) ba.onclick=function(){$("torMasA").style.display="block";ba.style.display="none";};
+    }
   }).catch(function(){ $("torFresh").innerHTML='<span class="err">torneo_data.json a&uacute;n no disponible</span>'; });
 })();
