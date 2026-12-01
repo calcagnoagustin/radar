@@ -1,0 +1,70 @@
+{
+ "actualizado": "2026-12-01",
+ "fuente": "Interactive Brokers, leído con el conector. Se actualiza cuando Agus y Claude hablan.",
+ "saldo_usd": 55.41,
+ "efectivo_usd": 27.44,
+ "en_camino_usd": 10.0,
+ "en_camino_nota": "prueba de envío del 01/12",
+ "aporte_mensual_usd": 50,
+ "fondeo": "se junta y se manda cada 3 o 4 meses",
+ "niveles": [
+  {
+   "k": "despegue",
+   "n": "En despegue",
+   "usd_mes": 30,
+   "d": "Crece rápido y todavía no tiene ganancias firmes. Puede multiplicar por 10. También puede caer 70% en el camino."
+  },
+  {
+   "k": "boleto",
+   "n": "Boleto",
+   "usd_mes": 20,
+   "d": "Empresa chica con tecnología sin probar. Puede multiplicar por 30 o más. Lo más probable es perder casi todo lo puesto."
+  }
+ ],
+ "reglas": [
+  "Si una posición multiplica por 5 (por 3 en los boletos), se vende solo lo que se puso en ella. Esa plata queda en la cuenta para otras compras.",
+  "El resto de esa posición no se toca.",
+  "Si una sola empresa pasa el 40% del fondo, se recorta un poco y se reinvierte.",
+  "Se vende todo únicamente si la razón por la que se compró dejó de ser cierta.",
+  "Nada sale de la cuenta."
+ ],
+ "posiciones": [],
+ "en_la_mira": [],
+ "herencia": [
+  {
+   "a": "SATL",
+   "n": "Satellogic · satélites",
+   "qty": 6,
+   "costo_usd": 42.54,
+   "vale_usd": 16.89
+  },
+  {
+   "a": "YOLO",
+   "n": "Fondo de cannabis",
+   "qty": 3.0407,
+   "costo_usd": 53.0,
+   "vale_usd": 7.15
+  },
+  {
+   "a": "TAN",
+   "n": "Fondo de energía solar",
+   "qty": 0.09,
+   "costo_usd": 6.48,
+   "vale_usd": 3.47
+  },
+  {
+   "a": "BIDU",
+   "n": "Baidu",
+   "qty": 0.007,
+   "costo_usd": 1.01,
+   "vale_usd": 0.46
+  }
+ ],
+ "herencia_nota": "Compras viejas, de antes del fondo. No cuentan en el marcador. SATL se revisa con la primera lista.",
+ "marcador": {
+  "puesto_usd": 0,
+  "vale_usd": 0,
+  "indice_usd": 0
+ },
+ "proxima": "La primera lista sale con la placa de diciembre."
+}
