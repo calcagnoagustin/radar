@@ -5,7 +5,7 @@
   var pct=function(n){return (n>=0?"+":"")+n.toFixed(2)+"%";};
   var cls=function(n){return n>0.0001?"up":(n<-0.0001?"down":"flat");};
   var bS=function(s){return s.replace("/","").toUpperCase();};
-  var SEM=null,GAN=null,FON=null,PES=null,CHI=null,RET=null,COL=null,BIN=null,PX={};
+  var SEM=null,GAN=null,FON=null,PES=null,CHI=null,RET=null,COL=null,BIN=null,RIE=null,PX={};
   var $=function(id){return document.getElementById(id);};
 
   // ---- Header TOTAL SISTEMA (arriba de todo) ----
@@ -58,9 +58,10 @@
     var r=RET||{}, c=COL||{}, bz=BIN||{};
     var re=(r.total_usd!=null)?r.total_usd:0, ce=c.saldo_usd||0, be=bz.saldo_usd||0;
     // El resultado historico de Binance (desde 2018) se muestra en su bloque y NO entra en la ganancia del Total.
-    var tot=re+ce+be, p=(r.gan_usd||0), base=tot-p;
+    var ri=(RIE&&RIE.saldo_usd)||0;   // 01/12/2026: Fondo de riesgo (Interactive Brokers) suma al Total
+    var tot=re+ce+be+ri, p=(r.gan_usd||0), base=tot-p;
     $("sysBal").textContent=fmt(tot);
-    $("sysSub").textContent="Colch\u00f3n "+fmt(ce)+" \u00b7 Retiro "+fmt(re)+" \u00b7 Binance "+(bz.saldo_usd!=null?fmt(be):"(pendiente)");
+    $("sysSub").textContent="Colch\u00f3n "+fmt(ce)+" \u00b7 Retiro "+fmt(re)+(ri?" \u00b7 Riesgo "+fmt(ri):"")+" \u00b7 Otros "+(bz.saldo_usd!=null?fmt(be):"(pendiente)");
     $("sysPct").innerHTML='<span class="'+cls(p)+'">'+fmt(p)+' <span style="font-size:.7em">('+pct(base>0?100*p/base:0)+')</span></span>';
     var u=$("sysUnreal"); if(u) u.innerHTML=fmt(ce)+' <span style="font-size:.75em;color:var(--faint)">colch\u00f3n</span>';
     var d=$("sysDep"); if(d) d.innerHTML=fmt(re)+' <span style="font-size:.75em;color:var(--faint)">retiro</span>';
@@ -75,6 +76,7 @@
     try{RET=await(await fetch("./retiro_data.json?ts="+Date.now())).json();}catch(e){}
     try{COL=await(await fetch("./colchon_data.json?ts="+Date.now())).json();}catch(e){}
     try{BIN=await(await fetch("./binance_data.json?ts="+Date.now())).json();}catch(e){BIN=null;}
+    try{RIE=await(await fetch("./riesgo_data.json?ts="+Date.now())).json();}catch(e){RIE=null;}
   }
   async function prices(){
     var ss=new Set();
