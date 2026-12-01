@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T23:50",
+ "generated_at": "2026-12-01T23:50",
  "modo": "paper",
  "diseno": {
   "modelo": "rotativo",
@@ -9,122 +9,122 @@
  "rotativo": {
   "ranking": [
    {
-    "sym": "XLE",
-    "score": 0.2863,
-    "mes": "2026-10"
-   },
-   {
     "sym": "XLV",
-    "score": 0.2048,
-    "mes": "2026-10"
+    "score": 0.1278,
+    "mes": "2026-11"
    },
    {
     "sym": "XLP",
-    "score": 0.1118,
-    "mes": "2026-10"
+    "score": 0.1167,
+    "mes": "2026-11"
    },
    {
-    "sym": "XLB",
-    "score": 0.1051,
-    "mes": "2026-10"
-   },
-   {
-    "sym": "EWY",
-    "score": 0.0931,
-    "mes": "2026-10"
-   },
-   {
-    "sym": "EWC",
-    "score": 0.0774,
-    "mes": "2026-10"
-   },
-   {
-    "sym": "SMH",
-    "score": 0.0749,
-    "mes": "2026-10"
-   },
-   {
-    "sym": "XLK",
-    "score": 0.0676,
-    "mes": "2026-10"
+    "sym": "XLE",
+    "score": 0.0908,
+    "mes": "2026-11"
    },
    {
     "sym": "XLF",
-    "score": 0.0605,
-    "mes": "2026-10"
+    "score": 0.0525,
+    "mes": "2026-11"
+   },
+   {
+    "sym": "XLB",
+    "score": 0.0497,
+    "mes": "2026-11"
+   },
+   {
+    "sym": "VNQ",
+    "score": 0.037,
+    "mes": "2026-11"
+   },
+   {
+    "sym": "XLY",
+    "score": 0.0227,
+    "mes": "2026-11"
    },
    {
     "sym": "EWU",
-    "score": 0.051,
-    "mes": "2026-10"
+    "score": 0.0206,
+    "mes": "2026-11"
    },
    {
-    "sym": "EWA",
-    "score": 0.051,
-    "mes": "2026-10"
+    "sym": "XLU",
+    "score": 0.0102,
+    "mes": "2026-11"
    },
    {
-    "sym": "SPY",
-    "score": 0.0455,
-    "mes": "2026-10"
+    "sym": "EWC",
+    "score": -0.0021,
+    "mes": "2026-11"
+   },
+   {
+    "sym": "EFA",
+    "score": -0.0064,
+    "mes": "2026-11"
+   },
+   {
+    "sym": "IWM",
+    "score": -0.0067,
+    "mes": "2026-11"
    }
   ],
   "objetivo": {
-   "XLE": 0.2,
    "XLV": 0.2,
    "XLP": 0.2,
-   "XLB": 0.2,
-   "EWY": 0.2
+   "XLE": 0.2,
+   "XLF": 0.2,
+   "XLB": 0.2
   },
-  "mes_senal": "2026-10",
-  "fecha": "2026-11-01T15:10"
+  "mes_senal": "2026-11",
+  "fecha": "2026-12-01T15:10"
  },
- "equity": 1220.88,
+ "equity": 1220.31,
  "aportado": 1306.52,
- "pnl": -85.64,
+ "pnl": -86.21,
  "cash_espera": 0.0,
- "caja": 26.66,
+ "caja": 9.0,
  "semaforos": {
-  "acciones": "sol",
-  "cripto": "sol",
-  "eval": "2026-11",
+  "acciones": "tormenta",
+  "cripto": "tormenta",
+  "eval": "2026-12",
   "informativo": true
  },
  "posiciones": {
   "XLE": {
    "qty": 3.50763262867378,
    "cost": 230.16,
-   "px": 61.985,
-   "val": 217.42,
+   "px": 63.08,
+   "val": 221.26,
    "nombre": "Energia EE.UU."
-  },
-  "EWY": {
-   "qty": 1.5635768688734841,
-   "cost": 277.11,
-   "px": 145.95,
-   "val": 228.2,
-   "nombre": "iShares MSCI South Korea ETF"
   },
   "XLV": {
    "qty": 1.3872359726814607,
    "cost": 256.57,
-   "px": 183.3,
-   "val": 254.28,
+   "px": 181.60000000000002,
+   "val": 251.92,
    "nombre": "Salud EE.UU."
   },
   "XLP": {
    "qty": 2.8687493649181275,
    "cost": 256.57,
-   "px": 87.655,
-   "val": 251.46,
+   "px": 90.765,
+   "val": 260.38,
    "nombre": "Consumo basico EE.UU."
   },
   "XLB": {
    "qty": 4.675250788150072,
    "cost": 256.57,
-   "px": 51.965,
-   "val": 242.95,
+   "px": 51.754999999999995,
+   "val": 241.97,
    "nombre": "Materiales EE.UU."
+  },
+  "XLF": {
+   "qty": 4.308121054061506,
+   "cost": 246.01,
+   "px": 56.83,
+   "val": 244.83,
+   "nombre": "Financieras EE.UU."
   }
  },
  "equity_hist": [
@@ -602,62 +602,14 @@
    "d": "2026-11-30",
    "eq": 1220.88,
    "aportado": 1306.52
+  },
+  {
+   "d": "2026-12-01",
+   "eq": 1220.31,
+   "aportado": 1306.52
   }
  ],
  "eventos": [
-  {
-   "type": "PAPER_BUY",
-   "sym": "LITEB/USDT",
-   "usd": 10.58,
-   "px": 1054.91,
-   "qty": 0.010015955845401405,
-   "ts": 1790867413.7144537,
-   "iso": "2026-10-01T15:10"
-  },
-  {
-   "type": "PAPER_BUY",
-   "sym": "DELLB/USDT",
-   "usd": 10.58,
-   "px": 524.68,
-   "qty": 0.02013785923014485,
-   "ts": 1790867413.9770937,
-   "iso": "2026-10-01T15:10"
-  },
-  {
-   "type": "MENSUAL_OK",
-   "equity": 1424.72,
-   "aportado": 1306.52,
-   "semaforos": {
-    "acciones": "sol",
-    "cripto": "sol",
-    "eval": "2026-10"
-   },
-   "top": [
-    "AXTI",
-    "SNDK",
-    "MU",
-    "LITE",
-    "DELL"
-   ],
-   "elegidos": [
-    "AXTIB/USDT",
-    "SNDKB/USDT",
-    "MUB/USDT",
-    "LITEB/USDT",
-    "DELLB/USDT"
-   ],
-   "ts": 1790867415.8153424,
-   "iso": "2026-10-01T15:10"
-  },
-  {
-   "type": "PAPER_SELL",
-   "sym": "ETH/USDT",
-   "usd": 186.18,
-   "px": 2492.66,
-   "qty": 0.07476581,
-   "ts": 1791557494.7015407,
-   "iso": "2026-10-09T14:51"
-  },
   {
    "type": "REDISENO",
    "nota": "09/10/2026 decision Agus: nucleo BTC20/QQQ25/SMH15/PAXG10 rebalanceable, sale ETH, caja 0, semaforos informativos. Backtest: _experimentos/bt_mix_nucleo.py",
@@ -1071,8 +1023,77 @@
    ],
    "ts": 1793545835.1773586,
    "iso": "2026-11-01T15:10"
+  },
+  {
+   "type": "PAPER_SELL",
+   "sym": "EWY",
+   "usd": 228.34,
+   "px": 146.11,
+   "qty": 1.5635768688734841,
+   "ts": 1796137835.7263808,
+   "iso": "2026-12-01T15:10"
+  },
+  {
+   "type": "PAPER_BUY",
+   "sym": "XLF",
+   "usd": 246.01,
+   "px": 57.075,
+   "qty": 4.308121054061506,
+   "ts": 1796137836.019907,
+   "iso": "2026-12-01T15:10"
+  },
+  {
+   "type": "REBALANCE",
+   "motivo": "mensual",
+   "equity": 1230.05,
+   "antes": {
+    "XLE": 220.89,
+    "EWY": 228.45,
+    "XLV": 253.23,
+    "XLP": 260.1,
+    "XLB": 240.71
+   },
+   "objetivo": {
+    "XLV": 246.01,
+    "XLP": 246.01,
+    "XLE": 246.01,
+    "XLF": 246.01,
+    "XLB": 246.01
+   },
+   "despues": {
+    "XLE": 220.89,
+    "XLV": 253.23,
+    "XLP": 260.1,
+    "XLB": 240.71,
+    "XLF": 245.89
+   },
+   "caja": 9.0,
+   "ts": 1796137836.0201018,
+   "iso": "2026-12-01T15:10"
+  },
+  {
+   "type": "MENSUAL_OK",
+   "modelo": "rotativo",
+   "equity": 1229.81,
+   "aportado": 1306.52,
+   "elegidos": [
+    "XLV",
+    "XLP",
+    "XLE",
+    "XLF",
+    "XLB"
+   ],
+   "top": [
+    "XLV",
+    "XLP",
+    "XLE",
+    "XLF",
+    "XLB"
+   ],
+   "ts": 1796137836.0220423,
+   "iso": "2026-12-01T15:10"
   }
  ],
- "proxima_rotacion": "1 dic",
+ "proxima_rotacion": "1 ene",
  "politica_pesos": "rotativo top-5 en partes iguales, rebalanceo mensual con banda +-20%; sol/tormenta solo informativo"
 }
