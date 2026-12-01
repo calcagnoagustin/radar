@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:15:05Z",
+ "generated_at": "2026-12-01T02:35:48Z",
  "errores": [],
  "faro": {
   "dias": 61,
@@ -495,7 +495,7 @@
   },
   "selection_alpha_vs_BTC_pct": -40.81,
   "selection_alpha_vs_VOL_pct": -37.75,
-  "estado": "SIN_MUESTRA (51/90 dias, 11/25 cierres)",
+  "estado": "CERRADO 01/12/2026: elegir alts no supero a BTC",
   "curva": [
    {
     "d": "2026-10-11",
@@ -1114,7 +1114,7 @@
   ]
  },
  "positioning": {
-  "hoy_simbolos": 20,
+  "hoy_simbolos": 19,
   "dias_logueados": 61,
   "objetivo_dias": 90,
   "btc": {
