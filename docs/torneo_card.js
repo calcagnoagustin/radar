@@ -28,7 +28,7 @@
   var $=function(i){return document.getElementById(i)};
   var pc=function(v,d){ if(v==null) return '<b>&mdash;</b>'; return '<b class="'+(v>0?"up":(v<0?"dn":""))+'">'+(v>0?"+":"")+v.toFixed(d==null?1:d)+'%</b>'; };
   var kv=function(k,v){return '<div class="kv"><span class="lbl">'+k+'</span><span>'+v+'</span></div>'};
-  var FAM={noche:"Noche",ruptura:"Ruptura",salto:"Salto",intradia:"Intrad&iacute;a",encendido:"Encendido"};
+  var FAM={noche:"Noche",ruptura:"Ruptura",salto:"Salto",intradia:"Intrad&iacute;a",encendido:"Encendido",baja:"Baja",rebote:"Rebote","dos caras":"Dos caras"};
   function fila(x){
     return '<div class="tr"><div class="tn"><small>'+(FAM[x.f]||x.f)+'</small><b>'+x.v+'</b></div><div class="tm">'+
       '<span>En vivo'+pc(x.vivo_ret,2)+'</span>'+
@@ -47,7 +47,7 @@
     $("torneoBal").textContent="$"+eq.toFixed(2);
     $("torneoPnl").textContent=(pn<0?"-":"")+"$"+Math.abs(pn).toFixed(2)+" ("+(pn>=0?"+":"")+(pn/10).toFixed(2)+"%)";
     var vivo=d.vivo_dias>0;
-    var r=kv("Bots corriendo",d.bots+" &middot; "+d.reglas+" reglas &times; "+d.activos+" acciones")+
+    var r=kv("Bots corriendo",d.bots+" &middot; "+d.reglas+" reglas, "+d.activos+" acciones")+
       kv("Ruedas en vivo",vivo?d.vivo_dias:"empieza con la rueda del 01/12")+
       kv("Resultado promedio por bot",vivo?("$"+eq.toFixed(2)+" de $1.000"):"&mdash;")+
       kv("Bots en positivo",vivo&&d.vivo_en_positivo!=null?d.vivo_en_positivo+"%":"&mdash;")+
@@ -59,7 +59,7 @@
     $("torResumen").innerHTML=r;
     var t=(d.tabla||[]), n0=8;
     $("torReglas").innerHTML=t.slice(0,n0).map(fila).join("")+(t.length>n0?'<div id="torMasR" style="display:none">'+t.slice(n0).map(fila).join("")+'</div><div class="mas" id="torBtnR">ver las '+t.length+' reglas</div>':'')+
-      '<div class="hint">Noche: compra al cierre de Nueva York y vende en la apertura. Ruptura: entra cuando rompe m&aacute;ximos y sale con un stop que va subiendo. Salto: entra despu&eacute;s de una suba fuerte con volumen. Intrad&iacute;a: rompe el rango del arranque de la rueda. Encendido: adentro solo con la tendencia prendida.</div>';
+      '<div class="hint">Noche: compra al cierre de Nueva York y vende en la apertura. Ruptura: entra cuando rompe m&aacute;ximos y sale con un stop que va subiendo. Salto: entra despu&eacute;s de una suba fuerte con volumen. Intrad&iacute;a: rompe el rango del arranque de la rueda. Encendido: adentro solo con la tendencia prendida. Rebote: compra despu&eacute;s de una ca&iacute;da fuerte. Baja: compra los inversos (ganan cuando el mercado cae) con el mercado apagado. Dos caras: la acci&oacute;n con tendencia prendida, su inverso con tendencia apagada.</div>';
     var b=$("torBtnR"); if(b) b.onclick=function(){$("torMasR").style.display="block";b.style.display="none";};
     var top=(vivo&&d.top_vivo&&d.top_vivo.length)?d.top_vivo:(d.top||[]);
     $("torTop").innerHTML=top.slice(0,10).map(filaBot).join("")+'<div class="hint">'+(vivo?"Ordenados por resultado en vivo.":"Todav&iacute;a no hay ruedas en vivo: esta lista sale de la historia y sirve solo para saber a qui&eacute;n mirar.")+' Ninguno pasa a plata real sin confirmarse en vivo.</div>';
