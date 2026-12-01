@@ -4,11 +4,12 @@
    Lo de Semillas 1.0 (cerrado) se oculta siempre. */
 (function(){
   var G={
-    total:  {n:"Total",             bal:["sysBal"],  pnl:["sysPct"], tag:"plata real \u00b7 Colch\u00f3n + Retiro + Otros"},
-    binance:{n:"Otros", bal:["binBal"],  pnl:["binPnl"], tag:"Binance \u00b7 ARQ \u00b7 wallet \u00b7 desde el 02/11/2026"},
+    total:  {n:"Total",             bal:["sysBal"],  pnl:["sysPct"], tag:"plata real \u00b7 Colch\u00f3n + Retiro + Riesgo + Otros"},
+    binance:{n:"Otros", bal:["binBal"],  pnl:["binPnl"], tag:"Binance \u00b7 wallets \u00b7 desde el 02/11/2026"},
     colchon:{n:"Colch\u00f3n",        bal:["colBal"],  pnl:[], tag:"emergencias \u00b7 real", sub:"ahorro de emergencia"},
     liquido:{n:"Subtotal l\u00edquido", bal:["liqBal"], pnl:[], tag:"Colch\u00f3n + Otros \u00b7 disponible ya", sub:"lo que se puede usar hoy"},
     uli:    {n:"Fondo Uli",         bal:["uliBal"],  pnl:[], tag:"de Uli \u00b7 ARQ \u00b7 SPY \u00b7 no suma a tu total", sub:"retiro de Uli a los 65"},
+    riesgo: {n:"Fondo de riesgo",   bal:["rieBal"],  pnl:[], tag:"real \u00b7 Interactive Brokers \u00b7 largo plazo", sub:"apuestas chicas a muchos a\u00f1os"},
     retiro: {n:"Fondo de Retiro",   bal:["retBal"],  pnl:["retPnl"], tag:"real \u00b7 Inviu \u00b7 a 20 a\u00f1os"},
     lab:    {n:"Laboratorio",       bal:["fBal","gBal","p2Bal","faroBal","rsBal","retlabBal","torneoBal"],
              pnl:["fPnl","gGen","p2Real","p2Unr","faroPnl","rsPnl","retlabPnl","torneoPnl"], tag:"simulaciones con plata ficticia \u00b7 no suman al total"}
@@ -23,8 +24,8 @@
     retlab:  {n:"Retiro Lab",     bal:["retlabBal"], pnl:["retlabPnl"], tag:"modelo a 20 a\u00f1os con tus mismos aportes \u00b7 compara, no opera"}
   };
   // Desde cuando corre cada cosa (pedido de Agus 11/10/2026): fecha de inicio en chiquito en cada barra
-  var DESDE={colchon:"2026-10-10",binance:"2018-01-30",retiro:"2021-06-01",fondo:"2026-08-28",ganesha:"2026-08-28",pescador:"2026-09-22",faro:"2026-10-01",rs:"2026-10-01",torneo:"2026-12-01",retlab:"2025-12-31"};
-  var NOTA_DESDE={binance:"cuenta",retiro:"cuenta",fondo:"paper \u00b7 rotativo desde 09/10",ganesha:"paper",pescador:"paper",faro:"paper",rs:"paper",torneo:"paper",retlab:"paper \u00b7 simulado desde",colchon:"seguimiento"};
+  var DESDE={riesgo:"2026-12-01",colchon:"2026-10-10",binance:"2018-01-30",retiro:"2021-06-01",fondo:"2026-08-28",ganesha:"2026-08-28",pescador:"2026-09-22",faro:"2026-10-01",rs:"2026-10-01",torneo:"2026-12-01",retlab:"2025-12-31"};
+  var NOTA_DESDE={riesgo:"arranque",binance:"cuenta",retiro:"cuenta",fondo:"paper \u00b7 rotativo desde 09/10",ganesha:"paper",pescador:"paper",faro:"paper",rs:"paper",torneo:"paper",retlab:"paper \u00b7 simulado desde",colchon:"seguimiento"};
   function antig(d){ var ms=Date.now()-new Date(d+"T12:00:00Z").getTime(), dd=Math.floor(ms/86400000);
     if(dd<1) return "hoy"; if(dd===1) return "1 d\u00eda"; if(dd<60) return dd+" d\u00edas"; var m=Math.floor(dd/30.44); if(m<24) return m+" meses"; var y=Math.floor(dd/365.25); return y+" a\u00f1os "+Math.floor((dd-y*365.25)/30.44)+" meses"; }
   function fe(d){ var p=d.split("-"); return p[2]+"/"+p[1]+"/"+p[0]; }
@@ -79,6 +80,7 @@
     if(el.tagName==="HEADER"||el.id==="fondoWrap") return "lab";
     if(el.id==="retiroSec") return "retiro";
     if(el.id==="uliSec") return "uli";
+    if(el.id==="riesgoSec") return "riesgo";
     if(el.tagName==="HR"&&el.classList.contains("gan-sep")) return "lab";
     if(el.id==="pescadorV2"||el.id==="pescadorChico"||el.id==="labV51Host"||el.classList.contains("labsec")) return "lab";
     if(el.tagName==="FOOTER"||el.tagName==="SCRIPT"||el.tagName==="STYLE") return null;
