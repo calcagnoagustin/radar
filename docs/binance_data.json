@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-01T21:10",
- "cuenta_total_usd": 78.27,
+ "actualizado": "2026-12-02T21:10",
+ "cuenta_total_usd": 78.0,
  "reservado_colchon_usd": 0.0,
- "saldo_usd": 78.27,
+ "saldo_usd": 78.0,
  "composicion": [
   {
    "activo": "Wallet Uli · ETH, LPT, POL",
@@ -10,14 +10,14 @@
   },
   {
    "activo": "Binance · USDT, WLD, ETH, BANK",
-   "usd": 30.1
+   "usd": 29.83
   },
   {
    "activo": "Wallet 2 · DAI, MATIC",
    "usd": 11.27
   }
  ],
- "pnl_historico_usd": -2865.81,
+ "pnl_historico_usd": -2866.09,
  "aportes_netos_usd": 2944.09,
  "desde": "2018-01-30",
  "aportes_por_anio": {
@@ -36,8 +36,8 @@
   "fecha": "2026-11-02",
   "total_usd": 101.21,
   "flujos_posteriores_usd": 0,
-  "pnl_desde_baseline_usd": -22.94,
-  "pnl_desde_baseline_pct": -22.66
+  "pnl_desde_baseline_usd": -23.21,
+  "pnl_desde_baseline_pct": -22.94
  },
  "historial": [
   {
@@ -414,6 +414,19 @@
     "BANK": 2.77,
     "ETH": 8.39,
     "WLD": 8.56,
+    "USDT (Earn)": 10.11,
+    "Wallet Uli · ETH, LPT, POL": 36.9,
+    "Wallet 2 · DAI, MATIC": 11.27
+   }
+  },
+  {
+   "d": "2026-12-02",
+   "total": 78.0,
+   "pnl_bl": -23.21,
+   "comp": {
+    "BANK": 2.63,
+    "ETH": 8.37,
+    "WLD": 8.44,
     "USDT (Earn)": 10.11,
     "Wallet Uli · ETH, LPT, POL": 36.9,
     "Wallet 2 · DAI, MATIC": 11.27
