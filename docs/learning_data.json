@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T00:20:27Z",
+ "generated": "2026-12-04T00:20:13Z",
  "nota": "solo informativo; nada se aplica automaticamente",
  "metricas": {
   "todo": {
@@ -335,55 +335,55 @@
  "abiertas_ganesha": [],
  "n_trades_consolidados": 151,
  "fondo": {
-  "generated": "2026-12-03T00:20",
+  "generated": "2026-12-04T00:20",
   "modo": "paper",
   "desde": "2026-08-28",
-  "hasta": "2026-12-02",
-  "dias": 97,
+  "hasta": "2026-12-03",
+  "dias": 98,
   "min_dias_evidencia": 90,
   "estado": "medible",
-  "veredicto": "97 dias de muestra. El Fondo le gana a 3 de 4 controles (congelado, btc_100, btc_eth_5050).",
-  "equity": 1217.91,
+  "veredicto": "98 dias de muestra. El Fondo le gana a 3 de 4 controles (congelado, btc_100, btc_eth_5050).",
+  "equity": 1239.55,
   "aportado": 1306.52,
-  "pnl": -88.61,
-  "pnl_pct": -6.78,
+  "pnl": -66.97,
+  "pnl_pct": -5.13,
   "comparativa": {
    "fondo": {
-    "ret_pct": -6.72,
+    "ret_pct": -5.06,
     "max_dd_pct": -22.18,
     "vol_anual_pct": 32.8,
-    "n": 97
+    "n": 98
    },
    "congelado": {
-    "ret_pct": -27.22,
-    "max_dd_pct": -36.57,
-    "vol_anual_pct": 40.7,
-    "n": 97
+    "ret_pct": -30.77,
+    "max_dd_pct": -37.96,
+    "vol_anual_pct": 41.5,
+    "n": 98
    },
    "btc_100": {
-    "ret_pct": -24.29,
-    "max_dd_pct": -31.96,
-    "vol_anual_pct": 38.4,
-    "n": 97
+    "ret_pct": -32.11,
+    "max_dd_pct": -38.98,
+    "vol_anual_pct": 42.9,
+    "n": 98
    },
    "btc_eth_5050": {
-    "ret_pct": -28.43,
-    "max_dd_pct": -36.79,
-    "vol_anual_pct": 42.4,
-    "n": 97
+    "ret_pct": -33.01,
+    "max_dd_pct": -40.43,
+    "vol_anual_pct": 43.8,
+    "n": 98
    },
    "spy_100": {
-    "ret_pct": -3.96,
+    "ret_pct": -3.92,
     "max_dd_pct": -11.46,
-    "vol_anual_pct": 19.4,
-    "n": 97
+    "vol_anual_pct": 19.3,
+    "n": 98
    }
   },
   "vs_controles_pp": {
-   "congelado": 20.5,
-   "btc_100": 17.57,
-   "btc_eth_5050": 21.71,
-   "spy_100": -2.76
+   "congelado": 25.71,
+   "btc_100": 27.05,
+   "btc_eth_5050": 27.95,
+   "spy_100": -1.14
   },
   "bloques": {
    "nucleo": {
@@ -589,7 +589,8 @@
     1213.16,
     1220.88,
     1220.31,
-    1217.91
+    1217.91,
+    1239.55
    ],
    "congelado": [
     1307.77,
@@ -688,7 +689,8 @@
     954.02,
     959.64,
     962.42,
-    951.79
+    951.79,
+    905.42
    ],
    "btc_100": [
     1305.68,
@@ -787,7 +789,8 @@
     1006.58,
     999.86,
     1001.26,
-    988.49
+    988.49,
+    886.49
    ],
    "btc_eth_5050": [
     1305.68,
@@ -886,7 +889,8 @@
     945.91,
     945.03,
     945.21,
-    934.45
+    934.45,
+    874.71
    ],
    "spy_100": [
     1305.68,
@@ -985,7 +989,8 @@
     1236.05,
     1243.85,
     1254.26,
-    1253.93
+    1253.93,
+    1254.48
    ]
   },
   "dias_lista": [
@@ -1085,7 +1090,8 @@
    "2026-11-29",
    "2026-11-30",
    "2026-12-01",
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-03"
   ]
  }
 }
