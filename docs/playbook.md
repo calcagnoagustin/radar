@@ -43,6 +43,9 @@ Cada entrada lleva fecha. Lo que está acá manda sobre lo que diga cualquier ar
 - 10/10/2026: Colchón: meta 6 meses de gastos (USD 23.400; gasto ~USD 3.900/mes). Separado de donde cobra (Mercado Pago) y de donde tiene deuda (Patagonia). Plan: ~70% broker FCI dólares, ~15% banco sin tarjeta, ~15% billetes. Sin Ledger.
 - 10/10/2026: Retiro: meta de libertad USD 1.115.000. Mediano (nombre a confirmar): apartados por objetivo — vacaciones anuales (~USD 5.000), cabaña para alquilar, ampliar la casa; horizonte 10 años.
 - Pendiente: qué hacer cuando la plata de Binance pase a ser el Fondo Abundancia en real.
+- 24/10/2026: Aumento del Colchón en USD 200, total actual USD 3.553.
+- 06/12/2026: Ingreso de USD 1.000 en billetes al Colchón (ahora USD 1.600 en casa, total Colchón USD 5.800).
+- 06/12/2026: Ingreso de USD 1.000 en billetes al Colchón (ahora USD 1.600 en casa, total Colchón USD 5.800).
 
 ## Ideas
 - Pata de acciones por convicción (ej. OpenAI en DCA cuando salga a bolsa).
@@ -52,3 +55,9 @@ Cada entrada lleva fecha. Lo que está acá manda sobre lo que diga cualquier ar
 
 ## Preguntas abiertas
 - ¿Cuándo pasa el Fondo Abundancia a real y con cuánto?
+
+## 20/10/2026 - Regla nueva del Retiro (decidida por Agus con backtest)
+- Compra fija mensual: 1 SPY + 1 QQQ + 1 GLD; 1 ACWI mes por medio (meses pares). FXI frenado.
+- Convicción: Google o Meta en vez de ARKK. Argentina y bonos: congelados (no vender, no sumar).
+- Rebalanceo una vez por año, el 2 de enero. Modelo de referencia (Laboratorio "Retiro Lab"): SPY 55 / QQQ 25 / GLD 10 / ACWI 10.
+- Al registrar una compra, anotar el aporte del día en retiro/historial.json (campo aporte) para que el resultado del año quede bien.
