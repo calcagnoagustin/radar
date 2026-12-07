@@ -1,32 +1,32 @@
 {
- "generated_at": "2026-12-04T21:05",
+ "generated_at": "2026-12-07T01:49",
  "fuente": "Inviu cuenta 88152, vista MEP (precio promedio convertido al dolar MEP del dia de cada operacion)",
- "tenencias_al": "2026-11-25",
+ "tenencias_al": "2026-12-06",
  "cuenta_desde": "2021-06",
  "mep": 1650.7,
  "meta_usd": 1115000,
- "total_usd": 2242.88,
+ "total_usd": 2243.33,
  "costo_usd": 2111.13,
- "gan_usd": 131.75,
- "total_ars": 3702216,
+ "gan_usd": 132.2,
+ "total_ars": 3702959,
  "cash_usd": 132.1,
  "clases": {
   "nucleo": {
    "nom": "Nucleo global (indices)",
-   "val_usd": 1461.32,
+   "val_usd": 1461.55,
    "peso": 0.6975,
    "objetivo": 0.72
   },
   "conviccion": {
    "nom": "Conviccion (empresas/tematicos)",
-   "val_usd": 205.63,
-   "peso": 0.0982,
+   "val_usd": 206.67,
+   "peso": 0.0986,
    "objetivo": 0.08
   },
   "argentina": {
    "nom": "Acciones argentinas",
-   "val_usd": 350.49,
-   "peso": 0.1673,
+   "val_usd": 349.62,
+   "peso": 0.1668,
    "objetivo": 0.08
   },
   "bonos": {
@@ -37,7 +37,7 @@
   },
   "oro": {
    "nom": "Oro",
-   "val_usd": 14.71,
+   "val_usd": 14.76,
    "peso": 0.007,
    "objetivo": 0.08
   },
@@ -54,100 +54,100 @@
    "nom": "S&P 500",
    "cls": "nucleo",
    "q": 85,
-   "ars": 21300.0,
-   "val_usd": 1096.84,
+   "ars": 21310.0,
+   "val_usd": 1097.36,
    "cost_usd": 913.54,
-   "gan_usd": 183.3
+   "gan_usd": 183.82
   },
   {
    "t": "YPFD",
    "nom": "YPF",
    "cls": "argentina",
    "q": 44,
-   "ars": 5820.0,
-   "val_usd": 155.14,
+   "ars": 5825.0,
+   "val_usd": 155.27,
    "cost_usd": 168.64,
-   "gan_usd": -13.5
+   "gan_usd": -13.37
   },
   {
    "t": "FXI",
    "nom": "China",
    "cls": "nucleo",
    "q": 22,
-   "ars": 10920.0,
-   "val_usd": 145.54,
+   "ars": 10850.0,
+   "val_usd": 144.61,
    "cost_usd": 166.13,
-   "gan_usd": -20.59
+   "gan_usd": -21.52
   },
   {
    "t": "BYMA",
    "nom": "BYMA",
    "cls": "argentina",
    "q": 740,
-   "ars": 220.0,
-   "val_usd": 98.63,
+   "ars": 218.25,
+   "val_usd": 97.84,
    "cost_usd": 130.31,
-   "gan_usd": -31.69
+   "gan_usd": -32.47
   },
   {
    "t": "ARKK",
    "nom": "ARK Innovation",
    "cls": "conviccion",
    "q": 12,
-   "ars": 12590.0,
-   "val_usd": 91.53,
+   "ars": 12580.0,
+   "val_usd": 91.45,
    "cost_usd": 82.65,
-   "gan_usd": 8.88
+   "gan_usd": 8.8
   },
   {
    "t": "EEM",
    "nom": "MSCI Emergentes",
    "cls": "nucleo",
    "q": 6,
-   "ars": 20690.0,
-   "val_usd": 75.21,
+   "ars": 20770.0,
+   "val_usd": 75.5,
    "cost_usd": 54.54,
-   "gan_usd": 20.67
+   "gan_usd": 20.96
   },
   {
    "t": "ACWI",
    "nom": "MSCI Mundo (ACWI)",
    "cls": "nucleo",
    "q": 12,
-   "ars": 10200.0,
-   "val_usd": 74.15,
+   "ars": 10240.0,
+   "val_usd": 74.44,
    "cost_usd": 71.08,
-   "gan_usd": 3.07
+   "gan_usd": 3.36
   },
   {
    "t": "QQQ",
    "nom": "Nasdaq 100 (QQQ)",
    "cls": "nucleo",
    "q": 2,
-   "ars": 57425.0,
-   "val_usd": 69.58,
+   "ars": 57475.0,
+   "val_usd": 69.64,
    "cost_usd": 65.68,
-   "gan_usd": 3.9
+   "gan_usd": 3.96
   },
   {
    "t": "TGNO4",
    "nom": "TGN",
    "cls": "argentina",
    "q": 34,
-   "ars": 2742.5,
-   "val_usd": 56.49,
+   "ars": 2730.0,
+   "val_usd": 56.23,
    "cost_usd": 73.98,
-   "gan_usd": -17.49
+   "gan_usd": -17.75
   },
   {
    "t": "NVDA",
    "nom": "NVIDIA",
    "cls": "conviccion",
    "q": 8,
-   "ars": 10080.0,
-   "val_usd": 48.85,
+   "ars": 10150.0,
+   "val_usd": 49.19,
    "cost_usd": 56.98,
-   "gan_usd": -8.13
+   "gan_usd": -7.79
   },
   {
    "t": "GD35",
@@ -164,20 +164,20 @@
    "nom": "Anthropic",
    "cls": "conviccion",
    "q": 4,
-   "ars": 14200.0,
-   "val_usd": 34.41,
+   "ars": 14480.0,
+   "val_usd": 35.09,
    "cost_usd": 22.88,
-   "gan_usd": 11.53
+   "gan_usd": 12.21
   },
   {
    "t": "TSLA",
    "nom": "Tesla",
    "cls": "conviccion",
    "q": 1,
-   "ars": 47820.0,
-   "val_usd": 28.97,
+   "ars": 47960.0,
+   "val_usd": 29.06,
    "cost_usd": 24.85,
-   "gan_usd": 4.12
+   "gan_usd": 4.21
   },
   {
    "t": "PAMP",
@@ -204,20 +204,20 @@
    "nom": "Oro (GLD)",
    "cls": "oro",
    "q": 2,
-   "ars": 12140.0,
-   "val_usd": 14.71,
+   "ars": 12180.0,
+   "val_usd": 14.76,
    "cost_usd": 13.63,
-   "gan_usd": 1.08
+   "gan_usd": 1.13
   },
   {
    "t": "CEPU",
    "nom": "Central Puerto",
    "cls": "argentina",
    "q": 10,
-   "ars": 1833.0,
-   "val_usd": 11.1,
+   "ars": 1839.0,
+   "val_usd": 11.14,
    "cost_usd": 14.66,
-   "gan_usd": -3.56
+   "gan_usd": -3.52
   },
   {
    "t": "AL35",
@@ -244,10 +244,10 @@
    "nom": "Agrometal",
    "cls": "argentina",
    "q": 200,
-   "ars": 23.05,
-   "val_usd": 2.79,
+   "ars": 23.1,
+   "val_usd": 2.8,
    "cost_usd": 10.22,
-   "gan_usd": -7.43
+   "gan_usd": -7.42
   },
   {
    "t": "AL30",
@@ -264,17 +264,17 @@
    "nom": "Amazon",
    "cls": "conviccion",
    "q": 1,
-   "ars": 3087.5,
-   "val_usd": 1.87,
+   "ars": 3095.0,
+   "val_usd": 1.88,
    "cost_usd": 1.64,
-   "gan_usd": 0.23
+   "gan_usd": 0.24
   },
   {
    "t": "VALO",
    "nom": "Banco de Valores",
    "cls": "argentina",
    "q": 4,
-   "ars": 519.5,
+   "ars": 519.0,
    "val_usd": 1.26,
    "cost_usd": 0.39,
    "gan_usd": 0.87
@@ -294,7 +294,7 @@
    "nom": "Aluar",
    "cls": "argentina",
    "q": 1,
-   "ars": 843.5,
+   "ars": 842.0,
    "val_usd": 0.51,
    "cost_usd": 0.85,
    "gan_usd": -0.34
@@ -308,38 +308,38 @@
    {
     "t": "SPY",
     "q": 1,
-    "ars": 21300
+    "ars": 21310
    },
    {
     "t": "QQQ",
     "q": 1,
-    "ars": 57425
+    "ars": 57475
    },
    {
     "t": "GLD",
     "q": 1,
-    "ars": 12140
+    "ars": 12180
    }
   ],
-  "resto_ars": 74200,
+  "resto_ars": 74100,
   "extra": [
    {
     "t": "GLD",
     "clase": "oro",
-    "ars": 48560,
+    "ars": 48720,
     "q": 4,
-    "precio_ars": 12140,
+    "precio_ars": 12180,
     "porque": "Oro: seguro de largo plazo contra crisis e inflacion en dolares; hoy 0%",
-    "tendencia_12m": -0.11
+    "tendencia_12m": -0.111
    },
    {
     "t": "SPY",
     "clase": "nucleo",
-    "ars": 21300,
+    "ars": 21310,
     "q": 1,
-    "precio_ars": 21300,
+    "precio_ars": 21310,
     "porque": "S&P 500: el corazon de la cartera",
-    "tendencia_12m": 0.228
+    "tendencia_12m": 0.231
    }
   ],
   "suficiente": [
@@ -352,8 +352,8 @@
   "anio": "2026",
   "inicio_usd": 1294.79,
   "aportes_usd": 781.63,
-  "resultado_usd": 166.46,
-  "rend_pct": 9.88,
+  "resultado_usd": 166.91,
+  "rend_pct": 9.9,
   "nota": "Rendimiento simple: resultado / (valor inicial + mitad de los aportes). Inviu (TWR) da 10,15% al 19/10.",
   "spy_ytd_pct": 7.6,
   "twr_inviu_pct": 10.15
@@ -1338,6 +1338,10 @@
   [
    "2026-12-04",
    2242.88
+  ],
+  [
+   "2026-12-07",
+   2243.33
   ]
  ],
  "mensual": [
@@ -1455,10 +1459,10 @@
    "mes": "dic 26",
    "ym": "2026-12",
    "inicio": 2240.31,
-   "fin": 2242.88,
+   "fin": 2243.33,
    "aporte": 0,
-   "resultado": 2.57,
-   "pct": 0.11,
+   "resultado": 3.02,
+   "pct": 0.13,
    "spy_pct": -0.66
   }
  ]
