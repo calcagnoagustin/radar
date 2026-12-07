@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-22",
+ "actualizado": "2026-12-06",
  "meta_usd": 23400,
  "meta_1_usd": 11700,
  "gasto_mensual_usd": 3900,
@@ -10,10 +10,10 @@
   },
   {
    "donde": "Billetes en casa",
-   "usd": 600.0
+   "usd": 1600.0
   }
  ],
  "pendiente": "Pasar los dólares de Mercado Pago a Nación y ARQ",
  "plan": "Nación (caja de ahorro USD, sin débitos) ~USD 3.200 · ARQ ~USD 1.000 (anticorralito) · billetes USD 600",
- "saldo_usd": 4800.0
+ "saldo_usd": 5800.0
 }
