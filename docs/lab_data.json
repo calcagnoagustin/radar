@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-08T00:15:02Z",
+ "generated_at": "2026-12-09T00:15:02Z",
  "errores": [],
  "faro": {
-  "dias": 68,
+  "dias": 69,
   "estado": "OFF",
   "equity": 949.17,
-  "btc_hold": 558.77,
+  "btc_hold": 557.59,
   "transiciones": 1,
   "positivos": 0,
   "desde": "2026-10-01",
@@ -26,9 +26,9 @@
   ],
   "upside_capture": 28.2,
   "downside_capture": 16.6,
-  "btc_en_periodos_off_pct": -41.37,
-  "dias_off": 44,
-  "vs_hold_pct": 69.87,
+  "btc_en_periodos_off_pct": -41.49,
+  "dias_off": 45,
+  "vs_hold_pct": 70.23,
   "gate": "SIN_COBERTURA (2/6 meses, 1/3 transiciones)",
   "curva": [
    {
@@ -437,6 +437,12 @@
     "d": "2026-12-07",
     "eq": 949.17,
     "btc": 558.77,
+    "on": false
+   },
+   {
+    "d": "2026-12-08",
+    "eq": 949.17,
+    "btc": 557.59,
     "on": false
    }
   ]
@@ -1156,33 +1162,33 @@
   ]
  },
  "positioning": {
-  "hoy_simbolos": 19,
-  "dias_logueados": 68,
+  "hoy_simbolos": 21,
+  "dias_logueados": 69,
   "objetivo_dias": 90,
   "btc": {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "sym": "BTC/USDT",
    "funding_8h": [
-    -9.068e-05,
-    -3.81e-05,
-    -4.16e-06
+    2.549e-05,
+    -4.2e-05,
+    1.1e-07
    ],
-   "top_ls_ratio": 1.5303,
-   "global_ls_ratio": 2.1319,
-   "oi_usd": 5319801599.385
+   "top_ls_ratio": 1.5823,
+   "global_ls_ratio": 2.1066,
+   "oi_usd": 5182933064.418975
   },
   "eth": {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "sym": "ETH/USDT",
    "funding_8h": [
-    -1.317e-05,
-    -3.71e-05,
-    -5.5e-06
+    -4.108e-05,
+    3.871e-05,
+    4.644e-05
    ],
-   "top_ls_ratio": 1.9132,
-   "global_ls_ratio": 1.8011,
-   "oi_usd": 3764238868.607818
+   "top_ls_ratio": 2.0286,
+   "global_ls_ratio": 1.9206,
+   "oi_usd": 3755828235.3209095
   },
-  "estado": "LOGGER (68/90 dias)"
+  "estado": "LOGGER (69/90 dias)"
  }
 }
