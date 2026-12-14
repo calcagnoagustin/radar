@@ -10,7 +10,8 @@
     if($("retiroSec")) return true;
     var w=document.createElement("div"); w.id="retiroSec";
     w.innerHTML=
-      '<div class="card" id="retRec" style="margin-bottom:18px;border-color:rgba(191,215,141,.55)"><div class="head"><span class="title" id="retRecT">Recomendaci&oacute;n del mes</span><span class="eyebrow">Fondo de Retiro &middot; a 20 a&ntilde;os</span></div><div class="body" id="retRecB"></div></div>'
+      '<div class="card" style="margin-bottom:18px;border-color:rgba(191,215,141,.55)"><div class="head"><span class="title">Compras del mes</span><span class="eyebrow">historial &middot; lo que se compr&oacute; en Inviu</span></div><div class="body" id="retComp"></div></div>'
+      +'<div class="card" id="retRec" style="margin-bottom:18px;border-color:rgba(191,215,141,.55)"><div class="head"><span class="title" id="retRecT">Recomendaci&oacute;n del mes</span><span class="eyebrow">Fondo de Retiro &middot; a 20 a&ntilde;os</span></div><div class="body" id="retRecB"></div></div>'
       +'<section class="hero" style="border-color:rgba(130,170,220,.4)"><div><div class="eyebrow">Balance (USD) &middot; Fondo de Retiro &middot; REAL (Inviu)</div>'
       +'<div class="pnl-val mono" id="retBal">&mdash;</div><div class="pnl-sub" id="retSub">cargando&hellip;</div></div>'
       +'<div class="hero-stats"><div class="stat"><div class="k">Ganancia (en d&oacute;lares MEP)</div><div class="v mono" id="retPnl" style="font-size:1.4em">&mdash;</div></div>'
@@ -20,7 +21,6 @@
       +'<div class="stat"><div class="k">Cuenta desde</div><div class="v mono" id="retDesde">&mdash;</div></div></div></section>'
       +'<div id="retMeta" style="margin:-6px 0 18px;padding:0 4px"></div>'
       +'<div class="card" style="margin-bottom:18px"><div class="head"><span class="title">Mes a mes</span><span class="eyebrow" id="retMesE">resultado sin contar aportes &middot; vs SPY</span></div><div class="body" id="retMes"></div></div>'
-      +'<div class="card" style="margin-bottom:18px"><div class="head"><span class="title">Compras del mes</span><span class="eyebrow">historial &middot; lo que se compr&oacute; en Inviu</span></div><div class="body" id="retComp"></div></div>'
       +'<div class="card" style="margin-bottom:18px"><div class="head"><span class="title">Distribuci&oacute;n vs objetivo</span><span class="eyebrow">a 20 a&ntilde;os</span></div><div class="body" id="retDist"></div></div>'
       +'<div class="card" style="margin-bottom:18px"><div class="head"><span class="title">Tenencias</span><span class="eyebrow" id="retN"></span></div><div class="body" id="retPos"></div></div>';
     // 10/10/2026: el Retiro va abajo de todo lo real (Colchon, Binance, subtotal liquido).
