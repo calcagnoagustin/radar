@@ -11,6 +11,7 @@
     var w=document.createElement("div"); w.id="retiroSec";
     w.innerHTML=
       '<div class="card" style="margin-bottom:18px;border-color:rgba(191,215,141,.55)"><div class="head"><span class="title">Compras del mes</span><span class="eyebrow">historial &middot; lo que se compr&oacute; en Inviu</span></div><div class="body" id="retComp"></div></div>'
+      +'<div class="card" style="margin-bottom:18px"><div class="head"><span class="title">En la mira para el Retiro</span><span class="eyebrow">energ&iacute;a y datacenters &middot; sin comprar todav&iacute;a</span></div><div class="body" id="retMira"></div></div>'
       +'<div class="card" id="retRec" style="margin-bottom:18px;border-color:rgba(191,215,141,.55)"><div class="head"><span class="title" id="retRecT">Recomendaci&oacute;n del mes</span><span class="eyebrow">Fondo de Retiro &middot; a 20 a&ntilde;os</span></div><div class="body" id="retRecB"></div></div>'
       +'<section class="hero" style="border-color:rgba(130,170,220,.4)"><div><div class="eyebrow">Balance (USD) &middot; Fondo de Retiro &middot; REAL (Inviu)</div>'
       +'<div class="pnl-val mono" id="retBal">&mdash;</div><div class="pnl-sub" id="retSub">cargando&hellip;</div></div>'
@@ -69,6 +70,11 @@
       else if(c.plan) b+='<div class="pos-meta"><span style="max-width:100%;line-height:1.5">Lista del mes: '+c.plan+'</span></div>';
       if(c.nota) b+='<div class="note" style="margin-top:6px">'+c.nota+'</div>';
       return b+'</div>'; }).join(''):'<div class="note">Todav&iacute;a no hay compras guardadas.</div>';
+    var mi=R.mira||{};
+    if($("retMira")) $("retMira").innerHTML=(mi.items||[]).map(function(i){
+      return '<div class="pos"><div class="pos-top"><div><span class="sym">'+i.t+'</span> <span style="font-size:11.5px;color:var(--faint);margin-left:6px">'+i.n+'</span></div><div class="pos-pnl mono">'+(i.precio_ars?fA(i.precio_ars)+' <span style="color:var(--faint);font-size:11px">c/u</span>':'')+'</div></div>'
+        +'<div class="pos-meta"><span style="max-width:100%;line-height:1.5">'+i.grupo+' &middot; '+i.d+(i.caida_12m!=null?' Peor ca&iacute;da del &uacute;ltimo a&ntilde;o: '+i.caida_12m+'%.':'')+'</span></div></div>';}).join('')
+      +(mi.nota?'<div class="note" style="margin-top:10px">'+mi.nota+'</div>':'');
     $("retCost").textContent=fU(R.costo_usd); $("retAp").textContent="USD "+rc.aporte_usd; $("retDesde").textContent=R.cuenta_desde;
     var cl=R.clases||{}, d="";
     ["nucleo","conviccion","argentina","bonos","oro"].forEach(function(k){var c=cl[k]; if(!c) return;
