@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T00:20:07Z",
+ "generated": "2026-12-14T00:20:07Z",
  "nota": "solo informativo; nada se aplica automaticamente",
  "metricas": {
   "todo": {
@@ -24,23 +24,23 @@
     "max_dd_usd": -56.48
    },
    "ult_30d": {
-    "n": 3,
-    "win_rate": 33.3,
-    "pnl_total": -12.65,
-    "expectancy_usd": -4.217,
-    "expectancy_r": -0.67,
-    "profit_factor": 0.01,
-    "payoff": 0.02,
-    "max_dd_usd": -12.81
+    "n": 2,
+    "win_rate": 50.0,
+    "pnl_total": -5.28,
+    "expectancy_usd": -2.64,
+    "expectancy_r": -0.51,
+    "profit_factor": 0.03,
+    "payoff": 0.03,
+    "max_dd_usd": -5.44
    },
    "ult_90d": {
-    "n": 30,
-    "win_rate": 40.0,
-    "pnl_total": -13.25,
-    "expectancy_usd": -0.442,
-    "expectancy_r": -0.01,
-    "profit_factor": 0.87,
-    "payoff": 1.31,
+    "n": 29,
+    "win_rate": 41.4,
+    "pnl_total": 0.61,
+    "expectancy_usd": 0.021,
+    "expectancy_r": 0.19,
+    "profit_factor": 1.01,
+    "payoff": 1.43,
     "max_dd_usd": -56.48
    }
   },
@@ -66,23 +66,23 @@
     "max_dd_usd": -56.48
    },
    "ult_30d": {
-    "n": 3,
-    "win_rate": 33.3,
-    "pnl_total": -12.65,
-    "expectancy_usd": -4.217,
-    "expectancy_r": -0.67,
-    "profit_factor": 0.01,
-    "payoff": 0.02,
-    "max_dd_usd": -12.81
+    "n": 2,
+    "win_rate": 50.0,
+    "pnl_total": -5.28,
+    "expectancy_usd": -2.64,
+    "expectancy_r": -0.51,
+    "profit_factor": 0.03,
+    "payoff": 0.03,
+    "max_dd_usd": -5.44
    },
    "ult_90d": {
-    "n": 30,
-    "win_rate": 40.0,
-    "pnl_total": -13.25,
-    "expectancy_usd": -0.442,
-    "expectancy_r": -0.01,
-    "profit_factor": 0.87,
-    "payoff": 1.31,
+    "n": 29,
+    "win_rate": 41.4,
+    "pnl_total": 0.61,
+    "expectancy_usd": 0.021,
+    "expectancy_r": 0.19,
+    "profit_factor": 1.01,
+    "payoff": 1.43,
     "max_dd_usd": -56.48
    }
   },
@@ -335,55 +335,55 @@
  "abiertas_ganesha": [],
  "n_trades_consolidados": 151,
  "fondo": {
-  "generated": "2026-12-13T00:20",
+  "generated": "2026-12-14T00:20",
   "modo": "paper",
   "desde": "2026-08-28",
-  "hasta": "2026-12-12",
-  "dias": 107,
+  "hasta": "2026-12-13",
+  "dias": 108,
   "min_dias_evidencia": 90,
   "estado": "medible",
-  "veredicto": "107 dias de muestra. El Fondo le gana a 3 de 4 controles (congelado, btc_100, btc_eth_5050).",
-  "equity": 1187.47,
+  "veredicto": "108 dias de muestra. El Fondo le gana a 3 de 4 controles (congelado, btc_100, btc_eth_5050).",
+  "equity": 1190.9,
   "aportado": 1306.52,
-  "pnl": -119.05,
-  "pnl_pct": -9.11,
+  "pnl": -115.62,
+  "pnl_pct": -8.85,
   "comparativa": {
    "fondo": {
-    "ret_pct": -9.05,
+    "ret_pct": -8.79,
     "max_dd_pct": -22.18,
-    "vol_anual_pct": 33.0,
-    "n": 107
+    "vol_anual_pct": 32.8,
+    "n": 108
    },
    "congelado": {
-    "ret_pct": -36.42,
+    "ret_pct": -36.35,
     "max_dd_pct": -46.5,
-    "vol_anual_pct": 48.4,
-    "n": 107
+    "vol_anual_pct": 48.2,
+    "n": 108
    },
    "btc_100": {
-    "ret_pct": -38.82,
+    "ret_pct": -38.85,
     "max_dd_pct": -50.27,
-    "vol_anual_pct": 54.5,
-    "n": 107
+    "vol_anual_pct": 54.3,
+    "n": 108
    },
    "btc_eth_5050": {
-    "ret_pct": -39.56,
+    "ret_pct": -39.34,
     "max_dd_pct": -51.19,
-    "vol_anual_pct": 53.8,
-    "n": 107
+    "vol_anual_pct": 53.6,
+    "n": 108
    },
    "spy_100": {
     "ret_pct": -8.33,
     "max_dd_pct": -11.46,
-    "vol_anual_pct": 19.5,
-    "n": 107
+    "vol_anual_pct": 19.4,
+    "n": 108
    }
   },
   "vs_controles_pp": {
-   "congelado": 27.37,
-   "btc_100": 29.77,
-   "btc_eth_5050": 30.51,
-   "spy_100": -0.72
+   "congelado": 27.56,
+   "btc_100": 30.06,
+   "btc_eth_5050": 30.55,
+   "spy_100": -0.46
   },
   "bloques": {
    "nucleo": {
@@ -599,7 +599,8 @@
     1240.41,
     1189.46,
     1213.51,
-    1187.47
+    1187.47,
+    1190.9
    ],
    "congelado": [
     1307.77,
@@ -708,7 +709,8 @@
     865.38,
     816.07,
     823.85,
-    831.5
+    831.5,
+    832.36
    ],
    "btc_100": [
     1305.68,
@@ -817,7 +819,8 @@
     845.89,
     786.98,
     787.69,
-    798.8
+    798.8,
+    798.4
    ],
    "btc_eth_5050": [
     1305.68,
@@ -926,7 +929,8 @@
     826.54,
     780.83,
     781.27,
-    789.15
+    789.15,
+    792.02
    ],
    "spy_100": [
     1305.68,
@@ -1034,6 +1038,7 @@
     1229.33,
     1229.99,
     1193.92,
+    1196.96,
     1196.96,
     1196.96
    ]
@@ -1145,7 +1150,8 @@
    "2026-12-09",
    "2026-12-10",
    "2026-12-11",
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-13"
   ]
  }
 }
