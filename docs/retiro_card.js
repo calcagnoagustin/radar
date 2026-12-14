@@ -11,7 +11,6 @@
     var w=document.createElement("div"); w.id="retiroSec";
     w.innerHTML=
       '<div class="card" style="margin-bottom:18px;border-color:rgba(191,215,141,.55)"><div class="head"><span class="title">Compras del mes</span><span class="eyebrow">historial &middot; lo que se compr&oacute; en Inviu</span></div><div class="body" id="retComp"></div></div>'
-      +'<div class="card" style="margin-bottom:18px"><div class="head"><span class="title">En la mira para el Retiro</span><span class="eyebrow">energ&iacute;a y datacenters &middot; sin comprar todav&iacute;a</span></div><div class="body" id="retMira"></div></div>'
       +'<div class="card" id="retRec" style="margin-bottom:18px;border-color:rgba(191,215,141,.55)"><div class="head"><span class="title" id="retRecT">Recomendaci&oacute;n del mes</span><span class="eyebrow">Fondo de Retiro &middot; a 20 a&ntilde;os</span></div><div class="body" id="retRecB"></div></div>'
       +'<section class="hero" style="border-color:rgba(130,170,220,.4)"><div><div class="eyebrow">Balance (USD) &middot; Fondo de Retiro &middot; REAL (Inviu)</div>'
       +'<div class="pnl-val mono" id="retBal">&mdash;</div><div class="pnl-sub" id="retSub">cargando&hellip;</div></div>'
