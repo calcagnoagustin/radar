@@ -53,9 +53,9 @@
     $("monTar").innerHTML=(M.tareas||[]).map(function(t){return '<div class="row"><span class="lbl">'+t.n+'<br><span style="color:var(--faint);font-size:12.5px">'+t.cuando+'</span></span><span class="mono" style="font-size:12px;color:var(--faint);white-space:nowrap">'+(t.ultima?dm(t.ultima):"")+'</span></div>';}).join("");
   }
   function load(){return fetch("./monitor_data.json?ts="+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j)M=j;}).catch(function(){});}
-  if(location.hash==="#monitor"){ document.body.setAttribute("data-vista","monitor"); try{localStorage.setItem("pv_vista","monitor");}catch(e){} }
   window.addEventListener("hashchange",function(){ if(location.hash==="#monitor"){ var b=document.querySelector('#pvTabs button[data-v="monitor"]'); if(b) b.click(); } });
   document.addEventListener("click",function(e){ if(e.target.closest&&e.target.closest("#pvTabs")) setTimeout(marcar,0); });
   ensure(); boton();
+  if(location.hash==="#monitor"){ var b0=document.querySelector('#pvTabs button[data-v="monitor"]'); if(b0) b0.click(); }
   load().then(render); setInterval(function(){load().then(render);},300000); setInterval(render,2000);
 })();
