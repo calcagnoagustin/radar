@@ -29,7 +29,56 @@
   "Nada sale de la cuenta."
  ],
  "posiciones": [],
- "en_la_mira": [],
+ "en_la_mira": [
+  {
+   "a": "DTCR",
+   "n": "DTCR",
+   "nivel": "Canasta de datacenters",
+   "por": "Dueños y operadores de datacenters. Peor caída del último año: -31%."
+  },
+  {
+   "a": "SRVR",
+   "n": "SRVR",
+   "nivel": "Canasta de datacenters y torres",
+   "por": "La más tranquila del grupo. Peor caída del último año: -28%."
+  },
+  {
+   "a": "GRID",
+   "n": "GRID",
+   "nivel": "Canasta de red eléctrica",
+   "por": "Cables, transformadores y equipos para llevar la energía. Peor caída: -27%."
+  },
+  {
+   "a": "SOXX",
+   "n": "SOXX",
+   "nivel": "Canasta de chips",
+   "por": "Fabricantes de chips. Se mueve mucho. Peor caída: -43%."
+  },
+  {
+   "a": "NLR",
+   "n": "NLR",
+   "nivel": "Canasta nuclear",
+   "por": "Energía nuclear y uranio. La más movida. Peor caída: -53%."
+  },
+  {
+   "a": "OKLO",
+   "n": "Oklo",
+   "nivel": "Empresa · sin nivel asignado",
+   "por": "Reactores nucleares chicos, tecnología sin probar."
+  },
+  {
+   "a": "IonQ",
+   "n": "IonQ",
+   "nivel": "Empresa · sin nivel asignado",
+   "por": "Computación cuántica."
+  },
+  {
+   "a": "Upstart",
+   "n": "Upstart",
+   "nivel": "Empresa · sin nivel asignado",
+   "por": "Créditos decididos con IA."
+  }
+ ],
  "herencia": [
   {
    "a": "SATL",
@@ -66,5 +115,6 @@
   "vale_usd": 0,
   "indice_usd": 0
  },
- "proxima": "La primera lista sale con la placa de diciembre."
+ "proxima": "La primera lista sale con la placa de diciembre.",
+ "en_la_mira_nota": "Del radar de la cadena del cómputo (11/12/2026): lo que no tiene CEDEAR se mira para este fondo. Nada está comprado; las empresas las elegís vos."
 }
