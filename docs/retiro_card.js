@@ -61,8 +61,11 @@
     var cs=(R.compras||[]).slice().reverse(), MN=["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"];
     if($("retComp")) $("retComp").innerHTML=cs.length?cs.map(function(c){ var p=c.ym.split("-"), hecha=c.estado==="hecha";
       var b='<div class="pos"><div class="pos-top"><div><span class="sym">'+MN[+p[1]-1]+' '+p[0]+'</span> <span class="badge'+(hecha?' confirmed':'')+'" style="margin-left:8px">'+(hecha?'hecha'+(c.fecha?' el '+c.fecha.slice(8,10)+'/'+c.fecha.slice(5,7):''):'pendiente')+'</span></div>'
-        +(c.total_ars?'<div class="pos-pnl mono"><b>'+fA(c.total_ars)+'</b>'+(c.total_usd?' <span style="color:var(--faint);margin-left:6px">USD '+Math.round(c.total_usd)+'</span>':'')+'</div>':'')+'</div>';
+        +(c.total_ars?'<div class="pos-pnl mono"><b>'+fA(c.total_ars)+'</b>'+(c.total_usd?' <span style="color:var(--faint);margin-left:6px">USD '+Math.round(c.total_usd)+'</span>':'')+'</div>':(c.estimado_ars?'<div class="pos-pnl mono"><b>aprox. '+fA(c.estimado_ars)+'</b>'+(c.estimado_usd?' <span style="color:var(--faint);margin-left:6px">USD '+c.estimado_usd+'</span>':'')+'</div>':''))+'</div>';
       if((c.items||[]).length) b+=c.items.map(function(i){return '<div class="row"><span class="lbl">'+i.q+' '+i.t+'</span><span class="mono">'+fA(i.ars)+'</span></div>';}).join('');
+      else if((c.estimado||[]).length) b+='<div style="padding:8px 0 2px;color:var(--muted);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase">Para comprar en Inviu</div>'
+        +c.estimado.map(function(i){return '<div class="row"><span class="lbl"><b>'+i.q+' '+i.t+'</b> <span style="color:var(--faint);font-size:11.5px;margin-left:6px">'+fA(i.precio_ars)+' c/u</span></span><span class="mono">'+fA(i.ars)+'</span></div>';}).join('')
+        +'<div class="note" style="margin-top:6px">Montos aproximados, a precios de hoy.</div>';
       else if(c.plan) b+='<div class="pos-meta"><span style="max-width:100%;line-height:1.5">Lista del mes: '+c.plan+'</span></div>';
       if(c.nota) b+='<div class="note" style="margin-top:6px">'+c.nota+'</div>';
       return b+'</div>'; }).join(''):'<div class="note">Todav&iacute;a no hay compras guardadas.</div>';
