@@ -20,6 +20,7 @@
       +'<div class="stat"><div class="k">Cuenta desde</div><div class="v mono" id="retDesde">&mdash;</div></div></div></section>'
       +'<div id="retMeta" style="margin:-6px 0 18px;padding:0 4px"></div>'
       +'<div class="card" style="margin-bottom:18px"><div class="head"><span class="title">Mes a mes</span><span class="eyebrow" id="retMesE">resultado sin contar aportes &middot; vs SPY</span></div><div class="body" id="retMes"></div></div>'
+      +'<div class="card" style="margin-bottom:18px"><div class="head"><span class="title">Compras del mes</span><span class="eyebrow">historial &middot; lo que se compr&oacute; en Inviu</span></div><div class="body" id="retComp"></div></div>'
       +'<div class="card" style="margin-bottom:18px"><div class="head"><span class="title">Distribuci&oacute;n vs objetivo</span><span class="eyebrow">a 20 a&ntilde;os</span></div><div class="body" id="retDist"></div></div>'
       +'<div class="card" style="margin-bottom:18px"><div class="head"><span class="title">Tenencias</span><span class="eyebrow" id="retN"></span></div><div class="body" id="retPos"></div></div>';
     // 10/10/2026: el Retiro va abajo de todo lo real (Colchon, Binance, subtotal liquido).
@@ -56,6 +57,15 @@
       $("retMes").innerHTML='<table style="width:100%;border-collapse:collapse;font-size:12.5px"><tr style="color:var(--faint);font-size:11px"><td>Mes</td><td class="mono" style="text-align:right">Aporte</td><td class="mono" style="text-align:right">Resultado</td><td class="mono" style="text-align:right">Cartera</td><td class="mono" style="text-align:right">SPY</td></tr>'
         +mm.map(function(m){ return '<tr style="border-top:1px solid rgba(127,127,127,.12)"><td style="padding:5px 0">'+m.mes+'</td><td class="mono" style="text-align:right;color:var(--faint)">'+(m.aporte?fU(m.aporte,0):'&mdash;')+'</td><td class="mono" style="text-align:right;color:'+col(m.resultado)+'">'+fU(m.resultado,0)+'</td><td class="mono" style="text-align:right;color:'+col(m.pct)+'">'+(m.pct>=0?"+":"")+m.pct.toFixed(1)+'%</td><td class="mono" style="text-align:right;color:'+(m.spy_pct==null?'var(--faint)':col(m.spy_pct))+'">'+(m.spy_pct==null?'&mdash;':(m.spy_pct>=0?"+":"")+m.spy_pct.toFixed(1)+'%')+'</td></tr>'; }).join('')
         +'</table>'; }
+    // 13/12/2026: historial de compras del mes (retiro/compras.json)
+    var cs=(R.compras||[]).slice().reverse(), MN=["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"];
+    if($("retComp")) $("retComp").innerHTML=cs.length?cs.map(function(c){ var p=c.ym.split("-"), hecha=c.estado==="hecha";
+      var b='<div class="pos"><div class="pos-top"><div><span class="sym">'+MN[+p[1]-1]+' '+p[0]+'</span> <span class="badge'+(hecha?' confirmed':'')+'" style="margin-left:8px">'+(hecha?'hecha'+(c.fecha?' el '+c.fecha.slice(8,10)+'/'+c.fecha.slice(5,7):''):'pendiente')+'</span></div>'
+        +(c.total_ars?'<div class="pos-pnl mono"><b>'+fA(c.total_ars)+'</b>'+(c.total_usd?' <span style="color:var(--faint);margin-left:6px">USD '+Math.round(c.total_usd)+'</span>':'')+'</div>':'')+'</div>';
+      if((c.items||[]).length) b+=c.items.map(function(i){return '<div class="row"><span class="lbl">'+i.q+' '+i.t+'</span><span class="mono">'+fA(i.ars)+'</span></div>';}).join('');
+      else if(c.plan) b+='<div class="pos-meta"><span style="max-width:100%;line-height:1.5">Lista del mes: '+c.plan+'</span></div>';
+      if(c.nota) b+='<div class="note" style="margin-top:6px">'+c.nota+'</div>';
+      return b+'</div>'; }).join(''):'<div class="note">Todav&iacute;a no hay compras guardadas.</div>';
     $("retCost").textContent=fU(R.costo_usd); $("retAp").textContent="USD "+rc.aporte_usd; $("retDesde").textContent=R.cuenta_desde;
     var cl=R.clases||{}, d="";
     ["nucleo","conviccion","argentina","bonos","oro"].forEach(function(k){var c=cl[k]; if(!c) return;
