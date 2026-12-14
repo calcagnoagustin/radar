@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13 22:30",
+ "generado": "2026-12-13 22:35",
  "cadena": [
   {
    "eslabon": "Energía",
@@ -216,11 +216,108 @@
    "titulo": "Broadcom duplicó sus ventas gracias a los chips para IA"
   }
  ],
+ "mira_retiro": {
+  "actualizado": "2026-12-13",
+  "nota": "Lo que Agus quiere sumar al Retiro, de a poco. Todavía no está en la lista de compra: falta definir cuánto por mes y de dónde sale.",
+  "items": [
+   {
+    "t": "XLU",
+    "n": "Eléctricas de EE.UU.",
+    "grupo": "Energía",
+    "caida_12m": -18,
+    "d": "La más tranquila de la cadena.",
+    "precio_ars": 4902
+   },
+   {
+    "t": "SMH",
+    "n": "Fabricantes de chips",
+    "grupo": "Datacenters",
+    "caida_12m": -40,
+    "d": "Canasta de chips; se mueve mucho.",
+    "precio_ars": 15070
+   },
+   {
+    "t": "URA",
+    "n": "Uranio",
+    "grupo": "Energía",
+    "caida_12m": -57,
+    "d": "Energía nuclear; la más movida.",
+    "precio_ars": 10080
+   },
+   {
+    "t": "IGPT",
+    "n": "Inteligencia artificial",
+    "grupo": "Datacenters",
+    "sin_precio": true,
+    "d": "Canasta de IA; CEDEAR nuevo (noviembre)."
+   },
+   {
+    "t": "PAMP",
+    "n": "Pampa Energía",
+    "grupo": "Energía argentina",
+    "d": "Ya tenés 9. Argentina está congelada: para sumarla hay que cambiar esa regla.",
+    "precio_ars": 4450
+   }
+  ]
+ },
+ "mira_riesgo": {
+  "nota": "Del radar de la cadena del cómputo (11/12/2026): lo que no tiene CEDEAR se mira para este fondo. Nada está comprado; las empresas las elegís vos.",
+  "items": [
+   {
+    "a": "DTCR",
+    "n": "DTCR",
+    "nivel": "Canasta de datacenters",
+    "por": "Dueños y operadores de datacenters. Peor caída del último año: -31%."
+   },
+   {
+    "a": "SRVR",
+    "n": "SRVR",
+    "nivel": "Canasta de datacenters y torres",
+    "por": "La más tranquila del grupo. Peor caída del último año: -28%."
+   },
+   {
+    "a": "GRID",
+    "n": "GRID",
+    "nivel": "Canasta de red eléctrica",
+    "por": "Cables, transformadores y equipos para llevar la energía. Peor caída: -27%."
+   },
+   {
+    "a": "SOXX",
+    "n": "SOXX",
+    "nivel": "Canasta de chips",
+    "por": "Fabricantes de chips. Se mueve mucho. Peor caída: -43%."
+   },
+   {
+    "a": "NLR",
+    "n": "NLR",
+    "nivel": "Canasta nuclear",
+    "por": "Energía nuclear y uranio. La más movida. Peor caída: -53%."
+   },
+   {
+    "a": "OKLO",
+    "n": "Oklo",
+    "nivel": "Empresa · sin nivel asignado",
+    "por": "Reactores nucleares chicos, tecnología sin probar."
+   },
+   {
+    "a": "IonQ",
+    "n": "IonQ",
+    "nivel": "Empresa · sin nivel asignado",
+    "por": "Computación cuántica."
+   },
+   {
+    "a": "Upstart",
+    "n": "Upstart",
+    "nivel": "Empresa · sin nivel asignado",
+    "por": "Créditos decididos con IA."
+   }
+  ]
+ },
  "tareas": [
   {
    "n": "Noticias y redes de cada empresa",
    "cuando": "cada 15 minutos",
-   "ultima": "2026-12-13 22:15"
+   "ultima": "2026-12-13 22:30"
   },
   {
    "n": "Balances que van saliendo",
