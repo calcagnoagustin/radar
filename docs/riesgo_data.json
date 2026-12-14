@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-13",
  "fuente": "Interactive Brokers, leído con el conector. Se actualiza cuando Agus y Claude hablan.",
- "saldo_usd": 55.41,
- "efectivo_usd": 27.44,
- "en_camino_usd": 10.0,
- "en_camino_nota": "prueba de envío del 01/12",
+ "saldo_usd": 62.79,
+ "efectivo_usd": 37.44,
+ "en_camino_usd": 0,
+ "en_camino_nota": "",
  "aporte_mensual_usd": 50,
  "fondeo": "se junta y se manda cada 3 o 4 meses",
  "niveles": [
@@ -36,21 +36,21 @@
    "n": "Satellogic · satélites",
    "qty": 6,
    "costo_usd": 42.54,
-   "vale_usd": 16.89
+   "vale_usd": 14.88
   },
   {
    "a": "YOLO",
    "n": "Fondo de cannabis",
    "qty": 3.0407,
    "costo_usd": 53.0,
-   "vale_usd": 7.15
+   "vale_usd": 6.57
   },
   {
    "a": "TAN",
    "n": "Fondo de energía solar",
    "qty": 0.09,
    "costo_usd": 6.48,
-   "vale_usd": 3.47
+   "vale_usd": 3.29
   },
   {
    "a": "BIDU",
