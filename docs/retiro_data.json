@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T00:27",
+ "generated_at": "2026-12-14T00:50",
  "fuente": "Inviu cuenta 88152, vista MEP (precio promedio convertido al dolar MEP del dia de cada operacion)",
  "tenencias_al": "2026-12-06",
  "cuenta_desde": "2021-06",
@@ -1575,5 +1575,49 @@
    "estimado_ars": 169520,
    "estimado_usd": 102
   }
- ]
+ ],
+ "mira": {
+  "actualizado": "2026-12-13",
+  "nota": "Lo que Agus quiere sumar al Retiro, de a poco. Todavía no está en la lista de compra: falta definir cuánto por mes y de dónde sale.",
+  "items": [
+   {
+    "t": "XLU",
+    "n": "Eléctricas de EE.UU.",
+    "grupo": "Energía",
+    "caida_12m": -18,
+    "d": "La más tranquila de la cadena.",
+    "precio_ars": 4902
+   },
+   {
+    "t": "SMH",
+    "n": "Fabricantes de chips",
+    "grupo": "Datacenters",
+    "caida_12m": -40,
+    "d": "Canasta de chips; se mueve mucho.",
+    "precio_ars": 15070
+   },
+   {
+    "t": "URA",
+    "n": "Uranio",
+    "grupo": "Energía",
+    "caida_12m": -57,
+    "d": "Energía nuclear; la más movida.",
+    "precio_ars": 10080
+   },
+   {
+    "t": "IGPT",
+    "n": "Inteligencia artificial",
+    "grupo": "Datacenters",
+    "sin_precio": true,
+    "d": "Canasta de IA; CEDEAR nuevo (noviembre)."
+   },
+   {
+    "t": "PAMP",
+    "n": "Pampa Energía",
+    "grupo": "Energía argentina",
+    "d": "Ya tenés 9. Argentina está congelada: para sumarla hay que cambiar esa regla.",
+    "precio_ars": 4450
+   }
+  ]
+ }
 }
