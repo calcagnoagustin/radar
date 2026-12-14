@@ -14,10 +14,29 @@
       +'<div class="pnl-val mono" id="rieBal">&mdash;</div><div class="pnl-sub" id="rieSub"></div></div>'
       +'<div class="hero-stats"><div class="stat"><div class="k">Para comprar</div><div class="v mono" id="rieCash" style="font-size:1.3em">&mdash;</div></div>'
       +'<div class="stat"><div class="k">Aporte</div><div class="v mono" id="rieAp">&mdash;</div></div></div></section>'
-      +card("Posiciones del fondo","marcador contra el &iacute;ndice","riePos")+card("En la mira","sin comprar todav&iacute;a","rieMira")
+      +card("Monitor","lo que se sigue todos los d&iacute;as","rieMon")+card("Posiciones del fondo","marcador contra el &iacute;ndice","riePos")+card("En la mira","sin comprar todav&iacute;a","rieMira")
       +card("Niveles de riesgo","c&oacute;mo se reparte el aporte","rieNiv")+card("Reglas","fijadas el 01/12/2026","rieReg")+card("Herencia","compras viejas &middot; no cuentan","rieHer");
     ret.parentNode.insertBefore(w,ret.nextSibling); return true;
   }
+  // 13/12/2026: Monitor (monitor_data.json, VM playbook/monitor.py): que se sigue, proximos balances, ultimos analizados, tareas.
+  var MO=null, msig="";
+  function dm(f){return f?f.slice(8,10)+"/"+f.slice(5,7)+(f.length>10?" "+f.slice(11,16):""):"&mdash;";}
+  function renderMon(){
+    if(!MO||!$("rieMon")) return; var s=JSON.stringify(MO); if(msig===s) return; msig=s;
+    var sub=function(t){return '<div style="padding:12px 0 4px;color:var(--muted);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase">'+t+'</div>';};
+    var h=sub("La cadena del c&oacute;mputo");
+    h+=(MO.cadena||[]).map(function(e){return '<div class="row"><span class="lbl"><b style="color:var(--ink)">'+e.eslabon+'</b><br><span style="color:var(--faint);font-size:12.5px;line-height:1.5">'+e.items.map(function(i){return i.n;}).join(" &middot; ")+'</span></span></div>';}).join("");
+    h+=sub("Pr&oacute;ximos balances");
+    h+=(MO.proximos||[]).length?MO.proximos.map(function(p){return row('<b style="color:var(--ink)">'+p.t+'</b> <span style="color:var(--faint)">&middot; '+(p.momento||"")+'</span>',dm(p.fecha));}).join(""):'<div class="row"><span class="lbl">Ninguno cargado.</span></div>';
+    h+=sub("&Uacute;ltimos balances analizados");
+    h+=(MO.balances||[]).length?MO.balances.map(function(b){return '<div class="row"><span class="lbl"><b style="color:var(--ink)">'+(b.t||"")+'</b> <span style="color:var(--faint)">&middot; '+dm(b.fecha)+'</span><br><span style="color:var(--faint);font-size:12.5px;line-height:1.45">'+b.titulo+'</span></span></div>';}).join(""):'<div class="row"><span class="lbl">Todav&iacute;a ninguno.</span></div>';
+    h+=sub("Qu&eacute; corre solo");
+    h+=(MO.tareas||[]).map(function(t){return '<div class="row"><span class="lbl">'+t.n+'<br><span style="color:var(--faint);font-size:12.5px">'+t.cuando+'</span></span><span class="mono" style="font-size:12px;color:var(--faint)">'+(t.ultima?"&uacute;ltima "+dm(t.ultima):"")+'</span></div>';}).join("");
+    h+='<div class="row"><span class="lbl" style="color:var(--faint)">Para preguntar por cualquiera de estas empresas, us&aacute; el chat (bot&oacute;n verde, abajo a la derecha).</span></div>';
+    $("rieMon").innerHTML=h;
+  }
+  function loadMon(){return fetch("./monitor_data.json?ts="+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j)MO=j;}).catch(function(){});}
+  loadMon().then(function(){setTimeout(renderMon,900);}); setInterval(function(){loadMon().then(renderMon);},300000); setInterval(renderMon,3000);
   function render(){
     if(!R||!ensure()) return; var s=JSON.stringify(R); if(sig===s) return; sig=s;
     $("rieBal").textContent=fU(R.saldo_usd);
@@ -30,6 +49,7 @@
       :'<div class="row"><span class="lbl">Todav&iacute;a no hay compras del fondo. '+(R.proxima||"")+'</span></div>';
     var L=R.en_la_mira||[];
     $("rieMira").innerHTML=L.length?L.map(function(x){return '<div class="row"><span class="lbl"><b style="color:var(--ink)">'+x.a+'</b> <span style="color:var(--faint)">&middot; '+(x.nivel||"")+'</span><br><span style="color:var(--faint);font-size:12.5px;line-height:1.45">'+(x.por||"")+'</span></span></div>';}).join(""):'<div class="row"><span class="lbl">Sin candidatas cargadas todav&iacute;a.</span></div>';
+    if(R.en_la_mira_nota&&L.length) $("rieMira").innerHTML+='<div class="row"><span class="lbl" style="color:var(--faint)">'+R.en_la_mira_nota+'</span></div>';
     $("rieNiv").innerHTML=(R.niveles||[]).map(function(n){return '<div class="row"><span class="lbl"><b style="color:var(--ink)">'+n.n+'</b><br><span style="color:var(--faint);font-size:12.5px;line-height:1.45">'+n.d+'</span></span><span class="mono">'+fU(n.usd_mes)+'/mes</span></div>';}).join("")
       +'<div class="row"><span class="lbl" style="color:var(--faint)">Las empresas ya instaladas van en la convicci&oacute;n del Retiro, no ac&aacute;. Env&iacute;o a IB: '+(R.fondeo||"")+'.</span></div>';
     $("rieReg").innerHTML=(R.reglas||[]).map(function(t,i){return '<div class="row"><span class="lbl"><b style="color:var(--ink)">'+(i+1)+'.</b> '+t+'</span></div>';}).join("");
