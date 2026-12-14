@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14 09:25",
+ "generado": "2026-12-14 18:25",
  "cadena": [
   {
    "eslabon": "Energía",
@@ -226,7 +226,7 @@
     "grupo": "Energía",
     "caida_12m": -18,
     "d": "La más tranquila de la cadena.",
-    "precio_ars": 4902
+    "precio_ars": 4970
    },
    {
     "t": "SMH",
@@ -234,7 +234,7 @@
     "grupo": "Datacenters",
     "caida_12m": -40,
     "d": "Canasta de chips; se mueve mucho.",
-    "precio_ars": 15070
+    "precio_ars": 14840
    },
    {
     "t": "URA",
@@ -242,7 +242,7 @@
     "grupo": "Energía",
     "caida_12m": -57,
     "d": "Energía nuclear; la más movida.",
-    "precio_ars": 10080
+    "precio_ars": 10220
    },
    {
     "t": "IGPT",
@@ -256,7 +256,7 @@
     "n": "Pampa Energía",
     "grupo": "Energía argentina",
     "d": "Ya tenés 9. Argentina está congelada: para sumarla hay que cambiar esa regla.",
-    "precio_ars": 4450
+    "precio_ars": 4618
    }
   ]
  },
@@ -317,7 +317,7 @@
   {
    "n": "Noticias y redes de cada empresa",
    "cuando": "cada 15 minutos",
-   "ultima": "2026-12-14 09:15"
+   "ultima": "2026-12-14 18:15"
   },
   {
    "n": "Balances que van saliendo",
@@ -337,7 +337,7 @@
   {
    "n": "Vigía (avisa si algo no corrió)",
    "cuando": "todos los días 13:00",
-   "ultima": "2026-12-13 13:00"
+   "ultima": "2026-12-14 13:00"
   }
  ]
 }
