@@ -1,0 +1,246 @@
+{
+ "generado": "2026-12-13 22:30",
+ "cadena": [
+  {
+   "eslabon": "Energía",
+   "items": [
+    {
+     "t": "CEG",
+     "n": "Constellation"
+    },
+    {
+     "t": "VST",
+     "n": "Vistra"
+    },
+    {
+     "t": "GEV",
+     "n": "GE Vernova"
+    },
+    {
+     "t": "OKLO",
+     "n": "Oklo"
+    }
+   ]
+  },
+  {
+   "eslabon": "Enfriamiento y equipo eléctrico",
+   "items": [
+    {
+     "t": "VRT",
+     "n": "Vertiv"
+    },
+    {
+     "t": "ETN",
+     "n": "Eaton"
+    },
+    {
+     "t": "MOD",
+     "n": "Modine"
+    },
+    {
+     "t": "NVT",
+     "n": "nVent"
+    }
+   ]
+  },
+  {
+   "eslabon": "Chips",
+   "items": [
+    {
+     "t": "NVDA",
+     "n": "Nvidia"
+    },
+    {
+     "t": "AMD",
+     "n": "AMD"
+    }
+   ]
+  },
+  {
+   "eslabon": "Fábrica y máquinas",
+   "items": [
+    {
+     "t": "TSM",
+     "n": "TSMC"
+    },
+    {
+     "t": "ASML",
+     "n": "ASML"
+    }
+   ]
+  },
+  {
+   "eslabon": "Memoria",
+   "items": [
+    {
+     "t": "MU",
+     "n": "Micron"
+    },
+    {
+     "t": "000660.KS",
+     "n": "SK Hynix"
+    },
+    {
+     "t": "005930.KS",
+     "n": "Samsung"
+    }
+   ]
+  },
+  {
+   "eslabon": "Redes",
+   "items": [
+    {
+     "t": "ANET",
+     "n": "Arista"
+    },
+    {
+     "t": "AVGO",
+     "n": "Broadcom"
+    }
+   ]
+  },
+  {
+   "eslabon": "Nubes (alquilan el cómputo)",
+   "items": [
+    {
+     "t": "ORCL",
+     "n": "Oracle"
+    },
+    {
+     "t": "AMZN",
+     "n": "Amazon"
+    },
+    {
+     "t": "MSFT",
+     "n": "Microsoft"
+    },
+    {
+     "t": "GOOGL",
+     "n": "Google"
+    }
+   ]
+  },
+  {
+   "eslabon": "Modelos",
+   "items": [
+    {
+     "t": "ANT",
+     "n": "Anthropic"
+    }
+   ]
+  },
+  {
+   "eslabon": "Aplicaciones (montadas sobre los modelos)",
+   "items": [
+    {
+     "t": "PLTR",
+     "n": "Palantir"
+    },
+    {
+     "t": "CRM",
+     "n": "Salesforce"
+    },
+    {
+     "t": "ADBE",
+     "n": "Adobe"
+    },
+    {
+     "t": "DUOL",
+     "n": "Duolingo"
+    }
+   ]
+  },
+  {
+   "eslabon": "Canastas con CEDEAR · Retiro, por Inviu",
+   "items": [
+    {
+     "t": "SMH",
+     "n": "ETF semiconductores"
+    },
+    {
+     "t": "XLU",
+     "n": "ETF eléctricas"
+    },
+    {
+     "t": "URA",
+     "n": "ETF uranio"
+    },
+    {
+     "t": "IGPT",
+     "n": "ETF inteligencia artificial"
+    }
+   ]
+  },
+  {
+   "eslabon": "Canastas sin CEDEAR · riesgo, por IB",
+   "items": [
+    {
+     "t": "SOXX",
+     "n": "ETF semiconductores"
+    },
+    {
+     "t": "DTCR",
+     "n": "ETF data centers"
+    },
+    {
+     "t": "SRVR",
+     "n": "ETF data centers"
+    },
+    {
+     "t": "GRID",
+     "n": "ETF red eléctrica"
+    },
+    {
+     "t": "NLR",
+     "n": "ETF nuclear"
+    }
+   ]
+  }
+ ],
+ "proximos": [
+  {
+   "t": "ORCL",
+   "fecha": "2026-12-14",
+   "momento": "después del cierre"
+  },
+  {
+   "t": "MU",
+   "fecha": "2026-12-17",
+   "momento": "después del cierre"
+  }
+ ],
+ "balances": [
+  {
+   "fecha": "2026-12-11",
+   "t": "AVGO",
+   "titulo": "Broadcom duplicó sus ventas gracias a los chips para IA"
+  }
+ ],
+ "tareas": [
+  {
+   "n": "Noticias y redes de cada empresa",
+   "cuando": "cada 15 minutos",
+   "ultima": "2026-12-13 22:15"
+  },
+  {
+   "n": "Balances que van saliendo",
+   "cuando": "lunes a sábado 9:00",
+   "ultima": "2026-12-12 09:00"
+  },
+  {
+   "n": "Reporte por WhatsApp",
+   "cuando": "viernes 12:00",
+   "ultima": "2026-12-11"
+  },
+  {
+   "n": "Candidatas para la compra del mes",
+   "cuando": "el día 27",
+   "ultima": null
+  },
+  {
+   "n": "Vigía (avisa si algo no corrió)",
+   "cuando": "todos los días 13:00",
+   "ultima": "2026-12-13 13:00"
+  }
+ ]
+}
