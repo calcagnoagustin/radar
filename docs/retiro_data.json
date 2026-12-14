@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T00:18",
+ "generated_at": "2026-12-14T00:27",
  "fuente": "Inviu cuenta 88152, vista MEP (precio promedio convertido al dolar MEP del dia de cada operacion)",
  "tenencias_al": "2026-12-06",
  "cuenta_desde": "2021-06",
@@ -1539,7 +1539,41 @@
    "ym": "2026-12",
    "estado": "pendiente",
    "turbo": 1,
-   "plan": "1 SPY, 1 QQQ, 1 GLD, 3 ANT, 4 NVDA"
+   "plan": "1 SPY, 1 QQQ, 1 GLD, 3 ANT, 4 NVDA",
+   "estimado": [
+    {
+     "t": "SPY",
+     "q": 1,
+     "precio_ars": 20740,
+     "ars": 20740
+    },
+    {
+     "t": "QQQ",
+     "q": 1,
+     "precio_ars": 56450,
+     "ars": 56450
+    },
+    {
+     "t": "GLD",
+     "q": 1,
+     "precio_ars": 12010,
+     "ars": 12010
+    },
+    {
+     "t": "ANT",
+     "q": 3,
+     "precio_ars": 14240,
+     "ars": 42720
+    },
+    {
+     "t": "NVDA",
+     "q": 4,
+     "precio_ars": 9400,
+     "ars": 37600
+    }
+   ],
+   "estimado_ars": 169520,
+   "estimado_usd": 102
   }
  ]
 }
