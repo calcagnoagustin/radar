@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-14T21:08",
+ "generated_at": "2026-12-15T21:08",
  "desde": "2025-12-31",
- "hasta": "2026-12-14",
+ "hasta": "2026-12-15",
  "inicio_usd": 1294.79,
  "aportes_usd": 1002.94,
  "modelo_pesos": {
@@ -12,19 +12,19 @@
  },
  "regla": "Mismos aportes y fechas que el Retiro real. Modelo: SPY 55 / QQQ 25 / GLD 10 / ACWI 10 (CEDEARs), rebalanceo cada 2 de enero. No opera: compara.",
  "real": {
-  "valor": 2190.57,
-  "ganancia": -107.16,
-  "pct": -5.97
+  "valor": 2167.43,
+  "ganancia": -130.3,
+  "pct": -7.25
  },
  "modelo": {
-  "valor": 2269.84,
-  "ganancia": -27.89,
-  "pct": -1.55
+  "valor": 2247.51,
+  "ganancia": -50.22,
+  "pct": -2.8
  },
  "spy": {
-  "valor": 2308.31,
-  "ganancia": 10.58,
-  "pct": 0.59
+  "valor": 2279.58,
+  "ganancia": -18.15,
+  "pct": -1.01
  },
  "curvas": {
   "real": [
@@ -1031,6 +1031,10 @@
    [
     "2026-12-14",
     2190.57
+   ],
+   [
+    "2026-12-15",
+    2167.43
    ]
   ],
   "modelo": [
@@ -2036,7 +2040,11 @@
    ],
    [
     "2026-12-14",
-    2269.84
+    2269.93
+   ],
+   [
+    "2026-12-15",
+    2247.51
    ]
   ],
   "spy": [
@@ -3042,7 +3050,11 @@
    ],
    [
     "2026-12-14",
-    2308.31
+    2308.51
+   ],
+   [
+    "2026-12-15",
+    2279.58
    ]
   ]
  },
