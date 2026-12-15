@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14 18:25",
+ "generado": "2026-12-15 09:25",
  "cadena": [
   {
    "eslabon": "Energía",
@@ -199,17 +199,17 @@
  ],
  "proximos": [
   {
-   "t": "ORCL",
-   "fecha": "2026-12-14",
-   "momento": "después del cierre"
-  },
-  {
    "t": "MU",
    "fecha": "2026-12-17",
    "momento": "después del cierre"
   }
  ],
  "balances": [
+  {
+   "fecha": "2026-12-15",
+   "t": "ORCL",
+   "titulo": "Oracle vendió más de lo esperado, pero quema mucha plata"
+  },
   {
    "fecha": "2026-12-11",
    "t": "AVGO",
@@ -317,12 +317,12 @@
   {
    "n": "Noticias y redes de cada empresa",
    "cuando": "cada 15 minutos",
-   "ultima": "2026-12-14 18:15"
+   "ultima": "2026-12-15 09:15"
   },
   {
    "n": "Balances que van saliendo",
    "cuando": "lunes a sábado 9:00",
-   "ultima": "2026-12-14 09:00"
+   "ultima": "2026-12-15 09:00"
   },
   {
    "n": "Reporte por WhatsApp",
