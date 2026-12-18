@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T23:50",
+ "generated_at": "2026-12-18T23:50",
  "modo": "paper",
  "diseno": {
   "modelo": "rotativo",
@@ -79,9 +79,9 @@
   "mes_senal": "2026-11",
   "fecha": "2026-12-01T15:10"
  },
- "equity": 1163.04,
+ "equity": 1195.73,
  "aportado": 1306.52,
- "pnl": -143.48,
+ "pnl": -110.79,
  "cash_espera": 0.0,
  "caja": 9.0,
  "semaforos": {
@@ -94,36 +94,36 @@
   "XLE": {
    "qty": 3.50763262867378,
    "cost": 230.16,
-   "px": 58.9,
-   "val": 206.6,
+   "px": 61.28,
+   "val": 214.95,
    "nombre": "Energia EE.UU."
   },
   "XLV": {
    "qty": 1.3872359726814607,
    "cost": 256.57,
-   "px": 178.225,
-   "val": 247.24,
+   "px": 178.15,
+   "val": 247.14,
    "nombre": "Salud EE.UU."
   },
   "XLP": {
    "qty": 2.8687493649181275,
    "cost": 256.57,
-   "px": 88.64,
-   "val": 254.29,
+   "px": 90.695,
+   "val": 260.18,
    "nombre": "Consumo basico EE.UU."
   },
   "XLB": {
    "qty": 4.675250788150072,
    "cost": 256.57,
-   "px": 47.295,
-   "val": 221.12,
+   "px": 46.92,
+   "val": 219.36,
    "nombre": "Materiales EE.UU."
   },
   "XLF": {
    "qty": 4.308121054061506,
    "cost": 246.01,
-   "px": 52.165,
-   "val": 224.73,
+   "px": 55.06,
+   "val": 237.21,
    "nombre": "Financieras EE.UU."
   }
  },
@@ -686,6 +686,11 @@
   {
    "d": "2026-12-17",
    "eq": 1163.04,
+   "aportado": 1306.52
+  },
+  {
+   "d": "2026-12-18",
+   "eq": 1195.73,
    "aportado": 1306.52
   }
  ],
