@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T21:10",
+ "actualizado": "2026-12-18T21:10",
  "cuenta_total_usd": 66.77,
  "reservado_colchon_usd": 0.0,
  "saldo_usd": 66.77,
@@ -586,6 +586,16 @@
   },
   {
    "d": "2026-12-17",
+   "total": 66.77,
+   "pnl_bl": -34.44,
+   "comp": {
+    "Subcuentas": 18.37,
+    "Wallet Uli · ETH, LPT, POL": 36.9,
+    "Wallet 2 · DAI, MATIC": 11.27
+   }
+  },
+  {
+   "d": "2026-12-18",
    "total": 66.77,
    "pnl_bl": -34.44,
    "comp": {
