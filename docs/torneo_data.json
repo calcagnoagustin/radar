@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-18T21:41:23Z",
+ "generated_at": "2026-12-21T21:41:13Z",
  "inicio_vivo": "2026-12-01",
  "corte": "2026-11-30",
  "hist_desde": "2021-01-01",
  "bots": 646,
  "activos": 38,
  "reglas": 17,
- "ult_dato_subyacente": "2026-12-18",
- "ult_rueda_binance": "2026-12-18",
+ "ult_dato_subyacente": "2026-12-21",
+ "ult_rueda_binance": "2026-12-21",
  "seguimiento_pct": 0.086,
- "vivo_dias": 14,
- "equity_promedio": 986.46,
- "vivo_en_positivo": 22,
+ "vivo_dias": 15,
+ "equity_promedio": 988.73,
+ "vivo_en_positivo": 25,
  "tabla": [
   {
    "f": "rebote",
@@ -22,9 +22,9 @@
    "hist_dd": null,
    "bn_ret": -3.5,
    "bn_pos": 24,
-   "vivo_ret": 1.11,
-   "vivo_pos": 42,
-   "vivo_dias": 14,
+   "vivo_ret": 1.5,
+   "vivo_pos": 39,
+   "vivo_dias": 15,
    "ops": 17.5
   },
   {
@@ -36,9 +36,9 @@
    "hist_dd": null,
    "bn_ret": 0.0,
    "bn_pos": 37,
-   "vivo_ret": 0.54,
+   "vivo_ret": 0.71,
    "vivo_pos": 21,
-   "vivo_dias": 14,
+   "vivo_dias": 15,
    "ops": 4.0
   },
   {
@@ -52,7 +52,7 @@
    "bn_pos": 37,
    "vivo_ret": 0.52,
    "vivo_pos": 39,
-   "vivo_dias": 14,
+   "vivo_dias": 15,
    "ops": 18.0
   },
   {
@@ -64,9 +64,9 @@
    "hist_dd": -43.2,
    "bn_ret": -6.5,
    "bn_pos": 26,
-   "vivo_ret": 0.31,
-   "vivo_pos": 29,
-   "vivo_dias": 14,
+   "vivo_ret": 0.41,
+   "vivo_pos": 26,
+   "vivo_dias": 15,
    "ops": 1.0
   },
   {
@@ -79,37 +79,9 @@
    "bn_ret": 2.6,
    "bn_pos": 55,
    "vivo_ret": 0.21,
-   "vivo_pos": 47,
-   "vivo_dias": 14,
+   "vivo_pos": 50,
+   "vivo_dias": 15,
    "ops": 52.5
-  },
-  {
-   "f": "finde",
-   "v": "si el finde cae 1%+: compra domingo 20:00, vende lunes al cierre",
-   "bots": 38,
-   "hist_anual": null,
-   "hist_pos": null,
-   "hist_dd": null,
-   "bn_ret": 0.2,
-   "bn_pos": 53,
-   "vivo_ret": 0.0,
-   "vivo_pos": 0,
-   "vivo_dias": 14,
-   "ops": 2.0
-  },
-  {
-   "f": "ruptura",
-   "v": "máximo de 20 días + moonbag",
-   "bots": 38,
-   "hist_anual": 13.2,
-   "hist_pos": 89,
-   "hist_dd": -46.5,
-   "bn_ret": -7.6,
-   "bn_pos": 29,
-   "vivo_ret": -0.01,
-   "vivo_pos": 29,
-   "vivo_dias": 14,
-   "ops": 1.0
   },
   {
    "f": "ruptura",
@@ -120,10 +92,38 @@
    "hist_dd": -35.6,
    "bn_ret": -5.9,
    "bn_pos": 16,
-   "vivo_ret": -0.04,
+   "vivo_ret": 0.05,
    "vivo_pos": 8,
-   "vivo_dias": 14,
+   "vivo_dias": 15,
    "ops": 1.0
+  },
+  {
+   "f": "ruptura",
+   "v": "máximo de 20 días + moonbag",
+   "bots": 38,
+   "hist_anual": 13.2,
+   "hist_pos": 89,
+   "hist_dd": -46.5,
+   "bn_ret": -7.6,
+   "bn_pos": 29,
+   "vivo_ret": -0.04,
+   "vivo_pos": 26,
+   "vivo_dias": 15,
+   "ops": 1.0
+  },
+  {
+   "f": "finde",
+   "v": "si el finde cae 1%+: compra domingo 20:00, vende lunes al cierre",
+   "bots": 38,
+   "hist_anual": null,
+   "hist_pos": null,
+   "hist_dd": null,
+   "bn_ret": 0.2,
+   "bn_pos": 53,
+   "vivo_ret": -0.18,
+   "vivo_pos": 24,
+   "vivo_dias": 15,
+   "ops": 2.0
   },
   {
    "f": "ruptura",
@@ -134,9 +134,9 @@
    "hist_dd": -36.1,
    "bn_ret": -5.9,
    "bn_pos": 16,
-   "vivo_ret": -0.39,
+   "vivo_ret": -0.25,
    "vivo_pos": 11,
-   "vivo_dias": 14,
+   "vivo_dias": 15,
    "ops": 1.0
   },
   {
@@ -148,9 +148,9 @@
    "hist_dd": -49.4,
    "bn_ret": -4.3,
    "bn_pos": 37,
-   "vivo_ret": -0.93,
-   "vivo_pos": 16,
-   "vivo_dias": 14,
+   "vivo_ret": -0.58,
+   "vivo_pos": 21,
+   "vivo_dias": 15,
    "ops": 48.0
   },
   {
@@ -162,9 +162,37 @@
    "hist_dd": null,
    "bn_ret": 11.9,
    "bn_pos": 95,
-   "vivo_ret": -1.67,
-   "vivo_pos": 32,
-   "vivo_dias": 14,
+   "vivo_ret": -1.64,
+   "vivo_pos": 29,
+   "vivo_dias": 15,
+   "ops": 20.5
+  },
+  {
+   "f": "finde",
+   "v": "compra viernes al cierre, vende lunes en la apertura",
+   "bots": 38,
+   "hist_anual": 0.9,
+   "hist_pos": 53,
+   "hist_dd": -37.4,
+   "bn_ret": 12.8,
+   "bn_pos": 97,
+   "vivo_ret": -2.79,
+   "vivo_pos": 24,
+   "vivo_dias": 15,
+   "ops": 20.5
+  },
+  {
+   "f": "finde",
+   "v": "compra domingo 20:00, vende lunes en la apertura",
+   "bots": 38,
+   "hist_anual": null,
+   "hist_pos": null,
+   "hist_dd": null,
+   "bn_ret": -1.0,
+   "bn_pos": 45,
+   "vivo_ret": -2.79,
+   "vivo_pos": 21,
+   "vivo_dias": 15,
    "ops": 20.5
   },
   {
@@ -178,7 +206,7 @@
    "bn_pos": 55,
    "vivo_ret": -2.85,
    "vivo_pos": 8,
-   "vivo_dias": 14,
+   "vivo_dias": 15,
    "ops": 4.0
   },
   {
@@ -190,38 +218,10 @@
    "hist_dd": -53.9,
    "bn_ret": 5.1,
    "bn_pos": 66,
-   "vivo_ret": -3.26,
+   "vivo_ret": -3.33,
    "vivo_pos": 16,
-   "vivo_dias": 14,
+   "vivo_dias": 15,
    "ops": 7.5
-  },
-  {
-   "f": "finde",
-   "v": "compra viernes al cierre, vende lunes en la apertura",
-   "bots": 38,
-   "hist_anual": 0.9,
-   "hist_pos": 53,
-   "hist_dd": -37.4,
-   "bn_ret": 12.8,
-   "bn_pos": 97,
-   "vivo_ret": -3.42,
-   "vivo_pos": 21,
-   "vivo_dias": 14,
-   "ops": 20.5
-  },
-  {
-   "f": "finde",
-   "v": "compra domingo 20:00, vende lunes en la apertura",
-   "bots": 38,
-   "hist_anual": null,
-   "hist_pos": null,
-   "hist_dd": null,
-   "bn_ret": -1.0,
-   "bn_pos": 45,
-   "vivo_ret": -3.73,
-   "vivo_pos": 18,
-   "vivo_dias": 14,
-   "ops": 20.5
   },
   {
    "f": "noche",
@@ -232,9 +232,9 @@
    "hist_dd": -68.3,
    "bn_ret": 1.8,
    "bn_pos": 53,
-   "vivo_ret": -4.68,
-   "vivo_pos": 18,
-   "vivo_dias": 14,
+   "vivo_ret": -4.04,
+   "vivo_pos": 26,
+   "vivo_dias": 15,
    "ops": 99.0
   },
   {
@@ -246,9 +246,9 @@
    "hist_dd": -48.5,
    "bn_ret": -1.1,
    "bn_pos": 39,
-   "vivo_ret": -4.73,
-   "vivo_pos": 26,
-   "vivo_dias": 14,
+   "vivo_ret": -4.08,
+   "vivo_pos": 32,
+   "vivo_dias": 15,
    "ops": 44.5
   }
  ],
@@ -262,9 +262,9 @@
    "hist_dd": -73.0,
    "bn_ret": -25.1,
    "bn_pos": 24,
-   "vivo_ret": 1.88,
-   "vivo_pos": 45,
-   "vivo_dias": 14,
+   "vivo_ret": 1.72,
+   "vivo_pos": 50,
+   "vivo_dias": 15,
    "ops": 1.0
   },
   {
@@ -276,9 +276,9 @@
    "hist_dd": -85.0,
    "bn_ret": -30.6,
    "bn_pos": 8,
-   "vivo_ret": 4.24,
-   "vivo_pos": 58,
-   "vivo_dias": 14,
+   "vivo_ret": 3.21,
+   "vivo_pos": 55,
+   "vivo_dias": 15,
    "ops": 99.0
   }
  ],
@@ -293,7 +293,7 @@
    "bn_dd": -2.2,
    "bn_n": 10,
    "bn_pf": 15.42,
-   "vivo_ret": -11.13
+   "vivo_ret": -12.73
   },
   {
    "a": "META",
@@ -305,7 +305,7 @@
    "bn_dd": -1.4,
    "bn_n": 22,
    "bn_pf": 6.83,
-   "vivo_ret": 2.82
+   "vivo_ret": 4.28
   },
   {
    "a": "GOOGL",
@@ -317,7 +317,7 @@
    "bn_dd": -1.6,
    "bn_n": 21,
    "bn_pf": 5.45,
-   "vivo_ret": 2.68
+   "vivo_ret": 6.29
   },
   {
    "a": "AGPU",
@@ -329,7 +329,7 @@
    "bn_dd": -9.3,
    "bn_n": 47,
    "bn_pf": 2.53,
-   "vivo_ret": -9.42
+   "vivo_ret": -11.05
   },
   {
    "a": "INTC",
@@ -365,7 +365,7 @@
    "bn_dd": -1.5,
    "bn_n": 22,
    "bn_pf": 3.18,
-   "vivo_ret": 2.02
+   "vivo_ret": 3.69
   },
   {
    "a": "TSM",
@@ -377,7 +377,7 @@
    "bn_dd": -3.9,
    "bn_n": 20,
    "bn_pf": 3.17,
-   "vivo_ret": -3.2
+   "vivo_ret": -2.01
   },
   {
    "a": "AGPU",
@@ -389,7 +389,7 @@
    "bn_dd": -3.1,
    "bn_n": 10,
    "bn_pf": 4.9,
-   "vivo_ret": -8.84
+   "vivo_ret": -9.43
   },
   {
    "a": "MSFT",
@@ -413,7 +413,7 @@
    "bn_dd": -2.9,
    "bn_n": 25,
    "bn_pf": 3.07,
-   "vivo_ret": -7.26
+   "vivo_ret": -5.41
   },
   {
    "a": "LITE",
@@ -425,7 +425,7 @@
    "bn_dd": -11.4,
    "bn_n": 48,
    "bn_pf": 1.92,
-   "vivo_ret": -7.81
+   "vivo_ret": -7.88
   },
   {
    "a": "PLTR",
@@ -437,7 +437,7 @@
    "bn_dd": -2.7,
    "bn_n": 22,
    "bn_pf": 2.91,
-   "vivo_ret": 0.05
+   "vivo_ret": 0.63
   },
   {
    "a": "AGPU",
@@ -461,7 +461,7 @@
    "bn_dd": -8.3,
    "bn_n": 20,
    "bn_pf": 2.41,
-   "vivo_ret": -4.69
+   "vivo_ret": -5.76
   },
   {
    "a": "AXTI",
@@ -473,7 +473,7 @@
    "bn_dd": -7.9,
    "bn_n": 19,
    "bn_pf": 1.88,
-   "vivo_ret": -7.89
+   "vivo_ret": -8.23
   },
   {
    "a": "TSLA",
@@ -485,7 +485,7 @@
    "bn_dd": -4.2,
    "bn_n": 25,
    "bn_pf": 2.61,
-   "vivo_ret": -7.78
+   "vivo_ret": -5.87
   },
   {
    "a": "QQQ",
@@ -497,7 +497,7 @@
    "bn_dd": -2.3,
    "bn_n": 22,
    "bn_pf": 2.19,
-   "vivo_ret": -1.26
+   "vivo_ret": -0.96
   },
   {
    "a": "AGPU",
@@ -509,7 +509,7 @@
    "bn_dd": -5.0,
    "bn_n": 10,
    "bn_pf": 2.74,
-   "vivo_ret": -8.74
+   "vivo_ret": -9.03
   },
   {
    "a": "QQQ",
@@ -521,21 +521,21 @@
    "bn_dd": -2.5,
    "bn_n": 22,
    "bn_pf": 2.38,
-   "vivo_ret": -0.41
+   "vivo_ret": -0.38
   }
  ],
  "top_vivo": [
   {
-   "a": "COHR",
-   "f": "ruptura",
-   "v": "máximo de 20 días + moonbag",
-   "hist_anual": 14.5,
-   "hist_dd": -48.8,
-   "bn_ret": -30.9,
-   "bn_dd": -40.5,
-   "bn_n": 2,
-   "bn_pf": 0.0,
-   "vivo_ret": 20.91
+   "a": "SNDK",
+   "f": "rebote",
+   "v": "la primera hora cae 2%+, sale al cierre",
+   "hist_anual": null,
+   "hist_dd": null,
+   "bn_ret": 0.13,
+   "bn_dd": -18.1,
+   "bn_n": 38,
+   "bn_pf": 1.05,
+   "vivo_ret": 23.36
   },
   {
    "a": "AVGO",
@@ -547,7 +547,7 @@
    "bn_dd": -41.8,
    "bn_n": 3,
    "bn_pf": 0.0,
-   "vivo_ret": 20.52
+   "vivo_ret": 23.16
   },
   {
    "a": "COHR",
@@ -562,16 +562,16 @@
    "vivo_ret": 19.29
   },
   {
-   "a": "SNDK",
-   "f": "rebote",
-   "v": "la primera hora cae 2%+, sale al cierre",
-   "hist_anual": null,
-   "hist_dd": null,
-   "bn_ret": 0.13,
-   "bn_dd": -18.1,
-   "bn_n": 38,
-   "bn_pf": 1.05,
-   "vivo_ret": 19.12
+   "a": "COHR",
+   "f": "ruptura",
+   "v": "máximo de 20 días + moonbag",
+   "hist_anual": 14.5,
+   "hist_dd": -48.8,
+   "bn_ret": -30.9,
+   "bn_dd": -40.5,
+   "bn_n": 2,
+   "bn_pf": 0.0,
+   "vivo_ret": 17.11
   },
   {
    "a": "PLTR",
@@ -583,7 +583,31 @@
    "bn_dd": -16.3,
    "bn_n": 1,
    "bn_pf": 9.99,
-   "vivo_ret": 15.08
+   "vivo_ret": 16.53
+  },
+  {
+   "a": "AAOI",
+   "f": "rebote",
+   "v": "la primera hora cae 2%+, sale al cierre",
+   "hist_anual": null,
+   "hist_dd": null,
+   "bn_ret": -8.98,
+   "bn_dd": -23.0,
+   "bn_n": 40,
+   "bn_pf": 0.9,
+   "vivo_ret": 15.21
+  },
+  {
+   "a": "META",
+   "f": "noche",
+   "v": "siempre",
+   "hist_anual": -12.5,
+   "hist_dd": -76.9,
+   "bn_ret": 12.08,
+   "bn_dd": -14.3,
+   "bn_n": 106,
+   "bn_pf": 1.23,
+   "vivo_ret": 15.2
   },
   {
    "a": "AAOI",
@@ -598,28 +622,40 @@
    "vivo_ret": 14.7
   },
   {
-   "a": "AAOI",
-   "f": "rebote",
-   "v": "la primera hora cae 2%+, sale al cierre",
-   "hist_anual": null,
-   "hist_dd": null,
-   "bn_ret": -8.98,
-   "bn_dd": -23.0,
-   "bn_n": 40,
-   "bn_pf": 0.9,
-   "vivo_ret": 14.64
-  },
-  {
    "a": "META",
    "f": "noche",
+   "v": "solo con tendencia prendida",
+   "hist_anual": -5.2,
+   "hist_dd": -40.6,
+   "bn_ret": -5.23,
+   "bn_dd": -15.7,
+   "bn_n": 63,
+   "bn_pf": 0.89,
+   "vivo_ret": 13.85
+  },
+  {
+   "a": "MRNA",
+   "f": "noche",
+   "v": "solo con tendencia prendida",
+   "hist_anual": -27.7,
+   "hist_dd": -88.0,
+   "bn_ret": -20.37,
+   "bn_dd": -35.6,
+   "bn_n": 61,
+   "bn_pf": 0.66,
+   "vivo_ret": 12.12
+  },
+  {
+   "a": "MRNA",
+   "f": "noche",
    "v": "siempre",
-   "hist_anual": -12.5,
-   "hist_dd": -76.9,
-   "bn_ret": 12.08,
-   "bn_dd": -14.3,
-   "bn_n": 106,
-   "bn_pf": 1.23,
-   "vivo_ret": 13.14
+   "hist_anual": -49.5,
+   "hist_dd": -98.7,
+   "bn_ret": -20.37,
+   "bn_dd": -35.6,
+   "bn_n": 61,
+   "bn_pf": 0.66,
+   "vivo_ret": 12.04
   },
   {
    "a": "MU",
@@ -632,18 +668,6 @@
    "bn_n": 65,
    "bn_pf": 1.05,
    "vivo_ret": 11.9
-  },
-  {
-   "a": "META",
-   "f": "noche",
-   "v": "solo con tendencia prendida",
-   "hist_anual": -5.2,
-   "hist_dd": -40.6,
-   "bn_ret": -5.23,
-   "bn_dd": -15.7,
-   "bn_n": 63,
-   "bn_pf": 0.89,
-   "vivo_ret": 11.82
   },
   {
    "a": "MRNA",
@@ -670,28 +694,28 @@
    "vivo_ret": 11.68
   },
   {
-   "a": "MRNA",
-   "f": "noche",
-   "v": "solo con tendencia prendida",
-   "hist_anual": -27.7,
-   "hist_dd": -88.0,
-   "bn_ret": -20.37,
-   "bn_dd": -35.6,
-   "bn_n": 61,
-   "bn_pf": 0.66,
-   "vivo_ret": 11.07
+   "a": "META",
+   "f": "ruptura",
+   "v": "máximo de 20 días + moonbag",
+   "hist_anual": 14.0,
+   "hist_dd": -39.1,
+   "bn_ret": 9.53,
+   "bn_dd": -12.6,
+   "bn_n": 2,
+   "bn_pf": 3.92,
+   "vivo_ret": 11.34
   },
   {
-   "a": "MRNA",
-   "f": "noche",
-   "v": "siempre",
-   "hist_anual": -49.5,
-   "hist_dd": -98.7,
-   "bn_ret": -20.37,
-   "bn_dd": -35.6,
-   "bn_n": 61,
-   "bn_pf": 0.66,
-   "vivo_ret": 10.99
+   "a": "MU",
+   "f": "rebote",
+   "v": "la primera hora cae 2%+, sale al cierre",
+   "hist_anual": null,
+   "hist_dd": null,
+   "bn_ret": -3.33,
+   "bn_dd": -11.5,
+   "bn_n": 27,
+   "bn_pf": 0.94,
+   "vivo_ret": 10.76
   },
   {
    "a": "MRVL",
@@ -706,16 +730,16 @@
    "vivo_ret": 10.65
   },
   {
-   "a": "META",
+   "a": "PLTR",
    "f": "ruptura",
-   "v": "máximo de 20 días + moonbag",
-   "hist_anual": 14.0,
-   "hist_dd": -39.1,
-   "bn_ret": 9.53,
-   "bn_dd": -12.6,
-   "bn_n": 2,
-   "bn_pf": 3.92,
-   "vivo_ret": 9.79
+   "v": "máximo de 20 días + mercado prendido + moonbag",
+   "hist_anual": 20.3,
+   "hist_dd": -62.3,
+   "bn_ret": 12.03,
+   "bn_dd": -16.3,
+   "bn_n": 1,
+   "bn_pf": 9.99,
+   "vivo_ret": 10.4
   },
   {
    "a": "LITE",
@@ -727,31 +751,7 @@
    "bn_dd": -30.6,
    "bn_n": 1,
    "bn_pf": 0.0,
-   "vivo_ret": 9.66
-  },
-  {
-   "a": "PLTR",
-   "f": "ruptura",
-   "v": "máximo de 20 días + mercado prendido + moonbag",
-   "hist_anual": 20.3,
-   "hist_dd": -62.3,
-   "bn_ret": 12.03,
-   "bn_dd": -16.3,
-   "bn_n": 1,
-   "bn_pf": 9.99,
-   "vivo_ret": 9.03
-  },
-  {
-   "a": "MU",
-   "f": "rebote",
-   "v": "la primera hora cae 2%+, sale al cierre",
-   "hist_anual": null,
-   "hist_dd": null,
-   "bn_ret": -3.33,
-   "bn_dd": -11.5,
-   "bn_n": 27,
-   "bn_pf": 0.94,
-   "vivo_ret": 8.99
+   "vivo_ret": 9.15
   },
   {
    "a": "CRCL",
@@ -771,20 +771,6 @@
   "reglas": 17,
   "tabla": [
    {
-    "f": "noche",
-    "v": "solo después de un día rojo",
-    "bots": 9,
-    "hist_anual": -19.9,
-    "hist_pos": 33,
-    "hist_dd": -76.7,
-    "bn_ret": -6.9,
-    "bn_pos": 44,
-    "vivo_ret": 6.55,
-    "vivo_pos": 89,
-    "vivo_dias": 14,
-    "ops": 48
-   },
-   {
     "f": "finde",
     "v": "si el finde cae 1%+: compra domingo 20:00, vende lunes al cierre",
     "bots": 9,
@@ -793,10 +779,24 @@
     "hist_dd": null,
     "bn_ret": 0.4,
     "bn_pos": 56,
-    "vivo_ret": 4.76,
-    "vivo_pos": 33,
-    "vivo_dias": 14,
+    "vivo_ret": 6.82,
+    "vivo_pos": 100,
+    "vivo_dias": 15,
     "ops": 4
+   },
+   {
+    "f": "noche",
+    "v": "solo después de un día rojo",
+    "bots": 9,
+    "hist_anual": -19.9,
+    "hist_pos": 33,
+    "hist_dd": -76.7,
+    "bn_ret": -6.9,
+    "bn_pos": 44,
+    "vivo_ret": 6.13,
+    "vivo_pos": 78,
+    "vivo_dias": 15,
+    "ops": 48
    },
    {
     "f": "rebote",
@@ -807,9 +807,9 @@
     "hist_dd": null,
     "bn_ret": -12.2,
     "bn_pos": 22,
-    "vivo_ret": 1.52,
+    "vivo_ret": 4.26,
     "vivo_pos": 56,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 27
    },
    {
@@ -821,9 +821,9 @@
     "hist_dd": null,
     "bn_ret": -2.3,
     "bn_pos": 44,
-    "vivo_ret": 1.13,
+    "vivo_ret": 3.0,
     "vivo_pos": 44,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 13
    },
    {
@@ -837,7 +837,7 @@
     "bn_pos": 0,
     "vivo_ret": 0.0,
     "vivo_pos": 0,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 0
    },
    {
@@ -849,38 +849,10 @@
     "hist_dd": -71.9,
     "bn_ret": -9.3,
     "bn_pos": 0,
-    "vivo_ret": -1.65,
+    "vivo_ret": -1.87,
     "vivo_pos": 0,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 1
-   },
-   {
-    "f": "finde",
-    "v": "compra viernes 20:00, vende lunes en la apertura",
-    "bots": 9,
-    "hist_anual": null,
-    "hist_pos": null,
-    "hist_dd": null,
-    "bn_ret": 13.4,
-    "bn_pos": 67,
-    "vivo_ret": -2.68,
-    "vivo_pos": 22,
-    "vivo_dias": 14,
-    "ops": 19
-   },
-   {
-    "f": "rebote",
-    "v": "cae 8%+ en el día, 3 días",
-    "bots": 9,
-    "hist_anual": 0.2,
-    "hist_pos": 56,
-    "hist_dd": -76.4,
-    "bn_ret": -6.1,
-    "bn_pos": 44,
-    "vivo_ret": -3.29,
-    "vivo_pos": 33,
-    "vivo_dias": 14,
-    "ops": 9
    },
    {
     "f": "finde",
@@ -891,9 +863,23 @@
     "hist_dd": null,
     "bn_ret": -14.5,
     "bn_pos": 11,
-    "vivo_ret": -3.51,
+    "vivo_ret": -2.7,
     "vivo_pos": 33,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
+    "ops": 19
+   },
+   {
+    "f": "finde",
+    "v": "compra viernes 20:00, vende lunes en la apertura",
+    "bots": 9,
+    "hist_anual": null,
+    "hist_pos": null,
+    "hist_dd": null,
+    "bn_ret": 13.4,
+    "bn_pos": 67,
+    "vivo_ret": -3.05,
+    "vivo_pos": 22,
+    "vivo_dias": 15,
     "ops": 19
    },
    {
@@ -905,24 +891,24 @@
     "hist_dd": -70.4,
     "bn_ret": 0.0,
     "bn_pos": 11,
-    "vivo_ret": -3.7,
+    "vivo_ret": -3.72,
     "vivo_pos": 0,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 1
    },
    {
-    "f": "noche",
-    "v": "solo con tendencia prendida",
+    "f": "rebote",
+    "v": "cae 8%+ en el día, 3 días",
     "bots": 9,
-    "hist_anual": 1.7,
+    "hist_anual": 0.2,
     "hist_pos": 56,
-    "hist_dd": -68.3,
-    "bn_ret": -26.7,
-    "bn_pos": 0,
-    "vivo_ret": -3.81,
-    "vivo_pos": 11,
-    "vivo_dias": 14,
-    "ops": 29
+    "hist_dd": -76.4,
+    "bn_ret": -6.1,
+    "bn_pos": 44,
+    "vivo_ret": -3.72,
+    "vivo_pos": 33,
+    "vivo_dias": 15,
+    "ops": 9
    },
    {
     "f": "ruptura",
@@ -933,9 +919,9 @@
     "hist_dd": -69.3,
     "bn_ret": -9.3,
     "bn_pos": 11,
-    "vivo_ret": -3.88,
+    "vivo_ret": -4.08,
     "vivo_pos": 11,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 1
    },
    {
@@ -947,10 +933,24 @@
     "hist_dd": null,
     "bn_ret": -36.6,
     "bn_pos": 33,
-    "vivo_ret": -4.18,
+    "vivo_ret": -4.23,
     "vivo_pos": 11,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 34
+   },
+   {
+    "f": "noche",
+    "v": "solo con tendencia prendida",
+    "bots": 9,
+    "hist_anual": 1.7,
+    "hist_pos": 56,
+    "hist_dd": -68.3,
+    "bn_ret": -26.7,
+    "bn_pos": 0,
+    "vivo_ret": -4.48,
+    "vivo_pos": 11,
+    "vivo_dias": 15,
+    "ops": 29
    },
    {
     "f": "finde",
@@ -961,9 +961,9 @@
     "hist_dd": -64.0,
     "bn_ret": 10.6,
     "bn_pos": 67,
-    "vivo_ret": -4.74,
+    "vivo_ret": -4.98,
     "vivo_pos": 22,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 19
    },
    {
@@ -975,9 +975,9 @@
     "hist_dd": -84.5,
     "bn_ret": -8.7,
     "bn_pos": 33,
-    "vivo_ret": -8.45,
+    "vivo_ret": -8.43,
     "vivo_pos": 22,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 10
    },
    {
@@ -989,9 +989,9 @@
     "hist_dd": -83.7,
     "bn_ret": -19.7,
     "bn_pos": 11,
-    "vivo_ret": -10.73,
-    "vivo_pos": 0,
-    "vivo_dias": 14,
+    "vivo_ret": -11.06,
+    "vivo_pos": 11,
+    "vivo_dias": 15,
     "ops": 91
    },
    {
@@ -1003,9 +1003,9 @@
     "hist_dd": -62.0,
     "bn_ret": -10.0,
     "bn_pos": 33,
-    "vivo_ret": -15.96,
+    "vivo_ret": -15.84,
     "vivo_pos": 0,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 40
    }
   ],
@@ -1019,9 +1019,9 @@
     "hist_dd": -92.0,
     "bn_ret": -64.2,
     "bn_pos": 22,
-    "vivo_ret": 1.09,
+    "vivo_ret": 0.96,
     "vivo_pos": 44,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 1
    },
    {
@@ -1033,9 +1033,9 @@
     "hist_dd": -92.8,
     "bn_ret": -67.2,
     "bn_pos": 33,
-    "vivo_ret": 9.63,
+    "vivo_ret": 9.43,
     "vivo_pos": 67,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 91
    }
   ],
@@ -1050,7 +1050,7 @@
     "bn_dd": -6.8,
     "bn_n": 19,
     "bn_pf": 3.08,
-    "vivo_ret": -3.58
+    "vivo_ret": -2.13
    },
    {
     "a": "TQQQ",
@@ -1062,7 +1062,7 @@
     "bn_dd": -6.9,
     "bn_n": 19,
     "bn_pf": 3.11,
-    "vivo_ret": -0.9
+    "vivo_ret": -0.27
    },
    {
     "a": "KORU",
@@ -1074,7 +1074,7 @@
     "bn_dd": -19.1,
     "bn_n": 19,
     "bn_pf": 2.23,
-    "vivo_ret": -2.59
+    "vivo_ret": 0.49
    },
    {
     "a": "SOXL",
@@ -1086,7 +1086,7 @@
     "bn_dd": -17.3,
     "bn_n": 21,
     "bn_pf": 1.81,
-    "vivo_ret": -12.46
+    "vivo_ret": -13.46
    },
    {
     "a": "KORU",
@@ -1098,7 +1098,7 @@
     "bn_dd": -22.9,
     "bn_n": 19,
     "bn_pf": 2.06,
-    "vivo_ret": -10.07
+    "vivo_ret": -5.94
    },
    {
     "a": "SOXL",
@@ -1110,7 +1110,7 @@
     "bn_dd": -17.4,
     "bn_n": 21,
     "bn_pf": 1.77,
-    "vivo_ret": -8.39
+    "vivo_ret": -10.05
    },
    {
     "a": "MVLL",
@@ -1122,7 +1122,7 @@
     "bn_dd": -21.4,
     "bn_n": 19,
     "bn_pf": 1.78,
-    "vivo_ret": -2.53
+    "vivo_ret": -3.43
    },
    {
     "a": "TQQQ",
@@ -1139,6 +1139,18 @@
   ],
   "top_vivo": [
    {
+    "a": "MUU",
+    "f": "rebote",
+    "v": "la primera hora cae 2%+, sale al cierre",
+    "hist_anual": null,
+    "hist_dd": null,
+    "bn_ret": -19.85,
+    "bn_dd": -39.3,
+    "bn_n": 36,
+    "bn_pf": 0.82,
+    "vivo_ret": 29.87
+   },
+   {
     "a": "SOXS",
     "f": "finde",
     "v": "si el finde cae 1%+: compra domingo 20:00, vende lunes al cierre",
@@ -1151,16 +1163,16 @@
     "vivo_ret": 27.07
    },
    {
-    "a": "MUU",
+    "a": "INTW",
     "f": "rebote",
     "v": "la primera hora cae 2%+, sale al cierre",
     "hist_anual": null,
     "hist_dd": null,
-    "bn_ret": -19.85,
-    "bn_dd": -39.3,
-    "bn_n": 36,
-    "bn_pf": 0.82,
-    "vivo_ret": 26.32
+    "bn_ret": 3.43,
+    "bn_dd": -18.6,
+    "bn_n": 32,
+    "bn_pf": 1.13,
+    "vivo_ret": 24.35
    },
    {
     "a": "MVLL",
@@ -1187,6 +1199,18 @@
     "vivo_ret": 23.28
    },
    {
+    "a": "INTW",
+    "f": "rebote",
+    "v": "la primera hora cae 4%+, sale al cierre",
+    "hist_anual": null,
+    "hist_dd": null,
+    "bn_ret": 6.29,
+    "bn_dd": -13.3,
+    "bn_n": 16,
+    "bn_pf": 1.27,
+    "vivo_ret": 22.41
+   },
+   {
     "a": "SOXL",
     "f": "rebote",
     "v": "cae 8%+ en el día, 3 días",
@@ -1199,30 +1223,6 @@
     "vivo_ret": 19.03
    },
    {
-    "a": "INTW",
-    "f": "rebote",
-    "v": "la primera hora cae 2%+, sale al cierre",
-    "hist_anual": null,
-    "hist_dd": null,
-    "bn_ret": 3.43,
-    "bn_dd": -18.6,
-    "bn_n": 32,
-    "bn_pf": 1.13,
-    "vivo_ret": 15.76
-   },
-   {
-    "a": "SOXS",
-    "f": "finde",
-    "v": "compra domingo 20:00, vende lunes en la apertura",
-    "hist_anual": null,
-    "hist_dd": null,
-    "bn_ret": -34.89,
-    "bn_dd": -47.0,
-    "bn_n": 18,
-    "bn_pf": 0.65,
-    "vivo_ret": 15.46
-   },
-   {
     "a": "SOXS",
     "f": "noche",
     "v": "solo después de un día rojo",
@@ -1232,11 +1232,11 @@
     "bn_dd": -28.9,
     "bn_n": 40,
     "bn_pf": 1.04,
-    "vivo_ret": 14.44
+    "vivo_ret": 15.68
    }
   ],
-  "equity_promedio": 969.05,
-  "vivo_en_positivo": 23,
+  "equity_promedio": 971.8,
+  "vivo_en_positivo": 27,
   "activos": [
    "INTW",
    "KORU",
@@ -1262,9 +1262,9 @@
     "hist_dd": null,
     "bn_ret": -9.6,
     "bn_pos": 9,
-    "vivo_ret": 0.95,
-    "vivo_pos": 55,
-    "vivo_dias": 14,
+    "vivo_ret": 0.69,
+    "vivo_pos": 53,
+    "vivo_dias": 15,
     "ops": 41
    },
    {
@@ -1278,7 +1278,7 @@
     "bn_pos": 0,
     "vivo_ret": 0.62,
     "vivo_pos": 67,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 6
    },
    {
@@ -1292,7 +1292,7 @@
     "bn_pos": 15,
     "vivo_ret": 0.53,
     "vivo_pos": 47,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 22
    },
    {
@@ -1304,9 +1304,9 @@
     "hist_dd": -64.4,
     "bn_ret": -24.6,
     "bn_pos": 11,
-    "vivo_ret": 0.22,
-    "vivo_pos": 26,
-    "vivo_dias": 14,
+    "vivo_ret": 0.25,
+    "vivo_pos": 30,
+    "vivo_dias": 15,
     "ops": 2
    },
    {
@@ -1318,9 +1318,9 @@
     "hist_dd": -35.8,
     "bn_ret": 0.0,
     "bn_pos": 38,
-    "vivo_ret": 0.05,
+    "vivo_ret": 0.09,
     "vivo_pos": 4,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 1
    },
    {
@@ -1332,9 +1332,9 @@
     "hist_dd": -31.2,
     "bn_ret": 0.0,
     "bn_pos": 36,
-    "vivo_ret": 0.03,
-    "vivo_pos": 2,
-    "vivo_dias": 14,
+    "vivo_ret": 0.07,
+    "vivo_pos": 4,
+    "vivo_dias": 15,
     "ops": 1
    },
    {
@@ -1348,7 +1348,7 @@
     "bn_pos": 0,
     "vivo_ret": 0.0,
     "vivo_pos": 0,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 0
    },
    {
@@ -1362,22 +1362,8 @@
     "bn_pos": 0,
     "vivo_ret": 0.0,
     "vivo_pos": 0,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 5
-   },
-   {
-    "f": "encendido",
-    "v": "tendencia corta (21-42 días)",
-    "bots": 47,
-    "hist_anual": 10.6,
-    "hist_pos": 81,
-    "hist_dd": -56.4,
-    "bn_ret": -16.4,
-    "bn_pos": 19,
-    "vivo_ret": -0.02,
-    "vivo_pos": 32,
-    "vivo_dias": 14,
-    "ops": 4
    },
    {
     "f": "ruptura",
@@ -1388,10 +1374,24 @@
     "hist_dd": -36.5,
     "bn_ret": 0.0,
     "bn_pos": 13,
-    "vivo_ret": -0.11,
+    "vivo_ret": -0.06,
     "vivo_pos": 2,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 1
+   },
+   {
+    "f": "encendido",
+    "v": "tendencia corta (21-42 días)",
+    "bots": 47,
+    "hist_anual": 10.6,
+    "hist_pos": 81,
+    "hist_dd": -56.4,
+    "bn_ret": -16.4,
+    "bn_pos": 19,
+    "vivo_ret": -0.15,
+    "vivo_pos": 28,
+    "vivo_dias": 15,
+    "ops": 4
    },
    {
     "f": "intradia",
@@ -1402,9 +1402,9 @@
     "hist_dd": null,
     "bn_ret": -9.4,
     "bn_pos": 19,
-    "vivo_ret": -0.15,
+    "vivo_ret": -0.32,
     "vivo_pos": 45,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 35
    },
    {
@@ -1416,24 +1416,10 @@
     "hist_dd": -54.9,
     "bn_ret": -7.2,
     "bn_pos": 30,
-    "vivo_ret": -0.36,
-    "vivo_pos": 13,
-    "vivo_dias": 14,
+    "vivo_ret": -0.35,
+    "vivo_pos": 11,
+    "vivo_dias": 15,
     "ops": 1
-   },
-   {
-    "f": "ruptura",
-    "v": "máximo de 20 días",
-    "bots": 47,
-    "hist_anual": 12.1,
-    "hist_pos": 83,
-    "hist_dd": -58.2,
-    "bn_ret": -8.4,
-    "bn_pos": 32,
-    "vivo_ret": -0.9,
-    "vivo_pos": 19,
-    "vivo_dias": 14,
-    "ops": 2
    },
    {
     "f": "salto",
@@ -1444,9 +1430,9 @@
     "hist_dd": -36.1,
     "bn_ret": 0.0,
     "bn_pos": 34,
-    "vivo_ret": -0.98,
-    "vivo_pos": 2,
-    "vivo_dias": 14,
+    "vivo_ret": -0.93,
+    "vivo_pos": 4,
+    "vivo_dias": 15,
     "ops": 1
    },
    {
@@ -1458,10 +1444,24 @@
     "hist_dd": -41.8,
     "bn_ret": -3.0,
     "bn_pos": 15,
-    "vivo_ret": -1.08,
+    "vivo_ret": -0.99,
     "vivo_pos": 4,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 1
+   },
+   {
+    "f": "ruptura",
+    "v": "máximo de 20 días",
+    "bots": 47,
+    "hist_anual": 12.1,
+    "hist_pos": 83,
+    "hist_dd": -58.2,
+    "bn_ret": -8.4,
+    "bn_pos": 32,
+    "vivo_ret": -0.99,
+    "vivo_pos": 19,
+    "vivo_dias": 15,
+    "ops": 2
    },
    {
     "f": "salto",
@@ -1472,9 +1472,9 @@
     "hist_dd": -42.2,
     "bn_ret": 0.0,
     "bn_pos": 36,
-    "vivo_ret": -1.13,
+    "vivo_ret": -1.08,
     "vivo_pos": 2,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 1
    },
    {
@@ -1486,9 +1486,9 @@
     "hist_dd": -88.7,
     "bn_ret": -7.2,
     "bn_pos": 0,
-    "vivo_ret": -5.63,
+    "vivo_ret": -5.34,
     "vivo_pos": 43,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 1
    },
    {
@@ -1502,7 +1502,7 @@
     "bn_pos": 0,
     "vivo_ret": -12.84,
     "vivo_pos": 0,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 8
    },
    {
@@ -1514,9 +1514,9 @@
     "hist_dd": -95.5,
     "bn_ret": 6.4,
     "bn_pos": 67,
-    "vivo_ret": -16.03,
+    "vivo_ret": -16.84,
     "vivo_pos": 0,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 5
    },
    {
@@ -1528,9 +1528,9 @@
     "hist_dd": -94.5,
     "bn_ret": -30.1,
     "bn_pos": 14,
-    "vivo_ret": -19.59,
+    "vivo_ret": -19.45,
     "vivo_pos": 0,
-    "vivo_dias": 14,
+    "vivo_dias": 15,
     "ops": 9
    }
   ]
