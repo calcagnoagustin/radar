@@ -1,44 +1,44 @@
 {
- "generated_at": "2026-12-22T13:46",
+ "generated_at": "2026-12-22T14:01",
  "fuente": "Inviu cuenta 88152, vista MEP (precio promedio convertido al dolar MEP del dia de cada operacion)",
  "tenencias_al": "2026-12-22",
  "cuenta_desde": "2021-06",
  "mep": 1664.9,
  "meta_usd": 1115000,
- "total_usd": 2297.2,
- "costo_usd": 2112.79,
- "gan_usd": 184.41,
- "total_ars": 3824721,
- "cash_usd": 133.76,
+ "total_usd": 2297.44,
+ "costo_usd": 2112.78,
+ "gan_usd": 184.66,
+ "total_ars": 3825125,
+ "cash_usd": 51.45,
  "clases": {
   "nucleo": {
    "nom": "Nucleo global (indices)",
-   "val_usd": 1456.85,
-   "peso": 0.6784,
+   "val_usd": 1505.54,
+   "peso": 0.6751,
    "objetivo": 0.72
   },
   "conviccion": {
    "nom": "Conviccion (empresas/tematicos)",
-   "val_usd": 218.51,
-   "peso": 0.1018,
+   "val_usd": 245.38,
+   "peso": 0.11,
    "objetivo": 0.08
   },
   "argentina": {
    "nom": "Acciones argentinas",
    "val_usd": 387.91,
-   "peso": 0.1806,
+   "peso": 0.1739,
    "objetivo": 0.08
   },
   "bonos": {
    "nom": "Bonos USD argentinos",
    "val_usd": 70.25,
-   "peso": 0.0327,
+   "peso": 0.0315,
    "objetivo": 0.04
   },
   "oro": {
    "nom": "Oro",
-   "val_usd": 13.98,
-   "peso": 0.0065,
+   "val_usd": 20.97,
+   "peso": 0.0094,
    "objetivo": 0.08
   },
   "liquidez": {
@@ -53,11 +53,11 @@
    "t": "SPY",
    "nom": "S&P 500",
    "cls": "nucleo",
-   "q": 85,
+   "q": 86,
    "ars": 21470.0,
-   "val_usd": 1096.1,
-   "cost_usd": 913.54,
-   "gan_usd": 182.56
+   "val_usd": 1108.99,
+   "cost_usd": 926.52,
+   "gan_usd": 182.47
   },
   {
    "t": "YPFD",
@@ -78,6 +78,16 @@
    "val_usd": 143.1,
    "cost_usd": 166.13,
    "gan_usd": -23.03
+  },
+  {
+   "t": "QQQ",
+   "nom": "Nasdaq 100 (QQQ)",
+   "cls": "nucleo",
+   "q": 3,
+   "ars": 59600.0,
+   "val_usd": 107.39,
+   "cost_usd": 101.46,
+   "gan_usd": 5.93
   },
   {
    "t": "BYMA",
@@ -120,16 +130,6 @@
    "gan_usd": 18.36
   },
   {
-   "t": "QQQ",
-   "nom": "Nasdaq 100 (QQQ)",
-   "cls": "nucleo",
-   "q": 2,
-   "ars": 59600.0,
-   "val_usd": 71.59,
-   "cost_usd": 65.68,
-   "gan_usd": 5.91
-  },
-  {
    "t": "TGNO4",
    "nom": "TGN",
    "cls": "argentina",
@@ -140,14 +140,24 @@
    "gan_usd": -10.68
   },
   {
+   "t": "ANT",
+   "nom": "Anthropic",
+   "cls": "conviccion",
+   "q": 6,
+   "ars": 17190.0,
+   "val_usd": 61.95,
+   "cost_usd": 43.4,
+   "gan_usd": 18.55
+  },
+  {
    "t": "NVDA",
    "nom": "NVIDIA",
    "cls": "conviccion",
-   "q": 8,
+   "q": 9,
    "ars": 10350.0,
-   "val_usd": 49.73,
-   "cost_usd": 56.98,
-   "gan_usd": -7.25
+   "val_usd": 55.95,
+   "cost_usd": 62.97,
+   "gan_usd": -7.02
   },
   {
    "t": "GD35",
@@ -158,16 +168,6 @@
    "val_usd": 49.14,
    "cost_usd": 52.01,
    "gan_usd": -2.87
-  },
-  {
-   "t": "ANT",
-   "nom": "Anthropic",
-   "cls": "conviccion",
-   "q": 4,
-   "ars": 17190.0,
-   "val_usd": 41.3,
-   "cost_usd": 22.88,
-   "gan_usd": 18.42
   },
   {
    "t": "TSLA",
@@ -190,6 +190,16 @@
    "gan_usd": 0.97
   },
   {
+   "t": "GLD",
+   "nom": "Oro (GLD)",
+   "cls": "oro",
+   "q": 3,
+   "ars": 11640.0,
+   "val_usd": 20.97,
+   "cost_usd": 20.66,
+   "gan_usd": 0.32
+  },
+  {
    "t": "FCI",
    "nom": "Fondos comunes (Schroders, Galileo, FIMA)",
    "cls": "liquidez",
@@ -198,16 +208,6 @@
    "val_usd": 15.94,
    "cost_usd": 12.98,
    "gan_usd": 2.96
-  },
-  {
-   "t": "GLD",
-   "nom": "Oro (GLD)",
-   "cls": "oro",
-   "q": 2,
-   "ars": 11640.0,
-   "val_usd": 13.98,
-   "cost_usd": 13.63,
-   "gan_usd": 0.35
   },
   {
    "t": "CEPU",
@@ -352,8 +352,8 @@
   "anio": "2026",
   "inicio_usd": 1294.79,
   "aportes_usd": 1002.94,
-  "resultado_usd": -0.53,
-  "rend_pct": -0.03,
+  "resultado_usd": -0.29,
+  "rend_pct": -0.02,
   "nota": "Rendimiento simple: resultado / (valor inicial + mitad de los aportes). Inviu (TWR) da 10,15% al 19/10.",
   "spy_ytd_pct": 8.46,
   "twr_inviu_pct": 10.15
@@ -1385,7 +1385,7 @@
   ],
   [
    "2026-12-22",
-   2297.2
+   2297.44
   ]
  ],
  "mensual": [
@@ -1503,10 +1503,10 @@
    "mes": "dic 26",
    "ym": "2026-12",
    "inicio": 2240.31,
-   "fin": 2297.2,
+   "fin": 2297.44,
    "aporte": 0,
-   "resultado": 56.89,
-   "pct": 2.54,
+   "resultado": 57.13,
+   "pct": 2.55,
    "spy_pct": 0.13
   }
  ],
@@ -1561,43 +1561,53 @@
   },
   {
    "ym": "2026-12",
-   "estado": "pendiente",
+   "estado": "hecha",
    "turbo": 1,
    "plan": "1 SPY, 1 QQQ, 1 GLD, 3 ANT, 4 NVDA",
-   "estimado": [
+   "fecha": "2026-12-22",
+   "items": [
     {
      "t": "SPY",
      "q": 1,
-     "precio_ars": 21470,
-     "ars": 21470
+     "ars": 21615.65,
+     "precio_ars": 21615.65,
+     "usd": 12.98
     },
     {
      "t": "QQQ",
      "q": 1,
-     "precio_ars": 59600,
-     "ars": 59600
+     "ars": 59577.06,
+     "precio_ars": 59577.06,
+     "usd": 35.78
     },
     {
      "t": "GLD",
      "q": 1,
-     "precio_ars": 11640,
-     "ars": 11640
+     "ars": 11703.0,
+     "precio_ars": 11703.0,
+     "usd": 7.03
     },
     {
      "t": "ANT",
-     "q": 3,
-     "precio_ars": 17190,
-     "ars": 51570
+     "q": 2,
+     "ars": 34168.3,
+     "precio_ars": 17084.15,
+     "usd": 20.52
     },
     {
      "t": "NVDA",
-     "q": 4,
-     "precio_ars": 10350,
-     "ars": 41400
+     "q": 1,
+     "ars": 9973.34,
+     "precio_ars": 9973.34,
+     "usd": 5.99
     }
    ],
-   "estimado_ars": 185680,
-   "estimado_usd": 112
+   "total_ars": 137037.35,
+   "total_usd": 82.31,
+   "mep": 1664.95,
+   "nota": "De la lista quedaron sin comprar 1 ANT y 3 NVDA.",
+   "verificado": "2026-12-22 en Inviu > Operaciones",
+   "marcada": "2026-12-22"
   }
  ],
  "mira": {
