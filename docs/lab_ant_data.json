@@ -1,0 +1,42 @@
+{
+ "generated_at": "2026-12-22T14:22",
+ "q": 6,
+ "avg_usd": 7.2332,
+ "cedear_ars": 17190.0,
+ "mep": 1664.9,
+ "ratio": 15,
+ "accion_usd": 154.87,
+ "fondo_usd": 2297.44,
+ "aporte_normal_usd": 100,
+ "meses": 12,
+ "ritmos": [
+  0,
+  2,
+  5,
+  10
+ ],
+ "escenarios": [
+  {
+   "n": "Piso",
+   "usd": 90,
+   "f": "analista mas bajo"
+  },
+  {
+   "n": "Promedio",
+   "usd": 153.55,
+   "f": "47 analistas (MarketBeat)"
+  },
+  {
+   "n": "Citi",
+   "usd": 185,
+   "f": "objetivo de Citi"
+  },
+  {
+   "n": "Techo",
+   "usd": 300,
+   "f": "analista mas alto"
+  }
+ ],
+ "fuente": "Objetivos de analistas a 12 meses relevados el 22/12/2026 (MarketBeat, CNBC).",
+ "regla": "El precio va en linea recta de hoy al objetivo en 12 meses y se compra una vez por mes. Estas compras van aparte del aporte normal. El resto del fondo se deja quieto (sin subas ni bajas) para ver solo el efecto de ANT. No es un pronostico."
+}
