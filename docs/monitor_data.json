@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24 09:25",
+ "generado": "2026-12-24 18:25",
  "cadena": [
   {
    "eslabon": "Energía",
@@ -231,7 +231,7 @@
     "grupo": "Energía",
     "caida_12m": -18,
     "d": "La más tranquila de la cadena.",
-    "precio_ars": 5065
+    "precio_ars": 5105
    },
    {
     "t": "SMH",
@@ -239,7 +239,7 @@
     "grupo": "Datacenters",
     "caida_12m": -40,
     "d": "Canasta de chips; se mueve mucho.",
-    "precio_ars": 15780
+    "precio_ars": 15750
    },
    {
     "t": "URA",
@@ -261,7 +261,7 @@
     "n": "Pampa Energía",
     "grupo": "Energía argentina",
     "d": "Ya tenés 9. Argentina está congelada: para sumarla hay que cambiar esa regla.",
-    "precio_ars": 5090
+    "precio_ars": 5115
    }
   ]
  },
@@ -342,7 +342,7 @@
   {
    "n": "Vigía (avisa si algo no corrió)",
    "cuando": "todos los días 13:00",
-   "ultima": "2026-12-23 13:00"
+   "ultima": "2026-12-24 13:00"
   }
  ]
 }
