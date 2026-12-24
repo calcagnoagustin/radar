@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23 18:25",
+ "generado": "2026-12-24 09:25",
  "cadena": [
   {
    "eslabon": "Energía",
@@ -197,7 +197,13 @@
    ]
   }
  ],
- "proximos": [],
+ "proximos": [
+  {
+   "t": "TSM",
+   "fecha": "2027-01-14",
+   "momento": "antes de la apertura"
+  }
+ ],
  "balances": [
   {
    "fecha": "2026-12-18",
@@ -321,7 +327,7 @@
   {
    "n": "Balances que van saliendo",
    "cuando": "lunes a sábado 9:00",
-   "ultima": "2026-12-23 09:00"
+   "ultima": "2026-12-24 09:00"
   },
   {
    "n": "Reporte por WhatsApp",
