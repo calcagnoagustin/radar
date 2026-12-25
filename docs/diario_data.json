@@ -1,86 +1,98 @@
 {
  "tapa": {
-  "titulo": "Ganesha en crisis: 20 trades con ganancia de 41 centavos por dólar",
-  "bajada": "El bot de cripto quema plata en vivo. Pescador sigue parado hace 25 días. En el torneo, rebotes ganan más que rupturas.",
+  "titulo": "El Retiro real queda US$ 213 detrás del modelo",
+  "bajada": "El modelo gana 6,19% y el Retiro real pierde 5,69%, con los mismos aportes. En el torneo, solo cerca de 2 de cada 10 bots están en positivo.",
   "tono": "mal"
  },
  "pruebas": [
   {
    "bot": "Fondo Abundancia",
    "estado": "recuperando",
-   "titular": "Cartera balanceada pierde USD 78 en diciembre",
-   "por_que": "Semáforos en tormenta (acciones y cripto). En el mes ganó 0,65% pese a máxima caída de -8,22%.",
-   "esperanza": "Próxima rotación el 1 ene puede traer aire. Los 11 de 23 días al alza sugieren todavía hay comprador.",
-   "numero": "-$78.29 en el año; +$7.92 en diciembre"
+   "titular": "Diciembre suma un poco, el total sigue abajo",
+   "por_que": "En diciembre gana US$ 8 (0,65%), pero desde el inicio pierde US$ 78 sobre US$ 1307 puestos. En el mes llegó a tener una peor caída de 8,22%.",
+   "esperanza": "Tiene que recuperar los US$ 78 que le faltan. Los semáforos de acciones y cripto marcan tormenta, aunque son solo informativos, y la próxima rotación es el 1 de enero.",
+   "numero": "-US$ 78 en total"
   },
   {
-   "bot": "Ganesha (cripto)",
+   "bot": "Ganesha",
    "estado": "mal",
-   "titular": "Últimas 20 operaciones: por cada dólar que pierde gana 41 centavos",
-   "por_que": "Win rate 35%, pero gana solo 41 centavos por dólar perdido. Pérdida acumulada en las últimas 20 ops: -$40.31.",
-   "esperanza": "Sin cambio, el sistema sigue quemando. Necesita volver a papel o recalibrar el filtro de entrada.",
-   "numero": "Gana 41 centavos/dólar; -$40.31 últimas 20 ops"
+   "titular": "Las últimas 20 operaciones siguen flojas",
+   "por_que": "En las últimas 20, por cada dólar que pierde gana 41 centavos, y en toda su historia 87. En los últimos 30 días hubo una sola operación, que ganó.",
+   "esperanza": "Hay una pista para probar: las monedas muy movedizas concentran las pérdidas. Con tan pocas operaciones, confirmarlo va a llevar tiempo.",
+   "numero": "-US$ 9,57 sobre lo puesto (-3,74%)"
   },
   {
    "bot": "Pescador",
    "estado": "parado",
-   "titular": "Sin datos desde el 30 de noviembre (25 días)",
-   "por_que": "Última actualización: 2026-11-30. No hay operaciones registradas en las últimas 3+ semanas.",
-   "esperanza": "Sin información reciente, no hay forma de saber si está operando o si hay lag en los datos.",
-   "numero": "Última fecha: 2026-11-30"
+   "titular": "Sin actualizar desde el 30/11",
+   "por_que": "No se actualiza desde el 30 de noviembre.",
+   "esperanza": "",
+   "numero": "25 días sin actualizar"
   },
   {
    "bot": "Pescador Chico",
    "estado": "parado",
-   "titular": "Sin datos desde octubre (77 días sin actualizar)",
-   "por_que": "Última actualización: 2026-10-09. Sistema detenido hace más de 2 meses.",
-   "esperanza": "Sin cambio en los datos, no hay nada que monitorear.",
-   "numero": "Última fecha: 2026-10-09"
+   "titular": "Sin actualizar desde el 9/10",
+   "por_que": "No se actualiza desde el 9 de octubre.",
+   "esperanza": "",
+   "numero": "77 días sin actualizar"
   },
   {
    "bot": "Torneo de reglas",
-   "estado": "bien",
-   "titular": "Rebotes viven mejor que rupturas: +1,57% vs +0,04%",
-   "por_que": "En vivo, la regla 'primer hora cae 2%+, sale al cierre' gana +1,57% (38 bots en 19 días). Rupturas a máximo ganan apenas +0,04%.",
-   "esperanza": "Los rebotes confirman que el mercado busca reversiones cortas. Seguir testando variantes de caída/horario.",
-   "numero": "Rebote +1,57% vs Ruptura +0,04%"
+   "estado": "mal",
+   "titular": "Pocos bots en positivo; los rebotes asoman",
+   "por_que": "A 19 días, cerca de 2 de cada 10 bots ganan y el bot promedio vale US$ 983. La mejor regla de la tabla, comprar si la primera hora cae 2% o más, suma 1,57%.",
+   "esperanza": "Los rebotes tienen que sostenerse con más días. Las rupturas casi no operaron (1 operación por bot), así que todavía no se pueden comparar bien.",
+   "numero": "Mejor regla: +1,57% en 19 días"
   },
   {
-   "bot": "Retiro contra modelo",
+   "bot": "Retiro contra el modelo",
    "estado": "mal",
-   "titular": "Retiro cae -5,69% mientras el modelo gana +6,19%",
-   "por_que": "Cartera real: -$102.24. Modelo SPY/QQQ/GLD/ACWI: +$111.20. Brecha: $213.44.",
-   "esperanza": "El modelo gana porque entra sin emoción. Retiro fue penalizado por sobrepeso en Argentina y cripto en tormenta.",
-   "numero": "Retiro -$102.24 vs Modelo +$111.20"
+   "titular": "El modelo sin operar le saca ventaja",
+   "por_que": "El Retiro real vale US$ 2195 y el modelo US$ 2409, con los mismos aportes y fechas. Los datos de hoy no dicen qué explica la diferencia.",
+   "esperanza": "La brecha se achica si lo que tiene el Retiro rinde más que la mezcla del modelo. Falta abrir la diferencia activo por activo para saber dónde nace.",
+   "numero": "-5,69% contra +6,19%"
   }
  ],
  "aprendio_hoy": [
-  "Ganesha tiene un problema estructural: gana solo 41 centavos por dólar perdido en las últimas 20 operaciones. Necesita pausa inmediata para recalibrar o volver a papel.",
-  "En el torneo, las reglas de rebote (caída en la primera hora, salida al cierre) viven mejor en vivo (+1,57%) que las rupturas a máximo (+0,04%). El mercado de fin de año revierte más que continúa.",
-  "Pescador y Pescador Chico están parados: uno hace 25 días, el otro hace 77. No hay datos para evaluar."
+  "En Ganesha, las 126 operaciones en monedas muy movedizas perdieron US$ 74, más que la pérdida total de US$ 46 del historial analizado.",
+  "En el torneo, haber brillado antes no alcanza: dos reglas con AGPU que venían con números altos pierden 12,73% y 17,86% desde que arrancaron.",
+  "Rebotes contra rupturas todavía no es una comparación pareja: las rupturas tienen apenas 1 operación por bot."
  ],
  "loops": [
   {
    "id": "ganesha_pf_bajo",
-   "titulo": "Ganesha: profit factor 0,41 en últimas 20 operaciones",
+   "titulo": "Ganesha: gana poco por cada dólar que pierde",
    "estado": "probando",
-   "hipotesis": "El bot está sobreapalancado o el filtro de entrada dejó pasar ruido. A ese ritmo de pérdida por ganancia, quema capital rápido.",
-   "prueba": "Medir profit factor (centavos ganados por dólar perdido) cada 20 operaciones. Si cae bajo 0,70 en vivo, trigger para pausa.",
-   "resultado": "Profit factor actual: 0,41 (peor que el histórico 0,87). Últimas 20 ops: -$40.31. En vivo desde inicio, el bot no mejoró después de calibración.",
-   "te_importa": "Si sigue así, Ganesha pierde toda la ganancia acumulada en paper en pocas semanas de operación real.",
-   "cambio_propuesto": "Propuesta: pausar Ganesha en vivo, revisar el filtro de entrada (señal) y el tamaño de posición. Testear nuevas reglas de salida en paper antes de reabrir.",
+   "hipotesis": "La regla actual de entrada puede estar dejando pasar operaciones flojas. Todavía no se sabe la causa.",
+   "prueba": "Medir cada 20 operaciones cuántos centavos gana por cada dólar que pierde. La señal de alerta es menos de 70 centavos.",
+   "resultado": "Las últimas 20 dan 41 centavos y US$ 40 de pérdida. Las 26 de los últimos 90 días dan 90 centavos. En los últimos 30 días hubo solo 1, así que falta evidencia nueva.",
+   "te_importa": "Antes de pensar en plata real, la regla tiene que ganar más de lo que pierde.",
+   "cambio_propuesto": "Dejarlo solo con plata de mentira y revisar la regla de entrada antes de darlo por bueno.",
    "abierto": "2026-12-25",
    "actualizado": "2026-12-25"
   },
   {
    "id": "rebote_vs_ruptura",
-   "titulo": "Rebotes ganan más que rupturas en fin de año",
+   "titulo": "Torneo: rebotes contra rupturas",
    "estado": "probando",
-   "hipotesis": "Con volatilidad elevada y posiciones cerradas antes de año nuevo, el mercado revierte más que continúa. Las reglas de rebote ('cae X% en la primera hora, sale al cierre') tienen más probabilidad que las de máximo de 60 días.",
-   "prueba": "Comparar retorno acumulado en vivo de reglas de rebote vs rupturas. Rebotes: +1,57% (19 días, 38 bots). Rupturas: +0,04% (18 días).",
-   "resultado": "Rebotes viven +1,57%, rupturas +0,04%. La diferencia es 39x. En historia, rupturas ganaron más (+10,9% vs rebotes sin dato), pero ahora reverso.",
-   "te_importa": "Si el patrón persiste en enero, puede cambiar el peso de reglas en el torneo hacia rebotes.",
-   "cambio_propuesto": "Propuesta: testear nuevas variantes de rebote (caída de 3% en primera hora, salida en el cierre) y compararlas contra rupturas. Mantener ambas en vivo mientras se acumula evidencia de enero.",
+   "hipotesis": "Las reglas que compran una caída y salen al cierre pueden rendir mejor que las que compran un máximo de 60 días.",
+   "prueba": "Comparar el resultado de cada grupo desde que arrancó, mirando también cuántas operaciones junta.",
+   "resultado": "La mejor regla de rebote suma 1,57% con unas 18 operaciones por bot. Las rupturas van entre -0,22% y +0,04% con 1 operación. Falta que las rupturas operen más.",
+   "te_importa": "Ayuda a saber qué tipo de regla merece seguir probándose.",
+   "cambio_propuesto": "Mantener los dos grupos sin cambios hasta que las rupturas junten más operaciones.",
+   "abierto": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
+   "id": "ganesha-movedizas",
+   "titulo": "Ganesha: filtrar monedas muy movedizas",
+   "estado": "probando",
+   "hipotesis": "Entrar en monedas cuyo movimiento típico supera el 4% empeora el resultado.",
+   "prueba": "Correr con plata de mentira una versión que las saltee y compararla con la actual en las mismas fechas.",
+   "resultado": "En 126 operaciones de ese grupo gana 23 de cada 100, pierde US$ 74 y por cada dólar que pierde gana 76 centavos. Falta probar el filtro hacia adelante.",
+   "te_importa": "Es un dato que se conoce antes de entrar, así que se puede convertir en regla.",
+   "cambio_propuesto": "Crear una variante que no entre cuando el movimiento típico de la moneda supere el 4%.",
    "abierto": "2026-12-25",
    "actualizado": "2026-12-25"
   }
@@ -88,19 +100,24 @@
  "cambios_propuestos": [
   {
    "donde": "Ganesha",
-   "cambio": "Pausar operaciones en vivo hasta recalibración",
-   "motivo": "Profit factor 0,41 significa que por cada dólar que gana, pierde 2,44. A ese ritmo, agota capital en semanas. El filtro de entrada o el tamaño de posición no está funcionando."
+   "cambio": "Probar en paralelo, con plata de mentira, una variante que saltee las monedas con movimiento típico mayor a 4%.",
+   "motivo": "Ese grupo suma 126 operaciones y US$ 74 de pérdida."
   },
   {
-   "donde": "playbook",
-   "cambio": "Registrar pausa de Ganesha como prueba de mejora de regla",
-   "motivo": "La pausa es parte del ciclo de aprendizaje: si el bot mejora en paper, se reactiva en vivo. Si no, se descarta la regla."
+   "donde": "Retiro contra el modelo",
+   "cambio": "Agregar al informe cuánto aporta cada activo a la diferencia con el modelo.",
+   "motivo": "La brecha es de US$ 213 y con los datos de hoy no se sabe de dónde sale."
+  },
+  {
+   "donde": "Pescador",
+   "cambio": "Revisar por qué Pescador y Pescador Chico dejaron de actualizarse.",
+   "motivo": "Llevan 25 y 77 días sin datos nuevos."
   }
  ],
  "fecha": "2026-12-25",
- "hora": "20:51",
- "edicion": 2,
+ "hora": "20:55",
+ "edicion": 4,
  "sin_novedades": false,
- "chequeado": "2026-12-25 20:51",
- "modelo": "claude-haiku-4-5-20251001"
+ "chequeado": "2026-12-25 20:55",
+ "modelo": "claude-sonnet-5-6"
 }
