@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24 18:25",
+ "generado": "2026-12-25 09:25",
  "cadena": [
   {
    "eslabon": "Energía",
@@ -327,7 +327,7 @@
   {
    "n": "Balances que van saliendo",
    "cuando": "lunes a sábado 9:00",
-   "ultima": "2026-12-24 09:00"
+   "ultima": "2026-12-25 09:00"
   },
   {
    "n": "Reporte por WhatsApp",
