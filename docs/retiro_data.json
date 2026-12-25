@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:05",
+ "generated_at": "2026-12-25T21:05",
  "fuente": "Inviu cuenta 88152, vista MEP (precio promedio convertido al dolar MEP del dia de cada operacion)",
  "tenencias_al": "2026-12-22",
  "cuenta_desde": "2021-06",
@@ -1402,6 +1402,10 @@
   ],
   [
    "2026-12-24",
+   2195.49
+  ],
+  [
+   "2026-12-25",
    2195.49
   ]
  ],
