@@ -31,23 +31,22 @@
     });
   }
   function boton(){
-    var s=document.getElementById("pvSec"); if(!s) return;
-    var b=document.getElementById("pvMon");
-    if(!b){
-      b=document.createElement("button"); b.id="pvMon"; s.insertBefore(b,s.firstChild);
-      b.addEventListener("click",function(e){ e.preventDefault(); e.stopPropagation(); modo=modo==="usd"?"ars":"usd"; try{localStorage.setItem(KEY,modo);}catch(x){} pintar(); pasada(); },true);
+    var h=document.getElementById("pvHead"); if(!h) return;
+    var p=document.getElementById("pvBlue");
+    if(!p){
+      p=document.createElement("div"); p.id="pvBlue"; p.setAttribute("data-pesos","1");
+      p.style.cssText="max-width:1080px;margin:-6px auto 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12.5px;color:var(--muted)";
+      p.innerHTML='<span id="pvBlueT"></span><span id="pvMon" style="flex:none;display:inline-flex;border:1px solid var(--hair);border-radius:999px;padding:3px;gap:2px"><button data-m="usd">US$</button><button data-m="ars">ARS</button></span>';
+      h.parentNode.insertBefore(p,h.nextSibling);
+      p.addEventListener("click",function(e){ var b=e.target.closest("button[data-m]"); if(!b) return; e.preventDefault(); modo=b.getAttribute("data-m"); try{localStorage.setItem(KEY,modo);}catch(x){} pintar(); pasada(); });
     }
     pintar();
   }
   function pintar(){
-    var b=document.getElementById("pvMon"); if(!b) return;
-    b.textContent=modo==="usd"?"US$":"ARS"; b.classList.toggle("on",modo==="ars");
-    b.title=blue?("D\u00f3lar blue $ "+Math.round(blue).toLocaleString("es-AR")+(fecha?" \u00b7 "+fecha:"")):"";
-    var p=document.getElementById("pvBlue");
-    if(modo==="ars"&&blue){
-      if(!p){ p=document.createElement("div"); p.id="pvBlue"; p.setAttribute("data-pesos","1"); p.style.cssText="max-width:1080px;margin:-8px auto 14px;font-size:12.5px;color:var(--muted);text-align:right"; var h=document.getElementById("pvHead"); if(h) h.parentNode.insertBefore(p,h.nextSibling); }
-      p.textContent="En pesos al d\u00f3lar blue de hoy: $ "+Math.round(blue).toLocaleString("es-AR")+(fecha?" ("+fecha+")":"");
-    } else if(p){ p.parentNode.removeChild(p); }
+    var p=document.getElementById("pvBlue"); if(!p) return;
+    var v=document.body.getAttribute("data-vista"); p.style.display=(v==="portfolio"||v==="persp")?"flex":"none";
+    Array.prototype.forEach.call(p.querySelectorAll("button[data-m]"),function(b){ var on=b.getAttribute("data-m")===modo; b.style.cssText="appearance:none;border:0;cursor:pointer;font:700 12.5px/1 'Space Grotesk',system-ui,sans-serif;padding:8px 13px;border-radius:999px;background:"+(on?"#c5e86c":"transparent")+";color:"+(on?"#0d1512":"var(--muted)"); });
+    var t=document.getElementById("pvBlueT"); if(t) t.textContent=blue?(modo==="ars"?"En pesos al d\u00f3lar blue de hoy: $ ":"D\u00f3lar blue de hoy: $ ")+Math.round(blue).toLocaleString("es-AR")+(fecha?" ("+fecha+")":""):"";
   }
   function cargar(){
     return fetch("https://dolarapi.com/v1/dolares/blue",{cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).then(function(j){
