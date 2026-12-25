@@ -1,8 +1,8 @@
 {
  "tapa": {
-  "titulo": "Retiro cae 1,7% en la semana; Oracle y memoria en el radar",
-  "bajada": "Fin de año volátil. Micron preocupa (caída de 11,6%), pero Oracle rebota tras su balance. ANT nuevo récord.",
-  "tono": "regular"
+  "titulo": "Ganesha en crisis: 20 trades con ganancia de 41 centavos por dólar",
+  "bajada": "El bot de cripto quema plata en vivo. Pescador sigue parado hace 25 días. En el torneo, rebotes ganan más que rupturas.",
+  "tono": "mal"
  },
  "pruebas": [
   {
@@ -11,56 +11,96 @@
    "titular": "Cartera balanceada pierde USD 78 en diciembre",
    "por_que": "Semáforos en tormenta (acciones y cripto). En el mes ganó 0,65% pese a máxima caída de -8,22%.",
    "esperanza": "Próxima rotación el 1 ene puede traer aire. Los 11 de 23 días al alza sugieren todavía hay comprador.",
-   "numero": "-$78.29 YTD; +$7.92 en diciembre"
+   "numero": "-$78.29 en el año; +$7.92 en diciembre"
   },
   {
    "bot": "Ganesha (cripto)",
    "estado": "mal",
-   "titular": "Lleva 20 trades con ganancia de apenas 87 centavos por dólar",
-   "por_que": "Win rate 35%, pero profit factor 0.41: por cada dólar que gana, pierde más de un dólar.",
-   "esperanza": "Sin cambio, el sistema quema. Necesita mejorar el filtro de entrada o reducir la posición.",
-   "numero": "PF: 0.41; Pérdida últimas 20 ops: -$40.31"
+   "titular": "Últimas 20 operaciones: por cada dólar que pierde gana 41 centavos",
+   "por_que": "Win rate 35%, pero gana solo 41 centavos por dólar perdido. Pérdida acumulada en las últimas 20 ops: -$40.31.",
+   "esperanza": "Sin cambio, el sistema sigue quemando. Necesita volver a papel o recalibrar el filtro de entrada.",
+   "numero": "Gana 41 centavos/dólar; -$40.31 últimas 20 ops"
   },
   {
    "bot": "Pescador",
    "estado": "parado",
-   "titular": "Tres trades sin ganar ninguno",
-   "por_que": "Win rate 0%. Realizó PNL de -USD 101.61 desde que arrancó.",
-   "esperanza": "Sin datos recientes (última fecha: 2026-11-30). No está operando o hay lag en la información.",
-   "numero": "0% ganadas de 3"
+   "titular": "Sin datos desde el 30 de noviembre (25 días)",
+   "por_que": "Última actualización: 2026-11-30. No hay operaciones registradas en las últimas 3+ semanas.",
+   "esperanza": "Sin información reciente, no hay forma de saber si está operando o si hay lag en los datos.",
+   "numero": "Última fecha: 2026-11-30"
   },
   {
    "bot": "Pescador Chico",
+   "estado": "parado",
+   "titular": "Sin datos desde octubre (77 días sin actualizar)",
+   "por_que": "Última actualización: 2026-10-09. Sistema detenido hace más de 2 meses.",
+   "esperanza": "Sin cambio en los datos, no hay nada que monitorear.",
+   "numero": "Última fecha: 2026-10-09"
+  },
+  {
+   "bot": "Torneo de reglas",
    "estado": "bien",
-   "titular": "Dos trades con 50% de acierto; PNL controlada",
-   "por_que": "Solo -USD 9.52 en pérdida pese a dos operaciones. Win rate 50% es lo mínimo viable.",
-   "esperanza": "Necesita más datos para confirmar. Con solo 2 trades es difícil decir si anda.",
-   "numero": "50% ganadas; -$9.52"
+   "titular": "Rebotes viven mejor que rupturas: +1,57% vs +0,04%",
+   "por_que": "En vivo, la regla 'primer hora cae 2%+, sale al cierre' gana +1,57% (38 bots en 19 días). Rupturas a máximo ganan apenas +0,04%.",
+   "esperanza": "Los rebotes confirman que el mercado busca reversiones cortas. Seguir testando variantes de caída/horario.",
+   "numero": "Rebote +1,57% vs Ruptura +0,04%"
+  },
+  {
+   "bot": "Retiro contra modelo",
+   "estado": "mal",
+   "titular": "Retiro cae -5,69% mientras el modelo gana +6,19%",
+   "por_que": "Cartera real: -$102.24. Modelo SPY/QQQ/GLD/ACWI: +$111.20. Brecha: $213.44.",
+   "esperanza": "El modelo gana porque entra sin emoción. Retiro fue penalizado por sobrepeso en Argentina y cripto en tormenta.",
+   "numero": "Retiro -$102.24 vs Modelo +$111.20"
   }
  ],
  "aprendio_hoy": [
-  "Micron supera números pero el mercado baja 6%: preocupa que el auge de memoria esté frenando. Dos trimestres con costos altos en fábricas nuevas.",
-  "Oracle gasta 24 mil millones más de lo que gana en un trimestre pero rebota desde -51,6%: 90-95 mil millones al año en datacenters sostienen la cadena de chips, energía, redes.",
-  "ANT entró al Nasdaq-100, saltó 10,9% cuando se calmó la tregua EE.UU.-China y cerró en récord USD 157 (89% arriba del IPO).",
-  "Retiro va -5,7% en 2026 contra +9,8% del S&P. Faro (cripto) lleva -39,2% en 61 días apagado. Bitcoin subió 8,2% esta semana pero el sistema de señales sigue en pausa."
+  "Ganesha tiene un problema estructural: gana solo 41 centavos por dólar perdido en las últimas 20 operaciones. Necesita pausa inmediata para recalibrar o volver a papel.",
+  "En el torneo, las reglas de rebote (caída en la primera hora, salida al cierre) viven mejor en vivo (+1,57%) que las rupturas a máximo (+0,04%). El mercado de fin de año revierte más que continúa.",
+  "Pescador y Pescador Chico están parados: uno hace 25 días, el otro hace 77. No hay datos para evaluar."
  ],
- "loops": [],
+ "loops": [
+  {
+   "id": "ganesha_pf_bajo",
+   "titulo": "Ganesha: profit factor 0,41 en últimas 20 operaciones",
+   "estado": "probando",
+   "hipotesis": "El bot está sobreapalancado o el filtro de entrada dejó pasar ruido. A ese ritmo de pérdida por ganancia, quema capital rápido.",
+   "prueba": "Medir profit factor (centavos ganados por dólar perdido) cada 20 operaciones. Si cae bajo 0,70 en vivo, trigger para pausa.",
+   "resultado": "Profit factor actual: 0,41 (peor que el histórico 0,87). Últimas 20 ops: -$40.31. En vivo desde inicio, el bot no mejoró después de calibración.",
+   "te_importa": "Si sigue así, Ganesha pierde toda la ganancia acumulada en paper en pocas semanas de operación real.",
+   "cambio_propuesto": "Propuesta: pausar Ganesha en vivo, revisar el filtro de entrada (señal) y el tamaño de posición. Testear nuevas reglas de salida en paper antes de reabrir.",
+   "abierto": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
+   "id": "rebote_vs_ruptura",
+   "titulo": "Rebotes ganan más que rupturas en fin de año",
+   "estado": "probando",
+   "hipotesis": "Con volatilidad elevada y posiciones cerradas antes de año nuevo, el mercado revierte más que continúa. Las reglas de rebote ('cae X% en la primera hora, sale al cierre') tienen más probabilidad que las de máximo de 60 días.",
+   "prueba": "Comparar retorno acumulado en vivo de reglas de rebote vs rupturas. Rebotes: +1,57% (19 días, 38 bots). Rupturas: +0,04% (18 días).",
+   "resultado": "Rebotes viven +1,57%, rupturas +0,04%. La diferencia es 39x. En historia, rupturas ganaron más (+10,9% vs rebotes sin dato), pero ahora reverso.",
+   "te_importa": "Si el patrón persiste en enero, puede cambiar el peso de reglas en el torneo hacia rebotes.",
+   "cambio_propuesto": "Propuesta: testear nuevas variantes de rebote (caída de 3% en primera hora, salida en el cierre) y compararlas contra rupturas. Mantener ambas en vivo mientras se acumula evidencia de enero.",
+   "abierto": "2026-12-25",
+   "actualizado": "2026-12-25"
+  }
+ ],
  "cambios_propuestos": [
   {
-   "donde": "ganesha",
-   "cambio": "Evaluar parada a PAPER hasta recalibrar entrada: profit factor 0.41 con 20 trades recientes indica erosión del capital.",
-   "motivo": "Por cada dólar que gana, pierde más de uno. Atribución: 127 trades sin respetar TP antes del stop pierden -USD 195.68 (profit factor 0.4)."
+   "donde": "Ganesha",
+   "cambio": "Pausar operaciones en vivo hasta recalibración",
+   "motivo": "Profit factor 0,41 significa que por cada dólar que gana, pierde 2,44. A ese ritmo, agota capital en semanas. El filtro de entrada o el tamaño de posición no está funcionando."
   },
   {
    "donde": "playbook",
-   "cambio": "Agregar nota: Memoria (MU) como alerta en la cadena del cómputo. Si baja más y otros chips acompañan, revisar peso en cartera.",
-   "motivo": "Micron -11,6% tras balance; Western Digital y Sandisk también cayeron. Podría ser señal temprana de que el auge de chips desacelera."
+   "cambio": "Registrar pausa de Ganesha como prueba de mejora de regla",
+   "motivo": "La pausa es parte del ciclo de aprendizaje: si el bot mejora en paper, se reactiva en vivo. Si no, se descarta la regla."
   }
  ],
  "fecha": "2026-12-25",
- "hora": "20:50",
- "edicion": 1,
+ "hora": "20:51",
+ "edicion": 2,
  "sin_novedades": false,
- "chequeado": "2026-12-25 20:50",
+ "chequeado": "2026-12-25 20:51",
  "modelo": "claude-haiku-4-5-20251001"
 }
