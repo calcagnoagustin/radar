@@ -57,14 +57,14 @@
     var P=[["Colchón",col,"#c8b478"],["Retiro",ret,"#bfd78d"],["Riesgo",rie,"#e9a45c"],["Otros",otr,"#8fa094"]];
     var C=2*Math.PI*42, off=0, arcs=P.map(function(p){var l=tot?C*p[1]/tot:0, a='<circle cx="60" cy="60" r="42" fill="none" stroke="'+p[2]+'" stroke-width="16" stroke-dasharray="'+l.toFixed(2)+' '+(C-l).toFixed(2)+'" stroke-dashoffset="'+(-off).toFixed(2)+'" transform="rotate(-90 60 60)"/>'; off+=l; return a;}).join("");
     var m6=D.col.meta_usd||0, m3=D.col.meta_1_usd||0;
-    var meta=function(n,v,m){var p=m?Math.min(100,100*v/m):0; return '<div class="mt"><div class="l"><span><b>'+n+'</b> <span style="color:var(--muted)">· meta '+f0(m)+'</span></span><b class="mono">'+p.toFixed(1)+'%</b></div><div class="bar"><i style="width:'+Math.max(1,p)+'%"></i></div></div>';};
+    var meta=function(n,v,m){var p=m?Math.min(100,100*v/m):0; return '<div class="mt"><div class="l"><span><b>'+n+'</b> <span style="color:var(--muted)">· meta </span><span style="color:var(--muted)">'+f0(m)+'</span></span><b class="mono">'+p.toFixed(1)+'%</b></div><div class="bar"><i style="width:'+Math.max(1,p)+'%"></i></div></div>';};
     var M=D.mon||{}, ideas=(M.proximos||[]).map(function(x){return [x.t,x.momento||"próximo balance",x.fecha];}).concat((M.balances||[]).map(function(x){return [x.t,x.titulo,x.fecha];})).slice(0,3);
     var p6=m6?Math.min(100,100*col/m6):0, p3=m6?100*m3/m6:0;
     h.innerHTML='<div class="rr col" data-ir="colchon"><div class="top"><div><div class="eb" style="color:#e2cf98">Colchón · lo que realmente tengo</div><div class="tot mono" style="color:#f1e3b4">'+f2(col)+'</div>'
       +'<div class="gan"><span class="chip" style="color:#e2cf98;border-color:rgba(226,207,152,.5)">cubre '+meses.toFixed(1)+' meses</span> <span style="font-weight:500;color:var(--muted);font-size:13.5px;margin-left:4px">'+p6.toFixed(1)+'% de la meta</span></div>'
       +'<div style="position:relative;height:8px;border-radius:9px;background:rgba(160,175,160,.18);margin-top:14px"><div style="height:100%;width:'+Math.max(1,p6)+'%;border-radius:9px;background:#d8c690"></div><div style="position:absolute;top:-4px;bottom:-4px;left:'+p3+'%;width:2px;background:rgba(160,175,160,.6)"></div></div></div>'
       +'<div class="kp">'
-      +'<div class="k" data-ir="total"><div class="eb">Total en cartera</div><b class="mono">'+f0(tot)+'</b><span class="chip '+(gan>=0?"up":"dn")+'">'+(gan>=0?"+":"−")+f0(Math.abs(gan))+' ganancia</span></div>'
+      +'<div class="k" data-ir="total"><div class="eb">Total en cartera</div><b class="mono">'+f0(tot)+'</b><span class="chip '+(gan>=0?"up":"dn")+'"><span>'+(gan>=0?"+":"−")+f0(Math.abs(gan))+'</span> ganancia</span></div>'
       +'<div class="k" data-ir="retiro"><div class="eb">Retiro</div><b class="mono">'+f0(ret)+'</b><span class="chip '+(pr>=0?"up":"dn")+'">'+(pr>=0?"▲ +":"▼ ")+pr.toFixed(2)+'%</span></div>'
       +'<div class="k" data-ir="riesgo"><div class="eb">Riesgo</div><b class="mono">'+f0(rie)+'</b><span class="chip">Interactive Brokers</span></div>'
       +'<div class="k" data-ir="binance"><div class="eb">Otros</div><b class="mono">'+f0(otr)+'</b><span class="chip">Binance</span></div>'
