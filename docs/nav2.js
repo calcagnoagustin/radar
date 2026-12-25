@@ -12,11 +12,10 @@
     '#pvTabs button.on{background:#c5e86c!important;color:#0d1512!important}',
     '#pvTabs .pvDot{display:none!important}',
     '#pvTabs button[data-v="monitor"],#pvTabs button[data-go],#pvTabs button[data-v="lab"]{display:none!important}',
-    '#pvSec{order:4;flex:1 0 100%;display:flex;gap:6px;justify-content:center;flex-wrap:nowrap}',
-    '#pvSec button{appearance:none;border:1px solid var(--hair);background:transparent;color:var(--muted);font:600 12.5px/1 "Space Grotesk",system-ui,sans-serif;padding:8px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}',
+    '#pvSec{order:1;flex:none;display:flex;gap:5px;flex-wrap:nowrap;margin-left:auto}',
+    '#pvSec button{appearance:none;border:1px solid var(--hair);background:transparent;color:var(--muted);font:600 12.5px/1 "Space Grotesk",system-ui,sans-serif;padding:8px 11px;border-radius:999px;cursor:pointer;white-space:nowrap}',
     '#pvSec button.on{border-color:#c5e86c;color:var(--ink)}',
-    '@media(max-width:400px){#pvTabs button{font-size:14px!important}#pvBrand .pvEye{display:block!important}#pvSec button{padding:8px 10px;font-size:12px}}',
-    '@media(min-width:860px){#pvTabs{order:2;flex:0 1 460px}#pvSec{order:3;flex:0 0 auto}}',
+    '@media(max-width:400px){#pvTabs button{font-size:14px!important}#pvBrand .pvEye{display:block!important}#pvSec button{padding:7px 8px;font-size:11.5px}#pvBrand .pvEye{display:none!important}#pvBrand svg{width:32px!important;height:32px!important}#pvBrand{gap:8px!important}}',
     '#perspSec{display:none}',
     'body[data-vista="persp"] #perspSec{display:block}',
     'body[data-vista="persp"]>*:not(#pvHead):not(#perspSec):not(#pvSplash):not(#pvGate):not([id^="rc"]):not(script):not(style){display:none!important}'
@@ -46,12 +45,12 @@
     var row=document.querySelector("#pvHead .pvRow");
     if(row&&!$("pvSec")){
       var s=document.createElement("div"); s.id="pvSec";
-      s.innerHTML='<button data-s="monitor">Monitor</button><button data-s="playbook">Playbook</button><button data-s="lab">Simulaciones</button>';
-      row.appendChild(s);
+      s.innerHTML='<button data-s="monitor">Monitor</button><button data-s="pb" data-v="pb">Playbook</button><button data-s="lab">Simulaciones</button>';
+      row.insertBefore(s,t);
       s.addEventListener("click",function(e){
-        var b=e.target.closest("button[data-s]"); if(!b) return; e.preventDefault(); e.stopPropagation();
-        var k=b.getAttribute("data-s");
-        if(k==="playbook"){ playbook(); return; }
+        var b=e.target.closest("button[data-s]"); if(!b) return; var k=b.getAttribute("data-s");
+        if(k==="pb"){ setTimeout(marcar,0); return; }
+        e.preventDefault(); e.stopPropagation();
         var o=t.querySelector('button[data-v="'+k+'"]'); if(o) o.click();
         setTimeout(marcar,0);
       });
@@ -60,7 +59,7 @@
   }
   function marcar(){
     var v=vista();
-    ["monitor","lab"].forEach(function(k){ var m=document.querySelector('#pvSec button[data-s="'+k+'"]'); if(m) m.classList.toggle("on",v===k); });
+    ["monitor","lab","pb"].forEach(function(k){ var m=document.querySelector('#pvSec button[data-s="'+k+'"]'); if(m) m.classList.toggle("on",v===k); });
     var p=document.querySelector('#pvTabs button[data-v="persp"]'); if(p){p.classList.toggle("on",v==="persp"); p.setAttribute("aria-selected",v==="persp");}
   }
   if(location.hash==="#perspectiva"){document.body.setAttribute("data-vista","persp");}
