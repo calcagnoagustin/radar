@@ -1,0 +1,66 @@
+{
+ "tapa": {
+  "titulo": "Retiro cae 1,7% en la semana; Oracle y memoria en el radar",
+  "bajada": "Fin de año volátil. Micron preocupa (caída de 11,6%), pero Oracle rebota tras su balance. ANT nuevo récord.",
+  "tono": "regular"
+ },
+ "pruebas": [
+  {
+   "bot": "Fondo Abundancia",
+   "estado": "recuperando",
+   "titular": "Cartera balanceada pierde USD 78 en diciembre",
+   "por_que": "Semáforos en tormenta (acciones y cripto). En el mes ganó 0,65% pese a máxima caída de -8,22%.",
+   "esperanza": "Próxima rotación el 1 ene puede traer aire. Los 11 de 23 días al alza sugieren todavía hay comprador.",
+   "numero": "-$78.29 YTD; +$7.92 en diciembre"
+  },
+  {
+   "bot": "Ganesha (cripto)",
+   "estado": "mal",
+   "titular": "Lleva 20 trades con ganancia de apenas 87 centavos por dólar",
+   "por_que": "Win rate 35%, pero profit factor 0.41: por cada dólar que gana, pierde más de un dólar.",
+   "esperanza": "Sin cambio, el sistema quema. Necesita mejorar el filtro de entrada o reducir la posición.",
+   "numero": "PF: 0.41; Pérdida últimas 20 ops: -$40.31"
+  },
+  {
+   "bot": "Pescador",
+   "estado": "parado",
+   "titular": "Tres trades sin ganar ninguno",
+   "por_que": "Win rate 0%. Realizó PNL de -USD 101.61 desde que arrancó.",
+   "esperanza": "Sin datos recientes (última fecha: 2026-11-30). No está operando o hay lag en la información.",
+   "numero": "0% ganadas de 3"
+  },
+  {
+   "bot": "Pescador Chico",
+   "estado": "bien",
+   "titular": "Dos trades con 50% de acierto; PNL controlada",
+   "por_que": "Solo -USD 9.52 en pérdida pese a dos operaciones. Win rate 50% es lo mínimo viable.",
+   "esperanza": "Necesita más datos para confirmar. Con solo 2 trades es difícil decir si anda.",
+   "numero": "50% ganadas; -$9.52"
+  }
+ ],
+ "aprendio_hoy": [
+  "Micron supera números pero el mercado baja 6%: preocupa que el auge de memoria esté frenando. Dos trimestres con costos altos en fábricas nuevas.",
+  "Oracle gasta 24 mil millones más de lo que gana en un trimestre pero rebota desde -51,6%: 90-95 mil millones al año en datacenters sostienen la cadena de chips, energía, redes.",
+  "ANT entró al Nasdaq-100, saltó 10,9% cuando se calmó la tregua EE.UU.-China y cerró en récord USD 157 (89% arriba del IPO).",
+  "Retiro va -5,7% en 2026 contra +9,8% del S&P. Faro (cripto) lleva -39,2% en 61 días apagado. Bitcoin subió 8,2% esta semana pero el sistema de señales sigue en pausa."
+ ],
+ "loops": [],
+ "cambios_propuestos": [
+  {
+   "donde": "ganesha",
+   "cambio": "Evaluar parada a PAPER hasta recalibrar entrada: profit factor 0.41 con 20 trades recientes indica erosión del capital.",
+   "motivo": "Por cada dólar que gana, pierde más de uno. Atribución: 127 trades sin respetar TP antes del stop pierden -USD 195.68 (profit factor 0.4)."
+  },
+  {
+   "donde": "playbook",
+   "cambio": "Agregar nota: Memoria (MU) como alerta en la cadena del cómputo. Si baja más y otros chips acompañan, revisar peso en cartera.",
+   "motivo": "Micron -11,6% tras balance; Western Digital y Sandisk también cayeron. Podría ser señal temprana de que el auge de chips desacelera."
+  }
+ ],
+ "fecha": "2026-12-25",
+ "hora": "20:50",
+ "edicion": 1,
+ "sin_novedades": false,
+ "chequeado": "2026-12-25 20:50",
+ "modelo": "claude-haiku-4-5-20251001"
+}
