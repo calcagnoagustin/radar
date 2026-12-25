@@ -85,8 +85,8 @@
       +'<span style="font-size:12.5px;font-weight:700;border-radius:99px;padding:5px 11px;background:'+(falta?"rgba(233,199,101,.16);color:#e9c765":"rgba(197,217,143,.16);color:"+G)+'">'+(falta?"te faltan ":"te sobran ")+M(m.falta)+'</span></div>'
       +barra("Entra",m.entra,mx,G)+barra("Sale",m.sale,mx,R)
       +'<div style="border-left:3px solid #e0b84d;background:rgba(160,175,160,.08);border-radius:12px;padding:11px 13px;margin-top:14px;font-size:15px"><div style="font-size:10.5px;letter-spacing:.18em;color:#e0b84d;font-weight:700;margin-bottom:3px">SALE DEL COLCHÓN</div>'+U(m.usd)+' este mes · quedan '+U(m.queda)+'</div>'
-      +'<div style="font-size:12px;line-height:1.5;color:'+F+';margin-top:12px">Sale: lo que gastaste en '+MESL[mi(S.base_mes+"-01")]+' sin tarjeta ('+M(S.sin_tarjeta)+') + tarjetas ('+M(S.tarjetas_fijo+m.cuotas)+', con '+M(m.cuotas)+' de cuotas). Sin negocio y sin lo que paga Piku.'
-      +'<br>Entra: estimado de '+M(S.ingreso)+' por mes.'+(ent?' Entró a Mercado Pago, ya sin negocio: '+ent+'.':'')
+      +'<div style="font-size:12px;line-height:1.5;color:'+F+';margin-top:12px">Sale: lo que gastaste en '+MESL[mi(S.base_mes+"-01")]+' sin tarjeta ('+M(S.sin_tarjeta)+') + tarjetas ('+M(S.tarjetas_fijo+m.cuotas)+', con '+M(m.cuotas)+' de cuotas)'+(S.gasto_piku?' + lo que paga Piku ('+M(S.gasto_piku)+')':'')+'. Sin negocio.'
+      +'<br>Entra: vos '+M(S.ingreso)+(S.ingreso_piku?' + Piku '+M(S.ingreso_piku):'')+' por mes, estimado.'+(ent?' A tu Mercado Pago entró, ya sin negocio: '+ent+'.':'')
       +(S.compras_nuevas_tarjeta>0?'<br>Falta sumar '+M(S.compras_nuevas_tarjeta)+' de compras nuevas con tarjeta, que todavía no tienen resumen.':'')
       +'<br>Dólar $ '+Math.round(P.dolar).toLocaleString("es-AR")+' · datos al '+S.datos_hasta.slice(8,10)+'/'+S.datos_hasta.slice(5,7)+'.</div></div>';
   }
