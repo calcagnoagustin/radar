@@ -11,6 +11,7 @@
     '#pvTabs{order:3;flex:1 0 100%;display:grid!important;grid-template-columns:repeat(3,1fr);gap:4px!important;padding:5px!important;border-radius:18px!important;box-sizing:border-box;min-width:0}',
     '#pvTabs button{flex-direction:column!important;justify-content:center;align-items:center;gap:4px!important;padding:11px 2px 10px!important;font-size:15px!important;border-radius:13px!important;min-width:0;white-space:nowrap}',
     '#pvTabs button small{font-size:10.5px;font-weight:500;letter-spacing:.02em;opacity:.7}',
+    '#pvTabs button.on{background:#c5e86c!important;color:#0d1512!important}',
     '#pvTabs .pvDot{display:none!important}',
     '#pvTabs button[data-v="monitor"],#pvTabs button[data-go]{display:none!important}',
     '@media(max-width:400px){#pvTabs button{font-size:14px!important}#pvBrand .pvEye{display:block!important}}',
