@@ -6,7 +6,7 @@
   try{ modo=localStorage.getItem(KEY)==="ars"?"ars":"usd"; }catch(e){}
   var RE1=/^([+\-\u2212]?)\$(\d{1,3}(?:,\d{3})*(?:\.\d+)?)$/, RE2=/^([+\-\u2212]?)US\$\s?(\d{1,3}(?:\.\d{3})*(?:,\d+)?)$/;
   var css=document.createElement("style");
-  css.textContent='body.pv-pesos .pv-ars{font-size:0!important}body.pv-pesos .pv-ars::after{content:attr(data-ars);font-size:min(var(--pvfs),9vw);white-space:nowrap}';
+  css.textContent='body.pv-pesos .pv-ars.pv-ars.pv-ars.pv-ars{font-size:0!important}body.pv-pesos .pv-ars.pv-ars.pv-ars.pv-ars::after{content:attr(data-ars);font-size:min(var(--pvfs),9vw);white-space:nowrap}';
   document.head.appendChild(css);
   function ars(n){ var a=Math.abs(n); return "$\u00a0"+(a>=1e6?(a/1e6).toFixed(a>=1e7?1:2).replace(".",",")+" M":Math.round(a).toLocaleString("es-AR")); }
   function valor(t){
