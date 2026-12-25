@@ -12,7 +12,7 @@
   function mi(ym){return parseInt(ym.slice(5,7),10)-1;}
   function ensure(){
     if($("colProy")) return true;
-    var sec=$("colchonSec"); if(!sec) return false;
+    var sec=$("perspSec"); if(!sec) return false;
     var w=document.createElement("div"); w.id="colProy"; w.style.cssText="margin:0 0 18px"; sec.appendChild(w); return true;
   }
   function load(){
@@ -77,7 +77,7 @@
     if(st!=="ok"||!P){el.innerHTML="";return;}
     var m=P.meses[0], S=P.supuestos, mx=Math.max(m.entra,m.sale), falta=m.falta>0;
     var ent=(P.entro||[]).slice().reverse().map(function(e){return MES[mi(e.mes)].toLowerCase()+" "+M(e.neto);}).join(" · ");
-    el.innerHTML='<div style="display:flex;gap:10px">'
+    el.innerHTML='<div style="margin:2px 2px 14px"><div style="font-size:11px;letter-spacing:.2em;font-weight:600;text-transform:uppercase;color:'+O+'">Colchón · lo que viene</div><div class="mono" style="font-size:40px;font-weight:700;color:'+O+';margin-top:2px">'+U(P.saldo_usd)+'</div><div style="font-size:13px;color:'+F+'">lo que hay hoy. Abajo, cuánto dura.</div></div><div style="display:flex;gap:10px">'
       +tile(R,"rgba(229,143,124,.07)","Si no entra nada",N(P.cero.meses),"hasta "+P.cero.hasta)
       +tile(G,"rgba(197,217,143,.07)","Con tus números",N(P.real.meses),P.real.meses==null?"no se termina en 18 meses":"hasta "+P.real.hasta)+'</div>'
       +'<div style="'+card+'margin-top:12px;padding:14px 12px 12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;padding:0 4px"><b style="font-size:16px">Cómo se va gastando</b><span style="font-size:9.5px;letter-spacing:.2em;color:'+F+';font-weight:600">PROYECCIÓN</span></div>'+grafico()+'</div>'
