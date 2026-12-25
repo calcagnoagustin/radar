@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "donde": "ARQ",
  "activo": "SPY",
  "saldo_usd": 433.77,
@@ -98,7 +98,7 @@
    }
   ]
  },
- "publicado": "2026-12-24T21:12",
+ "publicado": "2026-12-25T21:12",
  "nota_saldo": "Se valua solo todos los dias con el cierre de SPY (unidades estimadas al 22/11: saldo del 02/11 + USD 100 del 05/11). Al comprar mas: sumar unidades y costo, o corregir con captura de ARQ.",
  "unidades_spy": 0.585994,
  "costo_usd": 426.3,
