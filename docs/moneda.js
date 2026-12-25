@@ -2,29 +2,32 @@
    El blue (venta) se lee de dolarapi.com cada vez que se abre la pagina. No toca los datos: solo cambia el texto en pantalla
    de los importes en dolares ("$1,234.56" y "US$ 1.234") y los vuelve a dejar igual al cambiar de nuevo. */
 (function(){
-  var KEY="pv_moneda", modo="usd", blue=0, fecha="", orig=new WeakMap(), marc=new WeakMap();
+  var KEY="pv_moneda", modo="usd", blue=0, fecha="";
   try{ modo=localStorage.getItem(KEY)==="ars"?"ars":"usd"; }catch(e){}
-  var RE1=/([+\-\u2212]?)\$(\d{1,3}(?:,\d{3})*(?:\.\d+)?)(?![\d.,]*\s?[MmKk]\b)/g, RE2=/([+\-\u2212]?)US\$\s?(\d{1,3}(?:\.\d{3})*(?:,\d+)?)/g;
+  var RE1=/^([+\-\u2212]?)\$(\d{1,3}(?:,\d{3})*(?:\.\d+)?)$/, RE2=/^([+\-\u2212]?)US\$\s?(\d{1,3}(?:\.\d{3})*(?:,\d+)?)$/;
+  var css=document.createElement("style");
+  css.textContent='body.pv-pesos .pv-ars{font-size:0!important}body.pv-pesos .pv-ars::after{content:attr(data-ars);font-size:var(--pvfs)}';
+  document.head.appendChild(css);
   function ars(n){ var a=Math.abs(n); return "$\u00a0"+(a>=1e6?(a/1e6).toFixed(a>=1e7?1:2).replace(".",",")+" M":Math.round(a).toLocaleString("es-AR")); }
-  function conv(t){
-    return t.replace(RE2,function(m,s,n){ return s+ars(parseFloat(n.replace(/\./g,"").replace(",","."))*blue); })
-            .replace(RE1,function(m,s,n){ return s+ars(parseFloat(n.replace(/,/g,""))*blue); });
+  function valor(t){
+    var m=RE1.exec(t); if(m) return [m[1],parseFloat(m[2].replace(/,/g,""))];
+    m=RE2.exec(t); if(m) return [m[1],parseFloat(m[2].replace(/\./g,"").replace(",","."))];
+    return null;
   }
-  function saltar(el){ while(el&&el!==document.body){ if(el.id==="pvHead"||el.id==="pvGate"||el.id==="monitorSec"||el.hasAttribute&&el.hasAttribute("data-pesos")||/^(SCRIPT|STYLE|INPUT|TEXTAREA)$/.test(el.tagName)||(el.id&&el.id.indexOf("rc")===0)) return true; el=el.parentNode; } return false; }
+  function saltar(el){ while(el&&el!==document.body){ if(el.id==="pvHead"||el.id==="pvGate"||el.id==="monitorSec"||(el.hasAttribute&&el.hasAttribute("data-pesos"))||(el.id&&el.id.indexOf("rc")===0)) return true; el=el.parentNode; } return false; }
+  /* No se cambia el texto (otros scripts lo leen para sumar): el importe en pesos se dibuja encima con CSS. */
   function pasada(){
+    document.body.classList.toggle("pv-pesos",modo==="ars"&&blue>0);
     if(!blue) return;
     var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null), n, lista=[];
     while((n=w.nextNode())) lista.push(n);
     lista.forEach(function(n){
-      var t=n.nodeValue;
-      if(modo==="ars"){
-        if(marc.get(n)===t) return;                       // ya convertido y sin cambios
-        if(t.indexOf("$")<0||saltar(n.parentNode)) return;
-        RE1.lastIndex=0; RE2.lastIndex=0;
-        if(!RE1.test(t)&&!RE2.test(t)) return;
-        RE1.lastIndex=0; RE2.lastIndex=0;
-        var c=conv(t); if(c!==t){ orig.set(n,t); marc.set(n,c); n.nodeValue=c; }
-      } else if(marc.get(n)===t&&orig.has(n)){ n.nodeValue=orig.get(n); marc.delete(n); orig.delete(n); }
+      var p=n.parentNode; if(!p||p.childNodes.length!==1||p.namespaceURI!=="http://www.w3.org/1999/xhtml"||/^(SCRIPT|STYLE|TEXTAREA|OPTION)$/.test(p.tagName)) return;
+      var t=n.nodeValue.trim(); if(t.indexOf("$")<0){ if(p.classList.contains("pv-ars")){p.classList.remove("pv-ars");} return; }
+      var v=valor(t); if(!v||saltar(p)){ if(p.classList.contains("pv-ars")) p.classList.remove("pv-ars"); return; }
+      var c=v[0]+ars(v[1]*blue);
+      if(!p.classList.contains("pv-ars")){ var was=document.body.classList.contains("pv-pesos"); p.style.setProperty("--pvfs",getComputedStyle(p).fontSize); p.classList.add("pv-ars"); }
+      if(p.getAttribute("data-ars")!==c) p.setAttribute("data-ars",c);
     });
   }
   function boton(){
@@ -38,7 +41,7 @@
   }
   function pintar(){
     var b=document.getElementById("pvMon"); if(!b) return;
-    b.textContent=modo==="usd"?"US$":"$ pesos"; b.classList.toggle("on",modo==="ars");
+    b.textContent=modo==="usd"?"US$":"ARS"; b.classList.toggle("on",modo==="ars");
     b.title=blue?("D\u00f3lar blue $ "+Math.round(blue).toLocaleString("es-AR")+(fecha?" \u00b7 "+fecha:"")):"";
     var p=document.getElementById("pvBlue");
     if(modo==="ars"&&blue){
