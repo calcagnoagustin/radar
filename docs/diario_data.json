@@ -1,48 +1,48 @@
 {
  "tapa": {
-  "titulo": "Torneo: dos bots que venían arriba ahora pierden",
-  "bajada": "Los dos de AGPU que figuran entre los mejores caen 13% y 18% en los días nuevos. El Fondo Abundancia cerró una buena semana, pero en total sigue US$ 78 abajo.",
+  "titulo": "El laboratorio tiene 9 reglas distintas, aún sin resultados",
+  "bajada": "Figuran 10 lanzadas con plata de mentira, pero una está repetida. El torneo, el Fondo Abundancia y el Retiro muestran los mismos números que ayer.",
   "tono": "regular"
  },
  "pruebas": [
   {
    "bot": "Fondo Abundancia",
    "estado": "recuperando",
-   "titular": "La mejor semana del mes, todavía en rojo",
-   "por_que": "En la semana sumó US$ 33 (2,72%) y en diciembre va US$ 7,92 arriba. Puso US$ 1307 y hoy vale US$ 1228.",
-   "esperanza": "Tiene que sostener semanas así para recuperar los US$ 78; los semáforos de acciones y cripto siguen en tormenta, aunque son solo informativos.",
+   "titular": "Diciembre apenas arriba, el total en rojo",
+   "por_que": "En diciembre va US$ 7,92 arriba y la última semana sumó US$ 33 (2,72%). En total puso US$ 1307 y hoy vale US$ 1228.",
+   "esperanza": "Tiene que sostener semanas buenas para recuperar los US$ 78; los semáforos siguen en tormenta, aunque son solo informativos.",
    "numero": "-US$ 78 en total"
   },
   {
    "bot": "Ganesha",
-   "estado": "mal",
-   "titular": "Pierde más de lo que gana",
-   "por_que": "Gana 34 de cada 100 operaciones y por cada dólar que pierde gana 87 centavos. En las últimas 20 medidas fueron 41 centavos.",
-   "esperanza": "Queda por probar un filtro de monedas muy movedizas, que todavía no se ensayó hacia adelante.",
-   "numero": "-US$ 9,57 sobre lo puesto (-3,74%)"
+   "estado": "parado",
+   "titular": "Apagado a propósito",
+   "por_que": "Apagado a propósito desde el 1/12/2026, con la evaluación de noviembre.",
+   "esperanza": "",
+   "numero": "Apagado desde el 1/12"
   },
   {
    "bot": "Pescador",
    "estado": "parado",
-   "titular": "Sin actualizar desde el 30/11",
-   "por_que": "No se actualiza desde el 30 de noviembre.",
+   "titular": "Apagado a propósito",
+   "por_que": "Apagado a propósito desde el 1/12/2026; no se actualiza desde el 30/11.",
    "esperanza": "",
-   "numero": "25 días sin actualizar"
+   "numero": "Apagado desde el 1/12"
   },
   {
    "bot": "Pescador Chico",
    "estado": "parado",
-   "titular": "Sin actualizar desde el 9/10",
-   "por_que": "No se actualiza desde el 9 de octubre.",
+   "titular": "Apagado a propósito",
+   "por_que": "Apagado a propósito por Agus desde el 10/10/2026; no se actualiza desde el 9/10.",
    "esperanza": "",
-   "numero": "77 días sin actualizar"
+   "numero": "Apagado desde el 10/10"
   },
   {
    "bot": "Torneo de reglas",
    "estado": "mal",
-   "titular": "Los rebotes van adelante, sin confirmar",
-   "por_que": "En 19 días, solo 23 de cada 100 bots están en positivo y el promedio vale US$ 983. Los tres rebotes de la tabla suman entre 0,71% y 1,57%.",
-   "esperanza": "Tienen que aguantar más días: en la otra medición de la tabla esos mismos rebotes dieron entre -6,9% y 0%.",
+   "titular": "El promedio pierde; los rebotes asoman",
+   "por_que": "Tras 19 días, el bot promedio vale US$ 983. Los tres rebotes de la tabla suman entre 0,71% y 1,57%, con datos hasta el 24/12.",
+   "esperanza": "Los rebotes tienen que sostenerse hasta los 60 días; en la otra medición de la tabla dieron entre -6,9% y 0%.",
    "numero": "Bot promedio: US$ 983"
   },
   {
@@ -50,27 +50,42 @@
    "estado": "mal",
    "titular": "US$ 213 detrás de la mezcla que no opera",
    "por_que": "El Retiro pierde 5,69% y el modelo gana 6,19%, con los mismos aportes y fechas. Con solo SPY estaría 8,93% arriba.",
-   "esperanza": "Para achicar la distancia, lo que tiene el Retiro debe rendir más que el modelo. Con estos datos no se sabe qué explica la diferencia.",
+   "esperanza": "Para achicar la distancia tiene que rendir más que el modelo; con estos datos todavía no se sabe por qué quedó atrás.",
    "numero": "US$ 2195 contra US$ 2409"
+  },
+  {
+   "bot": "Laboratorio de acciones",
+   "estado": "bien",
+   "titular": "En marcha, todavía sin nada para festejar",
+   "por_que": "Probó 642 reglas y figuran 10 vivas, que son 9 distintas. Las del 25/12 tienen 0 días medidos y las del 26/12 todavía no tienen medición.",
+   "esperanza": "Lo que vale es cómo les vaya desde el lanzamiento: a los 20 días se hace el primer corte.",
+   "numero": "9 reglas distintas, sin resultado"
+  },
+  {
+   "bot": "Laboratorio de monedas chicas",
+   "estado": "mal",
+   "titular": "Ninguna regla en carrera",
+   "por_que": "Lleva 360 reglas probadas, hoy no pasó ninguna y no hay reglas vivas.",
+   "esperanza": "Hace falta que alguna pase el filtro y después gane desde su lanzamiento; por ahora no hay ninguna.",
+   "numero": "0 vivas de 360 probadas"
   }
  ],
  "aprendio_hoy": [
-  "Haber ganado antes no alcanza: los dos bots de AGPU venían muy arriba y en los días nuevos pierden.",
-  "Los de META y GOOGL, en cambio, siguen en positivo, pero con 19 días no se puede separar habilidad de suerte.",
-  "Los rebotes ganan en estos 19 días, pero no ganaban en la otra medición: todavía no son un descubrimiento."
+  "El laboratorio lanzó la misma regla de tendencia el 25 y el 26/12: contarla dos veces infla la cantidad de ideas en prueba.",
+  "Pasar el filtro de historia todavía no dice si una regla sirve: hay que ver qué hace después de lanzada."
  ],
  "loops": [
   {
-   "id": "ganesha_pf_bajo",
-   "titulo": "Ganesha: gana poco por cada dólar que pierde",
+   "id": "lab-acciones-en-vivo",
+   "titulo": "Laboratorio: ¿la historia se repite después?",
    "estado": "probando",
-   "hipotesis": "La regla actual de entrada puede estar dejando pasar operaciones flojas. Todavía no se sabe la causa.",
-   "prueba": "Medir cada 20 operaciones cuántos centavos gana por cada dólar que pierde. La señal de alerta es menos de 70 centavos.",
-   "resultado": "Las últimas 20 dan 41 centavos y US$ 40 de pérdida. Las 26 de los últimos 90 días dan 90 centavos. En los últimos 30 días hubo solo 1, así que falta evidencia nueva.",
-   "te_importa": "Antes de pensar en plata real, la regla tiene que ganar más de lo que pierde.",
-   "cambio_propuesto": "Dejar la regla actual como punto de comparación y probar al lado una versión con filtro.",
-   "abierto": "2026-12-25",
-   "actualizado": "2026-12-25"
+   "hipotesis": "Algunas reglas que pasaron los dos períodos de historia pueden seguir ganando después de lanzadas.",
+   "prueba": "Corte a los 20 días si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, cuenta como descubrimiento.",
+   "resultado": "Hay 9 reglas distintas vivas y ninguna tiene resultado medido todavía. No hay descubrimientos ni cortes.",
+   "te_importa": "Muestra si buscar reglas en la historia sirve para algo antes de pensar en plata real.",
+   "cambio_propuesto": "No lanzar una regla idéntica a otra que ya está viva.",
+   "abierto": "2026-12-26",
+   "actualizado": "2026-12-26"
   },
   {
    "id": "rebote_vs_ruptura",
@@ -78,23 +93,11 @@
    "estado": "probando",
    "hipotesis": "Las reglas que compran una caída y salen al cierre pueden rendir mejor que las que compran un máximo de 60 días.",
    "prueba": "Comparar los dos grupos desde que arrancaron, mirando también cuántas operaciones juntan.",
-   "resultado": "Los tres rebotes suman entre 0,71% y 1,57%. Las dos rupturas van entre -0,22% y 0,04%, con cerca de 1 operación por bot. Falta que operen más.",
+   "resultado": "Mismos números que ayer: los tres rebotes suman entre 0,71% y 1,57%, y las dos rupturas van entre -0,22% y 0,04%, con cerca de 1 operación por bot. Faltan 41 días para llegar a 60.",
    "te_importa": "Ayuda a saber qué tipo de regla merece seguir probándose.",
-   "cambio_propuesto": "Mantener los dos grupos sin cambios y volver a juzgar cuando lleven 60 días.",
+   "cambio_propuesto": "Mantener los dos grupos sin cambios y juzgar a los 60 días.",
    "abierto": "2026-12-25",
-   "actualizado": "2026-12-25"
-  },
-  {
-   "id": "ganesha-movedizas",
-   "titulo": "Ganesha: filtrar monedas muy movedizas",
-   "estado": "probando",
-   "hipotesis": "Entrar en monedas cuyo movimiento típico supera el 4% empeora el resultado.",
-   "prueba": "Correr con plata de mentira una versión que las saltee y compararla con la actual en las mismas fechas.",
-   "resultado": "Ese grupo tiene 126 operaciones, pierde US$ 74 y por cada dólar que pierde gana 76 centavos. Es la mayoría de lo operado y el filtro todavía no se probó hacia adelante.",
-   "te_importa": "Se conoce antes de entrar, así que puede convertirse en regla, pero dejaría muchas menos operaciones para evaluar.",
-   "cambio_propuesto": "Crear una variante que no entre cuando el movimiento típico de la moneda supere el 4%.",
-   "abierto": "2026-12-25",
-   "actualizado": "2026-12-25"
+   "actualizado": "2026-12-26"
   },
   {
    "id": "torneo-ganadores-antes",
@@ -102,63 +105,220 @@
    "estado": "probando",
    "hipotesis": "Un bot que aparece arriba por su resultado anterior puede haber ganado por casualidad.",
    "prueba": "Seguir a los cinco mejores de la tabla en los días nuevos hasta que lleven 60 días.",
-   "resultado": "Van dos arriba (META 4,28% y GOOGL 6,29%), dos abajo (AGPU -12,73% y -17,86%) y uno sin cambios (INTC).",
+   "resultado": "Siguen dos arriba (META 4,28% y GOOGL 6,29%), dos abajo (AGPU -12,73% y -17,86%) y uno sin cambios (INTC). Todavía no alcanza para decidir.",
    "te_importa": "Evita que confíes en una regla solo porque tuvo una buena racha.",
    "cambio_propuesto": "No dar por buena ninguna regla solo por su resultado anterior.",
    "abierto": "2026-12-25",
-   "actualizado": "2026-12-25"
+   "actualizado": "2026-12-26"
+  },
+  {
+   "id": "ganesha_pf_bajo",
+   "titulo": "Ganesha: gana poco por cada dólar que pierde",
+   "estado": "probando",
+   "hipotesis": "La regla de entrada puede haber dejado pasar operaciones flojas. Todavía no se sabe la causa.",
+   "prueba": "Centavos ganados por cada dólar perdido en las últimas 20 operaciones.",
+   "resultado": "En pausa: Ganesha está apagado a propósito desde el 1/12 y no junta operaciones. El último registro da 41 centavos.",
+   "te_importa": "Queda anotado como aprendizaje para no dar por buena esa regla.",
+   "cambio_propuesto": "",
+   "abierto": "2026-12-25",
+   "actualizado": "2026-12-26"
+  },
+  {
+   "id": "ganesha-movedizas",
+   "titulo": "Ganesha: filtrar monedas muy movedizas",
+   "estado": "probando",
+   "hipotesis": "Entrar en monedas cuyo movimiento típico supera el 4% empeora el resultado.",
+   "prueba": "Haría falta comparar hacia adelante una versión con filtro contra la regla original.",
+   "resultado": "En pausa con Ganesha apagado: la idea no se confirmó ni se descartó. La variante mencionada ayer queda sin efecto.",
+   "te_importa": "La pista queda guardada, sin darla por cierta.",
+   "cambio_propuesto": "",
+   "abierto": "2026-12-25",
+   "actualizado": "2026-12-26"
   }
  ],
  "cambios_propuestos": [
   {
-   "donde": "Ganesha",
-   "cambio": "Decidida, falta aplicarla: correr al lado de la actual una versión que saltee monedas con movimiento típico mayor al 4%.",
-   "motivo": "Ese grupo gana 76 centavos por cada dólar que pierde.",
-   "como_se_mide": "Centavos ganados por cada dólar perdido en las mismas fechas. Primera mirada a los 90 días y veredicto recién con 20 operaciones de la versión nueva, que pueden tardar bastante más."
+   "donde": "Laboratorio de acciones",
+   "cambio": "Decidido, falta aplicarlo: sacar la copia del 26/12 (5a9d1a7ba8) de la regla de tendencia con promedio de 200 días, dejar la del 25/12 y bloquear lanzamientos idénticos a una regla viva.",
+   "motivo": "Las dos tienen el mismo texto y los mismos números de historia.",
+   "como_se_mide": "En la próxima edición con el cambio aplicado tiene que haber cero reglas vivas repetidas."
   },
   {
    "donde": "Torneo de reglas",
-   "cambio": "Decidida, falta aplicarla: no tocar las reglas ni premiar ningún bot hasta que lleven 60 días.",
-   "motivo": "Con 19 días y pocas operaciones, el azar pesa mucho.",
-   "como_se_mide": "A los 60 días, los rebotes tienen que seguir en positivo y por encima de las rupturas. También se mira cuántos de los cinco mejores siguen arriba."
-  },
-  {
-   "donde": "Pescador y Pescador Chico",
-   "cambio": "Decidida, falta aplicarla: revisar si siguen corriendo y por qué no se actualizan.",
-   "motivo": "Llevan 25 y 77 días sin datos nuevos.",
-   "como_se_mide": "En los próximos 7 días los dos tienen que mostrar una actualización nueva; si no, siguen como parados."
+   "cambio": "Mantener rebotes y rupturas sin tocar, y no ascender a ningún bot por su resultado anterior.",
+   "motivo": "Van 19 días, las rupturas casi no operaron y los cinco mejores de antes dan resultados mezclados.",
+   "como_se_mide": "A los 60 días, comparar el rendimiento y las operaciones de cada grupo desde que arrancó."
   }
  ],
  "decisiones": [
   {
+   "donde": "Torneo de reglas",
+   "cambio": "Mantener rebotes y rupturas sin tocar, y no ascender a ningún bot por su resultado anterior.",
+   "motivo": "Van 19 días, las rupturas casi no operaron y los cinco mejores de antes dan resultados mezclados.",
+   "como_se_mide": "A los 60 días, comparar el rendimiento y las operaciones de cada grupo desde que arrancó.",
+   "fecha": "2026-12-26",
+   "estado": "decidida, falta aplicarla"
+  },
+  {
+   "donde": "Laboratorio de acciones",
+   "cambio": "Decidido, falta aplicarlo: sacar la copia del 26/12 (5a9d1a7ba8) de la regla de tendencia con promedio de 200 días, dejar la del 25/12 y bloquear lanzamientos idénticos a una regla viva.",
+   "motivo": "Las dos tienen el mismo texto y los mismos números de historia.",
+   "como_se_mide": "En la próxima edición con el cambio aplicado tiene que haber cero reglas vivas repetidas.",
+   "fecha": "2026-12-26",
+   "estado": "decidida, falta aplicarla"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Ruptura: compra lo que marca el precio más alto de 120 días y sale si baja de su promedio de 50 (hasta 3 acciones a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 18.74% por año con peor caída de -27.04% (primer tramo) y 116.23% por año con peor caída de -20.62% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Las más fuertes: cada 21 días se queda con las que más subieron en 120 días (hasta 10 acciones a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 21.97% por año con peor caída de -30.06% (primer tramo) y 142.87% por año con peor caída de -24.66% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Tendencia: tiene lo que está arriba de su promedio de 50 días mientras ese promedio sube (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
+   "motivo": "Pasó los dos períodos de historia: 31.68% por año con peor caída de -31.8% (primer tramo) y 220.99% por año con peor caída de -36.46% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Ruptura: compra lo que marca el precio más alto de 40 días y sale si baja de su promedio de 10 (hasta 5 acciones a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 21.01% por año con peor caída de -29.11% (primer tramo) y 153.6% por año con peor caída de -22.94% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Ruptura: compra lo que marca el precio más alto de 250 días y sale si baja de su promedio de 20 (hasta 3 acciones a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 39.77% por año con peor caída de -29.3% (primer tramo) y 206.54% por año con peor caída de -24.04% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Ruptura: compra lo que marca el precio más alto de 20 días y sale si baja de su promedio de 50 (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "motivo": "Pasó los dos períodos de historia: 24.18% por año con peor caída de -36.75% (2021 a mediados de 2024) y 151.82% por año con peor caída de -36.97% (después).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-25",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Ruptura: compra lo que marca el precio más alto de 120 días y sale si baja de su promedio de 50 (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "motivo": "Pasó los dos períodos de historia: 24.54% por año con peor caída de -31.69% (2021 a mediados de 2024) y 161.08% por año con peor caída de -36.35% (después).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-25",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Ruptura: compra lo que marca el precio más alto de 250 días y sale si baja de su promedio de 50 (hasta 3 acciones a la vez, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 65.46% por año con peor caída de -41.16% (2021 a mediados de 2024) y 240.44% por año con peor caída de -44.35% (después).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-25",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Tendencia: tiene lo que está arriba de su promedio de 50 días mientras ese promedio sube (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "motivo": "Pasó los dos períodos de historia: 24.92% por año con peor caída de -39.76% (2021 a mediados de 2024) y 222.38% por año con peor caída de -35.87% (después).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-25",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Tendencia: tiene lo que está arriba de su promedio de 50 días mientras ese promedio sube (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
+   "motivo": "Pasó los dos períodos de historia: 31.68% por año con peor caída de -31.8% (2021 a mediados de 2024) y 220.99% por año con peor caída de -36.46% (después).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-25",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Ruptura: compra lo que marca el precio más alto de 120 días y sale si baja de su promedio de 50 (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
+   "motivo": "Pasó los dos períodos de historia: 27.86% por año con peor caída de -28.45% (2021 a mediados de 2024) y 162.33% por año con peor caída de -36.46% (después).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-25",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Ruptura: compra lo que marca el precio más alto de 250 días y sale si baja de su promedio de 50 (hasta 3 acciones a la vez, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 65.46% por año con peor caída de -41.16% (2021 a mediados de 2024) y 240.44% por año con peor caída de -44.35% (después).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-25",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Tendencia: tiene lo que está arriba de su promedio de 50 días mientras ese promedio sube (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "motivo": "Pasó los dos períodos de historia: 24.92% por año con peor caída de -39.76% (2021 a mediados de 2024) y 222.38% por año con peor caída de -35.87% (después).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-25",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Tendencia: tiene lo que está arriba de su promedio de 50 días mientras ese promedio sube (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
+   "motivo": "Pasó los dos períodos de historia: 31.68% por año con peor caída de -31.8% (2021 a mediados de 2024) y 220.99% por año con peor caída de -36.46% (después).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-25",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Tendencia: tiene lo que está arriba de su promedio de 100 días mientras ese promedio sube (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 27.2% por año con peor caída de -39.24% (2021 a mediados de 2024) y 241.36% por año con peor caída de -36.18% (después).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-25",
+   "estado": "aplicada"
+  },
+  {
    "donde": "Pescador y Pescador Chico",
-   "cambio": "Decidida, falta aplicarla: revisar si siguen corriendo y por qué no se actualizan.",
+   "cambio": "revisar si siguen corriendo y por qué no se actualizan.",
    "motivo": "Llevan 25 y 77 días sin datos nuevos.",
    "como_se_mide": "En los próximos 7 días los dos tienen que mostrar una actualización nueva; si no, siguen como parados.",
    "fecha": "2026-12-25",
-   "estado": "decidida, falta aplicarla"
+   "estado": "aplicada",
+   "resultado": "Revisado el 26/12: los dos están apagados a propósito. Pescador Chico lo apagó Agus el 10/10 y Pescador se apagó el 1/12 con la evaluación de noviembre. No son fallas. Quedan apagados y dejan de figurar como pendientes."
   },
   {
    "donde": "Torneo de reglas",
-   "cambio": "Decidida, falta aplicarla: no tocar las reglas ni premiar ningún bot hasta que lleven 60 días.",
+   "cambio": "no tocar las reglas ni premiar ningún bot hasta que lleven 60 días.",
    "motivo": "Con 19 días y pocas operaciones, el azar pesa mucho.",
    "como_se_mide": "A los 60 días, los rebotes tienen que seguir en positivo y por encima de las rupturas. También se mira cuántos de los cinco mejores siguen arriba.",
    "fecha": "2026-12-25",
-   "estado": "decidida, falta aplicarla"
+   "estado": "aplicada",
+   "resultado": "Regla fija desde el 26/12: no se toca ni se premia ninguna regla del torneo hasta el 30/1/2027, cuando cumple 60 días."
   },
   {
    "donde": "Ganesha",
-   "cambio": "Decidida, falta aplicarla: correr al lado de la actual una versión que saltee monedas con movimiento típico mayor al 4%.",
+   "cambio": "correr al lado de la actual una versión que saltee monedas con movimiento típico mayor al 4%.",
    "motivo": "Ese grupo gana 76 centavos por cada dólar que pierde.",
    "como_se_mide": "Centavos ganados por cada dólar perdido en las mismas fechas. Primera mirada a los 90 días y veredicto recién con 20 operaciones de la versión nueva, que pueden tardar bastante más.",
    "fecha": "2026-12-25",
-   "estado": "decidida, falta aplicarla"
+   "estado": "aplicada",
+   "resultado": "Ganesha está apagado desde el 1/12, así que no hay una versión corriendo para comparar. La idea se probó donde sí se puede: el laboratorio ahora arma cada regla con y sin el filtro de saltear lo que se mueve más de 4% o 6% por día, en acciones y en monedas chicas, y lanza la que salga mejor."
   }
  ],
- "fecha": "2026-12-25",
- "hora": "23:49",
- "edicion": 6,
+ "fecha": "2026-12-26",
+ "hora": "00:35",
+ "edicion": 7,
  "sin_novedades": false,
- "chequeado": "2026-12-25 23:49",
+ "chequeado": "2026-12-26 00:35",
  "modelo": "claude-sonnet-5-6"
 }
