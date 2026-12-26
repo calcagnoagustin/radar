@@ -1,25 +1,25 @@
 {
  "fecha": "2026-12-26",
  "datos_hasta": "2026-12-25",
- "acciones": 185,
- "conjunto": 185,
- "probadas_total": 3783,
- "probadas_hoy": 3423,
- "pasaron_hoy": 38,
+ "acciones": 194,
+ "conjunto": 194,
+ "probadas_total": 3999,
+ "probadas_hoy": 216,
+ "pasaron_hoy": 1,
  "control": {
   "busqueda": {
    "dias": 504,
-   "ret": -49.95,
-   "anual": -29.26,
-   "caida": -73.3,
+   "ret": -47.12,
+   "anual": -27.28,
+   "caida": -71.95,
    "ops": 0,
-   "calmar": -0.399
+   "calmar": -0.379
   },
   "control": {
    "dias": 456,
-   "ret": -69.12,
-   "anual": -47.77,
-   "caida": -73.59,
+   "ret": -68.43,
+   "anual": -47.13,
+   "caida": -72.61,
    "ops": 0,
    "calmar": -0.649
   }
@@ -51,8 +51,22 @@
      "calmar": 0.563
     }
    },
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "azar",
    "cierre": null
   },
@@ -82,8 +96,22 @@
      "calmar": 0.664
     }
    },
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "azar",
    "cierre": null
   },
@@ -113,8 +141,22 @@
      "calmar": 0.306
     }
    },
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "azar",
    "cierre": null
   },
@@ -144,8 +186,22 @@
      "calmar": 0.304
     }
    },
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "azar",
    "cierre": null
   },
@@ -175,6 +231,51 @@
      "calmar": 0.303
     }
    },
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "origen": "azar",
+   "cierre": null
+  },
+  {
+   "id": "d7680db251",
+   "nombre": "Calma: tiene las más tranquilas (movimiento de 60 días) que estén arriba de su promedio de 200 (hasta 10 monedas a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "idea": "",
+   "familia": "calma",
+   "lanzada": "2026-12-26",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 504,
+     "ret": 7.68,
+     "anual": 3.77,
+     "caida": -44.76,
+     "ops": 301,
+     "calmar": 0.084
+    },
+    "control": {
+     "dias": 456,
+     "ret": 5.97,
+     "anual": 3.25,
+     "caida": -22.45,
+     "ops": 225,
+     "calmar": 0.145
+    }
+   },
    "vivo": null,
    "control_vivo": null,
    "origen": "azar",
@@ -186,32 +287,8 @@
  "decisiones_hoy": [
   {
    "donde": "Laboratorio de monedas chicas",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 3% o más ese día y lo tiene 10 días (hasta 3 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
-   "motivo": "Pasó los dos períodos de historia: 17.84% por año con peor caída de -18.78% (primer tramo) y 18.16% por año con peor caída de -32.24% (segundo tramo).",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
-  },
-  {
-   "donde": "Laboratorio de monedas chicas",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 3% o más ese día y lo tiene 10 días (hasta 3 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
-   "motivo": "Pasó los dos períodos de historia: 9.23% por año con peor caída de -20.39% (primer tramo) y 15.63% por año con peor caída de -23.52% (segundo tramo).",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
-  },
-  {
-   "donde": "Laboratorio de monedas chicas",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 3% o más ese día y lo tiene 10 días (hasta 5 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
-   "motivo": "Pasó los dos períodos de historia: 13.29% por año con peor caída de -11.6% (primer tramo) y 8.1% por año con peor caída de -26.44% (segundo tramo).",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
-  },
-  {
-   "donde": "Laboratorio de monedas chicas",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 8% o más ese día y lo tiene 10 días (hasta 5 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
-   "motivo": "Pasó los dos períodos de historia: 3.81% por año con peor caída de -11.57% (primer tramo) y 4.38% por año con peor caída de -14.39% (segundo tramo).",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
-  },
-  {
-   "donde": "Laboratorio de monedas chicas",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 5 veces su volumen normal de 60 días y sube 3% o más ese día y lo tiene 5 días (hasta 10 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
-   "motivo": "Pasó los dos períodos de historia: 4.46% por año con peor caída de -11.89% (primer tramo) y 3.95% por año con peor caída de -13.03% (segundo tramo).",
+   "cambio": "Lancé con plata de mentira: Calma: tiene las más tranquilas (movimiento de 60 días) que estén arriba de su promedio de 200 (hasta 10 monedas a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "motivo": "Pasó los dos períodos de historia: 3.77% por año con peor caída de -44.76% (primer tramo) y 3.25% por año con peor caída de -22.45% (segundo tramo).",
    "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
   }
  ],
