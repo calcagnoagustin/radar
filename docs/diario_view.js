@@ -3,7 +3,7 @@
    - Vista Simulaciones: tapa + una nota por prueba (que pasa, por que, si hay esperanza).
    - Vista Playbook (data-vista="pb"): para que sirve, loops (idea -> prueba -> resultado -> cambio propuesto) y las reglas. */
 (function(){
-  var D=null, MD="", sig="";
+  var D=null, MD="", LAB=null, sig="";
   var V="#c5e86c", A="#e9c765", R="#e58f7c", N="rgba(160,175,160,.85)", SE='Georgia,"Times New Roman",serif';
   var COL={bien:V,recuperando:A,regular:A,mal:R,parado:N,probando:A,confirmado:V,descartado:R};
   var NOM={bien:"Viene bien",recuperando:"Recuperando",mal:"Viene mal",parado:"Parado",probando:"Probando",confirmado:"Confirmado",descartado:"Descartado"};
@@ -71,6 +71,21 @@
     });
     return out+(abierto?"</details>":"");
   }
+  function pc(n){ return (n>0?"+":n<0?"\u2212":"")+Math.abs(n).toLocaleString("es-AR",{maximumFractionDigits:1})+"%"; }
+  function lab(){
+    if(!LAB) return "";
+    var fila=function(v){ var viv=v.vivo&&v.vivo.dias>0, c=v.estado==="descubrimiento"?V:(v.estado==="cortada"?R:A), h=v.hist||{};
+      return '<div class="lp" style="border-left-color:'+c+'"><div class="ln"><span class="chip" style="color:'+c+'">'+(v.estado==="descubrimiento"?"Descubrimiento":v.estado==="cortada"?"Cortada":"Corriendo")+'</span><span style="font-size:12.5px;color:var(--muted)">lanzada el '+e(corto(v.lanzada))+'</span></div>'
+        +'<p style="font-size:16px;line-height:1.4;margin:10px 0 0;font-weight:600">'+e(v.nombre)+'</p>'+(v.idea?'<p style="font-size:14.5px;line-height:1.4;margin:6px 0 0;color:var(--muted)">'+e(v.idea)+'</p>':'')
+        +'<span class="num">'+(viv?"Desde que se lanzó: "+pc(v.vivo.ret)+" · tener todo: "+pc(v.control_vivo.ret)+" · "+v.vivo.dias+" días":"Recién lanzada: todavía sin días propios")+'</span>'
+        +(v.motivo?'<p style="font-size:14.5px;margin:8px 0 0">'+e(v.motivo)+'</p>':'')
+        +(h.busqueda?'<p style="font-size:12.5px;line-height:1.45;margin:8px 0 0;color:var(--muted)">En la historia (no cuenta como resultado): '+pc(h.busqueda.anual)+' por año con peor caída de '+pc(h.busqueda.caida)+', y después '+pc(h.control.anual)+' por año con peor caída de '+pc(h.control.caida)+'.</p>':'')+'</div>'; };
+    var todas=(LAB.descubrimientos||[]).concat(LAB.vivas||[]);
+    return '<div class="sec">Laboratorio · prueba solo, todos los días</div>'
+      +'<div class="cnt"><div><b>'+e(LAB.probadas_total)+'</b><span>reglas probadas</span></div><div><b style="color:'+A+'">'+(LAB.vivas||[]).length+'</b><span>corriendo</span></div><div><b style="color:'+V+'">'+(LAB.descubrimientos||[]).length+'</b><span>descubrimientos</span></div><div><b style="color:'+R+'">'+(LAB.cortadas||[]).length+'</b><span>cortadas</span></div></div>'
+      +'<p style="font-size:13.5px;line-height:1.45;color:var(--muted);margin:10px 0 0">'+e(LAB.aviso)+'</p>'
+      +todas.map(fila).join("")+(LAB.cortadas||[]).slice(-3).map(fila).join("");
+  }
   function pb(){
     var h=document.getElementById("pbSec"); if(!h){ h=document.createElement("div"); h.id="pbSec"; h.className="dv"; h.setAttribute("data-pesos","1"); document.body.appendChild(h); }
     var L=(D&&D.loops)||[], C=(D&&D.cambios_propuestos)||[], n=function(k){return L.filter(function(l){return l.estado===k;}).length;};
@@ -78,6 +93,7 @@
       +'<div class="pq"><small style="color:'+V+'">Por qué te importa</small><p>Acá no se arriesga plata real. El loop prueba ideas con plata de mentira, mide, decide solo y cambia la regla, vuelta tras vuelta, hasta dar con una que gane de verdad. Pasar algo a plata real lo decidís vos.</p></div>'
       +(D?aviso():'')
       +'<div class="cnt"><div><b style="color:'+A+'">'+n("probando")+'</b><span>probando</span></div><div><b style="color:'+V+'">'+n("confirmado")+'</b><span>confirmados</span></div><div><b style="color:'+R+'">'+n("descartado")+'</b><span>descartados</span></div></div>'
+      +lab()
       +'<div class="sec">Loops de aprendizaje</div>'
       +(L.length?L.map(function(l){ var paso=function(i,t,v){return v?'<div class="paso"><i>'+i+'</i><div><small>'+t+'</small><p>'+e(v)+'</p></div></div>':'';};
           return '<div class="lp" style="border-left-color:'+(COL[l.estado]||N)+'"><div class="ln">'+chip(l.estado)+'<span style="font-size:12.5px;color:var(--muted)">desde el '+e(corto(l.abierto))+'</span></div><h3>'+e(l.titulo)+'</h3>'
@@ -88,7 +104,7 @@
     h.innerHTML=x;
   }
   function render(){
-    var s=JSON.stringify([D&&D.edicion,D&&D.sin_novedades,D&&D.chequeado,MD.length]); if(s===sig&&document.getElementById("pbSec")) return; sig=s;
+    var s=JSON.stringify([D&&D.edicion,D&&D.sin_novedades,D&&D.chequeado,MD.length,LAB&&LAB.fecha,LAB&&LAB.probadas_total]); if(s===sig&&document.getElementById("pbSec")) return; sig=s;
     if(D&&D.tapa) sim(); pb();
   }
   document.addEventListener("click",function(ev){
@@ -99,6 +115,7 @@
   function load(){
     return Promise.all([
       fetch("./diario_data.json?ts="+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j)D=j;}).catch(function(){}),
+      fetch("./lab_loop_data.json?ts="+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j)LAB=j;}).catch(function(){}),
       fetch("./playbook.md?ts="+Date.now()).then(function(r){return r.ok?r.text():"";}).then(function(t){if(t)MD=t;}).catch(function(){})
     ]);
   }
