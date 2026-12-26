@@ -3,9 +3,9 @@
  "datos_hasta": "2026-12-24",
  "acciones": 47,
  "conjunto": 47,
- "probadas_total": 2810,
- "probadas_hoy": 2168,
- "pasaron_hoy": 87,
+ "probadas_total": 3066,
+ "probadas_hoy": 256,
+ "pasaron_hoy": 32,
  "control": {
   "busqueda": {
    "dias": 877,
@@ -456,8 +456,22 @@
      "calmar": 6.106
     }
    },
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "azar",
    "cierre": null
   },
@@ -487,8 +501,22 @@
      "calmar": 5.715
     }
    },
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "azar",
    "cierre": null
   },
@@ -518,8 +546,22 @@
      "calmar": 5.087
     }
    },
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "azar",
    "cierre": null
   },
@@ -549,8 +591,22 @@
      "calmar": 5.035
     }
    },
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "azar",
    "cierre": null
   },
@@ -580,8 +636,22 @@
      "calmar": 4.877
     }
    },
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "azar",
    "cierre": null
   },
@@ -594,8 +664,22 @@
    "estado": "viva",
    "motivo": null,
    "hist": null,
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "sin historia",
    "cierre": null
   },
@@ -608,8 +692,22 @@
    "estado": "viva",
    "motivo": null,
    "hist": null,
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "sin historia",
    "cierre": null
   },
@@ -622,8 +720,22 @@
    "estado": "viva",
    "motivo": null,
    "hist": null,
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "sin historia",
    "cierre": null
   },
@@ -636,9 +748,178 @@
    "estado": "viva",
    "motivo": null,
    "hist": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "origen": "sin historia",
+   "cierre": null
+  },
+  {
+   "id": "484c194597",
+   "nombre": "Ruptura: compra lo que marca el precio más alto de 120 días y sale si baja de su promedio de 50 (hasta 10 acciones a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "idea": "",
+   "familia": "ruptura",
+   "lanzada": "2026-12-26",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 877,
+     "ret": 77.59,
+     "anual": 17.94,
+     "caida": -24.68,
+     "ops": 375,
+     "calmar": 0.727
+    },
+    "control": {
+     "dias": 607,
+     "ret": 643.48,
+     "anual": 129.99,
+     "caida": -19.57,
+     "ops": 374,
+     "calmar": 6.643
+    }
+   },
    "vivo": null,
    "control_vivo": null,
-   "origen": "sin historia",
+   "origen": "azar",
+   "cierre": null
+  },
+  {
+   "id": "265f6103d2",
+   "nombre": "Tendencia: tiene lo que está arriba de su promedio de 100 días mientras ese promedio sube (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "idea": "",
+   "familia": "tendencia",
+   "lanzada": "2026-12-26",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 877,
+     "ret": 131.02,
+     "anual": 27.2,
+     "caida": -39.24,
+     "ops": 538,
+     "calmar": 0.693
+    },
+    "control": {
+     "dias": 607,
+     "ret": 1824.77,
+     "anual": 241.36,
+     "caida": -36.18,
+     "ops": 458,
+     "calmar": 6.671
+    }
+   },
+   "vivo": null,
+   "control_vivo": null,
+   "origen": "azar",
+   "cierre": null
+  },
+  {
+   "id": "0f32152a1f",
+   "nombre": "Tendencia: tiene lo que está arriba de su promedio de 200 días mientras ese promedio sube (hasta 5 acciones a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "idea": "Una tendencia muy lenta con activos tranquilos podría operar menos y aguantar mejor los giros bruscos.",
+   "familia": "tendencia",
+   "lanzada": "2026-12-26",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 877,
+     "ret": 84.18,
+     "anual": 19.18,
+     "caida": -29.24,
+     "ops": 347,
+     "calmar": 0.656
+    },
+    "control": {
+     "dias": 607,
+     "ret": 754.89,
+     "anual": 143.72,
+     "caida": -24.06,
+     "ops": 367,
+     "calmar": 5.975
+    }
+   },
+   "vivo": null,
+   "control_vivo": null,
+   "origen": "ia",
+   "cierre": null
+  },
+  {
+   "id": "16b39f9258",
+   "nombre": "Tendencia: tiene lo que está arriba de su promedio de 100 días mientras ese promedio sube (hasta 10 acciones a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "idea": "",
+   "familia": "tendencia",
+   "lanzada": "2026-12-26",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 877,
+     "ret": 64.56,
+     "anual": 15.39,
+     "caida": -29.24,
+     "ops": 591,
+     "calmar": 0.526
+    },
+    "control": {
+     "dias": 607,
+     "ret": 1217.36,
+     "anual": 191.64,
+     "caida": -24.94,
+     "ops": 592,
+     "calmar": 7.684
+    }
+   },
+   "vivo": null,
+   "control_vivo": null,
+   "origen": "azar",
+   "cierre": null
+  },
+  {
+   "id": "efbf2bbc11",
+   "nombre": "Ruptura: compra lo que marca el precio más alto de 120 días y sale si baja de su promedio de 50 (hasta 3 acciones a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 200 días)",
+   "idea": "",
+   "familia": "ruptura",
+   "lanzada": "2026-12-26",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 877,
+     "ret": 70.75,
+     "anual": 16.62,
+     "caida": -33.89,
+     "ops": 253,
+     "calmar": 0.49
+    },
+    "control": {
+     "dias": 607,
+     "ret": 516.74,
+     "anual": 112.82,
+     "caida": -25.55,
+     "ops": 245,
+     "calmar": 4.416
+    }
+   },
+   "vivo": null,
+   "control_vivo": null,
+   "origen": "azar",
    "cierre": null
   }
  ],
@@ -647,57 +928,33 @@
  "decisiones_hoy": [
   {
    "donde": "Laboratorio",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 2 veces su volumen normal de 60 días y sube 3% o más ese día y lo tiene 10 días (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
-   "motivo": "Pasó los dos períodos de historia: 26.58% por año con peor caída de -34.04% (primer tramo) y 109.54% por año con peor caída de -17.94% (segundo tramo).",
+   "cambio": "Lancé con plata de mentira: Ruptura: compra lo que marca el precio más alto de 120 días y sale si baja de su promedio de 50 (hasta 10 acciones a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 17.94% por año con peor caída de -24.68% (primer tramo) y 129.99% por año con peor caída de -19.57% (segundo tramo).",
    "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
   },
   {
    "donde": "Laboratorio",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 2 veces su volumen normal de 60 días y sube 8% o más ese día y lo tiene 10 días (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 50 días)",
-   "motivo": "Pasó los dos períodos de historia: 17.52% por año con peor caída de -27.71% (primer tramo) y 78.0% por año con peor caída de -13.65% (segundo tramo).",
+   "cambio": "Lancé con plata de mentira: Tendencia: tiene lo que está arriba de su promedio de 100 días mientras ese promedio sube (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 27.2% por año con peor caída de -39.24% (primer tramo) y 241.36% por año con peor caída de -36.18% (segundo tramo).",
    "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
   },
   {
    "donde": "Laboratorio",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 2 veces su volumen normal de 60 días y sube 3% o más ese día y lo tiene 10 días (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 50 días)",
-   "motivo": "Pasó los dos períodos de historia: 25.22% por año con peor caída de -32.0% (primer tramo) y 95.54% por año con peor caída de -18.78% (segundo tramo).",
+   "cambio": "Lancé con plata de mentira: Tendencia: tiene lo que está arriba de su promedio de 200 días mientras ese promedio sube (hasta 5 acciones a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 19.18% por año con peor caída de -29.24% (primer tramo) y 143.72% por año con peor caída de -24.06% (segundo tramo).",
    "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
   },
   {
    "donde": "Laboratorio",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 2 veces su volumen normal de 60 días y lo tiene 10 días (hasta 10 acciones a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 200 días)",
-   "motivo": "Pasó los dos períodos de historia: 21.26% por año con peor caída de -21.01% (primer tramo) y 119.76% por año con peor caída de -23.78% (segundo tramo).",
+   "cambio": "Lancé con plata de mentira: Tendencia: tiene lo que está arriba de su promedio de 100 días mientras ese promedio sube (hasta 10 acciones a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 15.39% por año con peor caída de -29.24% (primer tramo) y 191.64% por año con peor caída de -24.94% (segundo tramo).",
    "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
   },
   {
    "donde": "Laboratorio",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 2 veces su volumen normal de 60 días y lo tiene 10 días (hasta 10 acciones a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 200 días)",
-   "motivo": "Pasó los dos períodos de historia: 17.45% por año con peor caída de -24.34% (primer tramo) y 68.75% por año con peor caída de -14.1% (segundo tramo).",
+   "cambio": "Lancé con plata de mentira: Ruptura: compra lo que marca el precio más alto de 120 días y sale si baja de su promedio de 50 (hasta 3 acciones a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 200 días)",
+   "motivo": "Pasó los dos períodos de historia: 16.62% por año con peor caída de -33.89% (primer tramo) y 112.82% por año con peor caída de -25.55% (segundo tramo).",
    "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
-  },
-  {
-   "donde": "Laboratorio",
-   "cambio": "Lancé con plata de mentira: Noticias: compra lo que tuvo 2 noticias o más en el día y lo tiene 3 días (hasta 5 acciones a la vez)",
-   "motivo": "Señal nueva pedida por Agus. No se pudo probar con historia porque no hay noticias viejas guardadas.",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos abajo de tener todo el conjunto; a los 40 días y 15 operaciones, si gana, pasa a descubrimiento."
-  },
-  {
-   "donde": "Laboratorio",
-   "cambio": "Lancé con plata de mentira: Noticias: compra lo que tuvo 2 noticias o más en el día y además subió 3% o más y lo tiene 10 días (hasta 5 acciones a la vez)",
-   "motivo": "Señal nueva pedida por Agus. No se pudo probar con historia porque no hay noticias viejas guardadas.",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos abajo de tener todo el conjunto; a los 40 días y 15 operaciones, si gana, pasa a descubrimiento."
-  },
-  {
-   "donde": "Laboratorio",
-   "cambio": "Lancé con plata de mentira: Noticias: compra lo que tuvo 4 noticias o más en el día y lo tiene 10 días (hasta 5 acciones a la vez)",
-   "motivo": "Señal nueva pedida por Agus. No se pudo probar con historia porque no hay noticias viejas guardadas.",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos abajo de tener todo el conjunto; a los 40 días y 15 operaciones, si gana, pasa a descubrimiento."
-  },
-  {
-   "donde": "Laboratorio",
-   "cambio": "Lancé con plata de mentira: Noticias: compra lo que tuvo 4 noticias o más en el día y además subió 3% o más y lo tiene 3 días (hasta 5 acciones a la vez)",
-   "motivo": "Señal nueva pedida por Agus. No se pudo probar con historia porque no hay noticias viejas guardadas.",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos abajo de tener todo el conjunto; a los 40 días y 15 operaciones, si gana, pasa a descubrimiento."
   }
  ],
  "aviso": "Las acciones del conjunto son las que hoy están de moda, así que la historia las favorece: por eso cada regla se compara contra tener todo el conjunto y solo cuenta lo que pasa después de lanzada. Además del precio, mira el volumen que se dispara y las noticias del día (las reglas de noticias no tienen historia: se miden solo de acá en adelante).",
