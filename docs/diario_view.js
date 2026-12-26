@@ -82,7 +82,7 @@
       +(L.length?L.map(function(l){ var paso=function(i,t,v){return v?'<div class="paso"><i>'+i+'</i><div><small>'+t+'</small><p>'+e(v)+'</p></div></div>':'';};
           return '<div class="lp" style="border-left-color:'+(COL[l.estado]||N)+'"><div class="ln">'+chip(l.estado)+'<span style="font-size:12.5px;color:var(--muted)">desde el '+e(corto(l.abierto))+'</span></div><h3>'+e(l.titulo)+'</h3>'
             +paso(1,"La idea",l.hipotesis)+paso(2,"Cómo se prueba",l.prueba)+paso(3,"Qué pasó hasta hoy",l.resultado)+paso(4,"Por qué te importa",l.te_importa)
-            +(l.cambio_propuesto?'<div class="cam"><small>Cambio que propongo</small><p>'+e(l.cambio_propuesto)+'</p></div>':'')+'</div>';}).join(""):'<p style="color:var(--muted);font-size:15px">Todavía no hay loops abiertos.</p>')
+            +(l.cambio_propuesto?'<div class="cam"><small>Lo que decidió el loop</small><p>'+e(l.cambio_propuesto)+'</p></div>':'')+'</div>';}).join(""):'<p style="color:var(--muted);font-size:15px">Todavía no hay loops abiertos.</p>')
       +((D&&D.decisiones||[]).length?'<div class="sec">Decisiones del loop · las toma solo</div><ul>'+D.decisiones.map(function(c){return '<li><b>'+e(corto(c.fecha))+' · '+e(c.donde)+':</b> '+e(c.cambio)+' <span style="color:var(--muted)">'+e(c.motivo)+(c.como_se_mide?' Se mide así: '+e(c.como_se_mide):'')+'</span><br><span style="font-size:12.5px;color:'+A+'">'+e(c.estado)+'</span></li>';}).join("")+'</ul>':'')
       +(MD?'<div class="sec">Reglas, decisiones y notas</div>'+reglas():'');
     h.innerHTML=x;
