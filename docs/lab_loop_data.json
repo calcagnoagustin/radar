@@ -313,37 +313,6 @@
    "cierre": null
   },
   {
-   "id": "5a9d1a7ba8",
-   "nombre": "Tendencia: tiene lo que está arriba de su promedio de 50 días mientras ese promedio sube (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
-   "idea": "",
-   "familia": "tendencia",
-   "lanzada": "2026-12-26",
-   "estado": "viva",
-   "motivo": null,
-   "hist": {
-    "busqueda": {
-     "dias": 877,
-     "ret": 160.56,
-     "anual": 31.68,
-     "caida": -31.8,
-     "ops": 701,
-     "calmar": 0.996
-    },
-    "control": {
-     "dias": 607,
-     "ret": 1559.53,
-     "anual": 220.99,
-     "caida": -36.46,
-     "ops": 631,
-     "calmar": 6.061
-    }
-   },
-   "vivo": null,
-   "control_vivo": null,
-   "origen": "azar",
-   "cierre": null
-  },
-  {
    "id": "4677532754",
    "nombre": "Las más fuertes: cada 21 días se queda con las que más subieron en 120 días (hasta 10 acciones a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
    "idea": "",
