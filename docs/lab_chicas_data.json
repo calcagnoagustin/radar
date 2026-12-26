@@ -1,34 +1,221 @@
 {
  "fecha": "2026-12-26",
  "datos_hasta": "2026-12-25",
- "acciones": 189,
- "conjunto": 189,
- "probadas_total": 360,
- "probadas_hoy": 360,
- "pasaron_hoy": 0,
+ "acciones": 185,
+ "conjunto": 185,
+ "probadas_total": 3783,
+ "probadas_hoy": 3423,
+ "pasaron_hoy": 38,
  "control": {
   "busqueda": {
    "dias": 504,
-   "ret": -51.02,
-   "anual": -30.02,
-   "caida": -73.73,
+   "ret": -49.95,
+   "anual": -29.26,
+   "caida": -73.3,
    "ops": 0,
-   "calmar": -0.407
+   "calmar": -0.399
   },
   "control": {
    "dias": 456,
-   "ret": -69.53,
-   "anual": -48.15,
-   "caida": -74.18,
+   "ret": -69.12,
+   "anual": -47.77,
+   "caida": -73.59,
    "ops": 0,
    "calmar": -0.649
   }
  },
- "vivas": [],
+ "vivas": [
+  {
+   "id": "46ed579c1f",
+   "nombre": "Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 3% o más ese día y lo tiene 10 días (hasta 3 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "idea": "",
+   "familia": "volumen",
+   "lanzada": "2026-12-26",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 504,
+     "ret": 38.85,
+     "anual": 17.84,
+     "caida": -18.78,
+     "ops": 37,
+     "calmar": 0.95
+    },
+    "control": {
+     "dias": 456,
+     "ret": 35.25,
+     "anual": 18.16,
+     "caida": -32.24,
+     "ops": 85,
+     "calmar": 0.563
+    }
+   },
+   "vivo": null,
+   "control_vivo": null,
+   "origen": "azar",
+   "cierre": null
+  },
+  {
+   "id": "4cf57220ff",
+   "nombre": "Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 3% o más ese día y lo tiene 10 días (hasta 3 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "idea": "",
+   "familia": "volumen",
+   "lanzada": "2026-12-26",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 504,
+     "ret": 19.32,
+     "anual": 9.23,
+     "caida": -20.39,
+     "ops": 42,
+     "calmar": 0.453
+    },
+    "control": {
+     "dias": 456,
+     "ret": 30.05,
+     "anual": 15.63,
+     "caida": -23.52,
+     "ops": 97,
+     "calmar": 0.664
+    }
+   },
+   "vivo": null,
+   "control_vivo": null,
+   "origen": "azar",
+   "cierre": null
+  },
+  {
+   "id": "1cf3d1da41",
+   "nombre": "Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 3% o más ese día y lo tiene 10 días (hasta 5 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "idea": "",
+   "familia": "volumen",
+   "lanzada": "2026-12-26",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 504,
+     "ret": 28.36,
+     "anual": 13.29,
+     "caida": -11.6,
+     "ops": 40,
+     "calmar": 1.146
+    },
+    "control": {
+     "dias": 456,
+     "ret": 15.13,
+     "anual": 8.1,
+     "caida": -26.44,
+     "ops": 101,
+     "calmar": 0.306
+    }
+   },
+   "vivo": null,
+   "control_vivo": null,
+   "origen": "azar",
+   "cierre": null
+  },
+  {
+   "id": "4681b4267e",
+   "nombre": "Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 8% o más ese día y lo tiene 10 días (hasta 5 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "idea": "",
+   "familia": "volumen",
+   "lanzada": "2026-12-26",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 504,
+     "ret": 7.76,
+     "anual": 3.81,
+     "caida": -11.57,
+     "ops": 29,
+     "calmar": 0.329
+    },
+    "control": {
+     "dias": 456,
+     "ret": 8.06,
+     "anual": 4.38,
+     "caida": -14.39,
+     "ops": 50,
+     "calmar": 0.304
+    }
+   },
+   "vivo": null,
+   "control_vivo": null,
+   "origen": "azar",
+   "cierre": null
+  },
+  {
+   "id": "55f0494143",
+   "nombre": "Volumen que se dispara: compra lo que mueve 5 veces su volumen normal de 60 días y sube 3% o más ese día y lo tiene 5 días (hasta 10 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "idea": "",
+   "familia": "volumen",
+   "lanzada": "2026-12-26",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 504,
+     "ret": 9.12,
+     "anual": 4.46,
+     "caida": -11.89,
+     "ops": 89,
+     "calmar": 0.375
+    },
+    "control": {
+     "dias": 456,
+     "ret": 7.27,
+     "anual": 3.95,
+     "caida": -13.03,
+     "ops": 204,
+     "calmar": 0.303
+    }
+   },
+   "vivo": null,
+   "control_vivo": null,
+   "origen": "azar",
+   "cierre": null
+  }
+ ],
  "descubrimientos": [],
  "cortadas": [],
- "decisiones_hoy": [],
- "aviso": "Son monedas que mueven poca plata por día: pueden subir mucho y también desaparecer. El conjunto es el de hoy, así que la historia sale más linda de lo que fue. Solo cuenta lo que pasa después de lanzada cada regla. Comprar y vender estas monedas cuesta más, y está descontado.",
+ "decisiones_hoy": [
+  {
+   "donde": "Laboratorio de monedas chicas",
+   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 3% o más ese día y lo tiene 10 días (hasta 3 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "motivo": "Pasó los dos períodos de historia: 17.84% por año con peor caída de -18.78% (primer tramo) y 18.16% por año con peor caída de -32.24% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
+  },
+  {
+   "donde": "Laboratorio de monedas chicas",
+   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 3% o más ese día y lo tiene 10 días (hasta 3 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 9.23% por año con peor caída de -20.39% (primer tramo) y 15.63% por año con peor caída de -23.52% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
+  },
+  {
+   "donde": "Laboratorio de monedas chicas",
+   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 3% o más ese día y lo tiene 10 días (hasta 5 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "motivo": "Pasó los dos períodos de historia: 13.29% por año con peor caída de -11.6% (primer tramo) y 8.1% por año con peor caída de -26.44% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
+  },
+  {
+   "donde": "Laboratorio de monedas chicas",
+   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 8% o más ese día y lo tiene 10 días (hasta 5 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "motivo": "Pasó los dos períodos de historia: 3.81% por año con peor caída de -11.57% (primer tramo) y 4.38% por año con peor caída de -14.39% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
+  },
+  {
+   "donde": "Laboratorio de monedas chicas",
+   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 5 veces su volumen normal de 60 días y sube 3% o más ese día y lo tiene 5 días (hasta 10 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "motivo": "Pasó los dos períodos de historia: 4.46% por año con peor caída de -11.89% (primer tramo) y 3.95% por año con peor caída de -13.03% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
+  }
+ ],
+ "aviso": "Son monedas que mueven poca plata por día: pueden subir mucho y también desaparecer. El conjunto es el de hoy, así que la historia sale más linda de lo que fue. Solo cuenta lo que pasa después de lanzada cada regla. Comprar y vender estas monedas cuesta más, y está descontado. Además del precio, mira el volumen que se dispara, lo recién listado. Para monedas todavía no hay fuente de noticias.",
  "mundo": "chicas",
  "unidad": "monedas"
 }
