@@ -1,0 +1,34 @@
+{
+ "fecha": "2026-12-26",
+ "datos_hasta": "2026-12-25",
+ "acciones": 189,
+ "conjunto": 189,
+ "probadas_total": 360,
+ "probadas_hoy": 360,
+ "pasaron_hoy": 0,
+ "control": {
+  "busqueda": {
+   "dias": 504,
+   "ret": -51.02,
+   "anual": -30.02,
+   "caida": -73.73,
+   "ops": 0,
+   "calmar": -0.407
+  },
+  "control": {
+   "dias": 456,
+   "ret": -69.53,
+   "anual": -48.15,
+   "caida": -74.18,
+   "ops": 0,
+   "calmar": -0.649
+  }
+ },
+ "vivas": [],
+ "descubrimientos": [],
+ "cortadas": [],
+ "decisiones_hoy": [],
+ "aviso": "Son monedas que mueven poca plata por día: pueden subir mucho y también desaparecer. El conjunto es el de hoy, así que la historia sale más linda de lo que fue. Solo cuenta lo que pasa después de lanzada cada regla. Comprar y vender estas monedas cuesta más, y está descontado.",
+ "mundo": "chicas",
+ "unidad": "monedas"
+}
