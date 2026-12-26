@@ -1,24 +1,24 @@
 {
  "tapa": {
-  "titulo": "El Fondo tiene su mejor semana del mes, pero sigue abajo",
-  "bajada": "Fondo Abundancia sumó US$ 33 en la semana y todavía pierde US$ 78 en total. El Retiro real sigue US$ 213 detrás del modelo.",
+  "titulo": "Torneo: dos bots que venían arriba ahora pierden",
+  "bajada": "Los dos de AGPU que figuran entre los mejores caen 13% y 18% en los días nuevos. El Fondo Abundancia cerró una buena semana, pero en total sigue US$ 78 abajo.",
   "tono": "regular"
  },
  "pruebas": [
   {
    "bot": "Fondo Abundancia",
    "estado": "recuperando",
-   "titular": "Buena semana, con el total todavía en rojo",
-   "por_que": "En la semana sumó US$ 33 (2,72%) y en diciembre va US$ 8 arriba. Desde el inicio puso US$ 1307 y hoy vale US$ 1228.",
-   "esperanza": "Necesita sostener semanas como esta para recuperar los US$ 78. La peor semana del mes restó US$ 28, así que todavía va y viene.",
-   "numero": "+US$ 33 en la semana"
+   "titular": "La mejor semana del mes, todavía en rojo",
+   "por_que": "En la semana sumó US$ 33 (2,72%) y en diciembre va US$ 7,92 arriba. Puso US$ 1307 y hoy vale US$ 1228.",
+   "esperanza": "Tiene que sostener semanas así para recuperar los US$ 78; los semáforos de acciones y cripto siguen en tormenta, aunque son solo informativos.",
+   "numero": "-US$ 78 en total"
   },
   {
    "bot": "Ganesha",
    "estado": "mal",
-   "titular": "Sigue perdiendo más de lo que gana",
-   "por_que": "En toda su historia, por cada dólar que pierde gana 87 centavos. En las últimas 20 operaciones medidas fueron apenas 41.",
-   "esperanza": "Se puede probar saltear las monedas muy movedizas. Ojo: ahí está la mayoría de las operaciones, así que el filtro lo haría operar mucho menos.",
+   "titular": "Pierde más de lo que gana",
+   "por_que": "Gana 34 de cada 100 operaciones y por cada dólar que pierde gana 87 centavos. En las últimas 20 medidas fueron 41 centavos.",
+   "esperanza": "Queda por probar un filtro de monedas muy movedizas, que todavía no se ensayó hacia adelante.",
    "numero": "-US$ 9,57 sobre lo puesto (-3,74%)"
   },
   {
@@ -40,23 +40,24 @@
   {
    "bot": "Torneo de reglas",
    "estado": "mal",
-   "titular": "La mayoría abajo; los rebotes van adelante",
-   "por_que": "En 19 días de prueba, solo 23 de cada 100 bots están en positivo y el promedio vale US$ 983. La primera regla de la tabla, un rebote, suma 1,57%.",
-   "esperanza": "Los rebotes tienen que aguantar con más días. Las rupturas llevan cerca de 1 operación por bot y todavía no se pueden juzgar.",
+   "titular": "Los rebotes van adelante, sin confirmar",
+   "por_que": "En 19 días, solo 23 de cada 100 bots están en positivo y el promedio vale US$ 983. Los tres rebotes de la tabla suman entre 0,71% y 1,57%.",
+   "esperanza": "Tienen que aguantar más días: en la otra medición de la tabla esos mismos rebotes dieron entre -6,9% y 0%.",
    "numero": "Bot promedio: US$ 983"
   },
   {
    "bot": "Retiro contra el modelo",
    "estado": "mal",
    "titular": "US$ 213 detrás de la mezcla que no opera",
-   "por_que": "El Retiro real pierde 5,69% y el modelo gana 6,19%, con los mismos aportes y fechas. Con solo SPY sería 8,93% arriba.",
-   "esperanza": "Para achicar la brecha, lo que tiene el Retiro debe rendir más que el modelo. Todavía no se sabe qué activos explican la diferencia.",
+   "por_que": "El Retiro pierde 5,69% y el modelo gana 6,19%, con los mismos aportes y fechas. Con solo SPY estaría 8,93% arriba.",
+   "esperanza": "Para achicar la distancia, lo que tiene el Retiro debe rendir más que el modelo. Con estos datos no se sabe qué explica la diferencia.",
    "numero": "US$ 2195 contra US$ 2409"
   }
  ],
  "aprendio_hoy": [
-  "Filtrar las monedas muy movedizas en Ganesha no es un ajuste chico: tocaría 126 de las 151 operaciones medidas en conjunto.",
-  "Una buena semana no alcanza para dar vuelta al Fondo: sumó US$ 33 y todavía le faltan US$ 78."
+  "Haber ganado antes no alcanza: los dos bots de AGPU venían muy arriba y en los días nuevos pierden.",
+  "Los de META y GOOGL, en cambio, siguen en positivo, pero con 19 días no se puede separar habilidad de suerte.",
+  "Los rebotes ganan en estos 19 días, pero no ganaban en la otra medición: todavía no son un descubrimiento."
  ],
  "loops": [
   {
@@ -67,7 +68,7 @@
    "prueba": "Medir cada 20 operaciones cuántos centavos gana por cada dólar que pierde. La señal de alerta es menos de 70 centavos.",
    "resultado": "Las últimas 20 dan 41 centavos y US$ 40 de pérdida. Las 26 de los últimos 90 días dan 90 centavos. En los últimos 30 días hubo solo 1, así que falta evidencia nueva.",
    "te_importa": "Antes de pensar en plata real, la regla tiene que ganar más de lo que pierde.",
-   "cambio_propuesto": "Dejarlo solo con plata de mentira y revisar la regla de entrada antes de darlo por bueno.",
+   "cambio_propuesto": "Dejar la regla actual como punto de comparación y probar al lado una versión con filtro.",
    "abierto": "2026-12-25",
    "actualizado": "2026-12-25"
   },
@@ -76,10 +77,10 @@
    "titulo": "Torneo: rebotes contra rupturas",
    "estado": "probando",
    "hipotesis": "Las reglas que compran una caída y salen al cierre pueden rendir mejor que las que compran un máximo de 60 días.",
-   "prueba": "Comparar el resultado de cada grupo desde que arrancó, mirando también cuántas operaciones junta.",
-   "resultado": "Los tres rebotes de la tabla suman entre 0,71% y 1,57%. Las dos rupturas van entre -0,22% y 0,04%, con cerca de 1 operación por bot. Falta que operen más.",
+   "prueba": "Comparar los dos grupos desde que arrancaron, mirando también cuántas operaciones juntan.",
+   "resultado": "Los tres rebotes suman entre 0,71% y 1,57%. Las dos rupturas van entre -0,22% y 0,04%, con cerca de 1 operación por bot. Falta que operen más.",
    "te_importa": "Ayuda a saber qué tipo de regla merece seguir probándose.",
-   "cambio_propuesto": "Mantener los dos grupos sin cambios hasta que las rupturas junten más operaciones.",
+   "cambio_propuesto": "Mantener los dos grupos sin cambios y volver a juzgar cuando lleven 60 días.",
    "abierto": "2026-12-25",
    "actualizado": "2026-12-25"
   },
@@ -91,7 +92,19 @@
    "prueba": "Correr con plata de mentira una versión que las saltee y compararla con la actual en las mismas fechas.",
    "resultado": "Ese grupo tiene 126 operaciones, pierde US$ 74 y por cada dólar que pierde gana 76 centavos. Es la mayoría de lo operado y el filtro todavía no se probó hacia adelante.",
    "te_importa": "Se conoce antes de entrar, así que puede convertirse en regla, pero dejaría muchas menos operaciones para evaluar.",
-   "cambio_propuesto": "Crear una variante que no entre cuando el movimiento típico de la moneda supere el 4%, y contar cuántas operaciones le quedan.",
+   "cambio_propuesto": "Crear una variante que no entre cuando el movimiento típico de la moneda supere el 4%.",
+   "abierto": "2026-12-25",
+   "actualizado": "2026-12-25"
+  },
+  {
+   "id": "torneo-ganadores-antes",
+   "titulo": "Torneo: ¿los mejores de antes repiten?",
+   "estado": "probando",
+   "hipotesis": "Un bot que aparece arriba por su resultado anterior puede haber ganado por casualidad.",
+   "prueba": "Seguir a los cinco mejores de la tabla en los días nuevos hasta que lleven 60 días.",
+   "resultado": "Van dos arriba (META 4,28% y GOOGL 6,29%), dos abajo (AGPU -12,73% y -17,86%) y uno sin cambios (INTC).",
+   "te_importa": "Evita que confíes en una regla solo porque tuvo una buena racha.",
+   "cambio_propuesto": "No dar por buena ninguna regla solo por su resultado anterior.",
    "abierto": "2026-12-25",
    "actualizado": "2026-12-25"
   }
@@ -99,14 +112,53 @@
  "cambios_propuestos": [
   {
    "donde": "Ganesha",
-   "cambio": "Probar en paralelo, con plata de mentira, una variante que saltee las monedas con movimiento típico mayor al 4%.",
-   "motivo": "Ese grupo pierde US$ 74 en 126 operaciones. Comparar en las mismas fechas muestra si el filtro mejora o solo hace operar menos."
+   "cambio": "Decidida, falta aplicarla: correr al lado de la actual una versión que saltee monedas con movimiento típico mayor al 4%.",
+   "motivo": "Ese grupo gana 76 centavos por cada dólar que pierde.",
+   "como_se_mide": "Centavos ganados por cada dólar perdido en las mismas fechas. Primera mirada a los 90 días y veredicto recién con 20 operaciones de la versión nueva, que pueden tardar bastante más."
+  },
+  {
+   "donde": "Torneo de reglas",
+   "cambio": "Decidida, falta aplicarla: no tocar las reglas ni premiar ningún bot hasta que lleven 60 días.",
+   "motivo": "Con 19 días y pocas operaciones, el azar pesa mucho.",
+   "como_se_mide": "A los 60 días, los rebotes tienen que seguir en positivo y por encima de las rupturas. También se mira cuántos de los cinco mejores siguen arriba."
+  },
+  {
+   "donde": "Pescador y Pescador Chico",
+   "cambio": "Decidida, falta aplicarla: revisar si siguen corriendo y por qué no se actualizan.",
+   "motivo": "Llevan 25 y 77 días sin datos nuevos.",
+   "como_se_mide": "En los próximos 7 días los dos tienen que mostrar una actualización nueva; si no, siguen como parados."
+  }
+ ],
+ "decisiones": [
+  {
+   "donde": "Pescador y Pescador Chico",
+   "cambio": "Decidida, falta aplicarla: revisar si siguen corriendo y por qué no se actualizan.",
+   "motivo": "Llevan 25 y 77 días sin datos nuevos.",
+   "como_se_mide": "En los próximos 7 días los dos tienen que mostrar una actualización nueva; si no, siguen como parados.",
+   "fecha": "2026-12-25",
+   "estado": "decidida, falta aplicarla"
+  },
+  {
+   "donde": "Torneo de reglas",
+   "cambio": "Decidida, falta aplicarla: no tocar las reglas ni premiar ningún bot hasta que lleven 60 días.",
+   "motivo": "Con 19 días y pocas operaciones, el azar pesa mucho.",
+   "como_se_mide": "A los 60 días, los rebotes tienen que seguir en positivo y por encima de las rupturas. También se mira cuántos de los cinco mejores siguen arriba.",
+   "fecha": "2026-12-25",
+   "estado": "decidida, falta aplicarla"
+  },
+  {
+   "donde": "Ganesha",
+   "cambio": "Decidida, falta aplicarla: correr al lado de la actual una versión que saltee monedas con movimiento típico mayor al 4%.",
+   "motivo": "Ese grupo gana 76 centavos por cada dólar que pierde.",
+   "como_se_mide": "Centavos ganados por cada dólar perdido en las mismas fechas. Primera mirada a los 90 días y veredicto recién con 20 operaciones de la versión nueva, que pueden tardar bastante más.",
+   "fecha": "2026-12-25",
+   "estado": "decidida, falta aplicarla"
   }
  ],
  "fecha": "2026-12-25",
- "hora": "21:45",
- "edicion": 5,
+ "hora": "23:49",
+ "edicion": 6,
  "sin_novedades": false,
- "chequeado": "2026-12-25 21:45",
+ "chequeado": "2026-12-25 23:49",
  "modelo": "claude-sonnet-5-6"
 }
