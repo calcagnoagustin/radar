@@ -32,6 +32,8 @@
       if(!p.classList.contains("pv-ars")&&!p.hasAttribute("data-pvz")){ p.style.setProperty("--pvfs",getComputedStyle(p).fontSize); p.classList.add("pv-ars"); }
       if(p.getAttribute("data-ars")!==c) p.setAttribute("data-ars",c);
       if(enPesos&&!p.hasAttribute("data-pvz")){ p.setAttribute("data-pvz",p.style.getPropertyValue("font-size")||""); p.style.setProperty("font-size","0","important"); }
+      if(enPesos){ var par=p.parentNode, cs=getComputedStyle(par), cab=par.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight), w=p.getBoundingClientRect().width;
+        if(cab>40&&w>cab){ var ef=parseFloat(getComputedStyle(p,"::after").fontSize)||0; if(ef>0) p.style.setProperty("--pvfs",(ef*cab/w*0.97).toFixed(1)+"px"); } }
     });
   }
   function boton(){
