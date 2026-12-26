@@ -3,7 +3,7 @@
    - Vista Simulaciones: tapa + una nota por prueba (que pasa, por que, si hay esperanza).
    - Vista Playbook (data-vista="pb"): para que sirve, loops (idea -> prueba -> resultado -> cambio propuesto) y las reglas. */
 (function(){
-  var D=null, MD="", LAB=null, sig="";
+  var D=null, MD="", LAB=null, LAB2=null, sig="";
   var V="#c5e86c", A="#e9c765", R="#e58f7c", N="rgba(160,175,160,.85)", SE='Georgia,"Times New Roman",serif';
   var COL={bien:V,recuperando:A,regular:A,mal:R,parado:N,probando:A,confirmado:V,descartado:R};
   var NOM={bien:"Viene bien",recuperando:"Recuperando",mal:"Viene mal",parado:"Parado",probando:"Probando",confirmado:"Confirmado",descartado:"Descartado"};
@@ -72,7 +72,8 @@
     return out+(abierto?"</details>":"");
   }
   function pc(n){ return (n>0?"+":n<0?"\u2212":"")+Math.abs(n).toLocaleString("es-AR",{maximumFractionDigits:1})+"%"; }
-  function lab(){
+  function lab(){ return uno(LAB,"Laboratorio de acciones · prueba solo, todos los días")+uno(LAB2,"Laboratorio de monedas chicas · lo diminuto"); }
+  function uno(LAB,tit){
     if(!LAB) return "";
     var fila=function(v){ var viv=v.vivo&&v.vivo.dias>0, c=v.estado==="descubrimiento"?V:(v.estado==="cortada"?R:A), h=v.hist||{};
       return '<div class="lp" style="border-left-color:'+c+'"><div class="ln"><span class="chip" style="color:'+c+'">'+(v.estado==="descubrimiento"?"Descubrimiento":v.estado==="cortada"?"Cortada":"Corriendo")+'</span><span style="font-size:12.5px;color:var(--muted)">lanzada el '+e(corto(v.lanzada))+'</span></div>'
@@ -81,9 +82,10 @@
         +(v.motivo?'<p style="font-size:14.5px;margin:8px 0 0">'+e(v.motivo)+'</p>':'')
         +(h.busqueda?'<p style="font-size:12.5px;line-height:1.45;margin:8px 0 0;color:var(--muted)">En la historia (no cuenta como resultado): '+pc(h.busqueda.anual)+' por año con peor caída de '+pc(h.busqueda.caida)+', y después '+pc(h.control.anual)+' por año con peor caída de '+pc(h.control.caida)+'.</p>':'')+'</div>'; };
     var todas=(LAB.descubrimientos||[]).concat(LAB.vivas||[]);
-    return '<div class="sec">Laboratorio · prueba solo, todos los días</div>'
+    return '<div class="sec">'+e(tit)+'</div>'
       +'<div class="cnt"><div><b>'+e(LAB.probadas_total)+'</b><span>reglas probadas</span></div><div><b style="color:'+A+'">'+(LAB.vivas||[]).length+'</b><span>corriendo</span></div><div><b style="color:'+V+'">'+(LAB.descubrimientos||[]).length+'</b><span>descubrimientos</span></div><div><b style="color:'+R+'">'+(LAB.cortadas||[]).length+'</b><span>cortadas</span></div></div>'
       +'<p style="font-size:13.5px;line-height:1.45;color:var(--muted);margin:10px 0 0">'+e(LAB.aviso)+'</p>'
+      +(todas.length?"":'<p style="font-size:15.5px;line-height:1.45;margin:12px 0 0">Lleva '+e(LAB.probadas_total)+' reglas probadas y ninguna pasó el filtro, así que no lanzó nada. Sigue buscando todos los días.</p>')
       +todas.map(fila).join("")+(LAB.cortadas||[]).slice(-3).map(fila).join("");
   }
   function pb(){
@@ -99,12 +101,12 @@
           return '<div class="lp" style="border-left-color:'+(COL[l.estado]||N)+'"><div class="ln">'+chip(l.estado)+'<span style="font-size:12.5px;color:var(--muted)">desde el '+e(corto(l.abierto))+'</span></div><h3>'+e(l.titulo)+'</h3>'
             +paso(1,"La idea",l.hipotesis)+paso(2,"Cómo se prueba",l.prueba)+paso(3,"Qué pasó hasta hoy",l.resultado)+paso(4,"Por qué te importa",l.te_importa)
             +(l.cambio_propuesto?'<div class="cam"><small>Lo que decidió el loop</small><p>'+e(l.cambio_propuesto)+'</p></div>':'')+'</div>';}).join(""):'<p style="color:var(--muted);font-size:15px">Todavía no hay loops abiertos.</p>')
-      +((D&&D.decisiones||[]).length?'<div class="sec">Decisiones del loop · las toma solo</div><ul>'+D.decisiones.map(function(c){return '<li><b>'+e(corto(c.fecha))+' · '+e(c.donde)+':</b> '+e(c.cambio)+' <span style="color:var(--muted)">'+e(c.motivo)+(c.como_se_mide?' Se mide así: '+e(c.como_se_mide):'')+'</span><br><span style="font-size:12.5px;color:'+A+'">'+e(c.estado)+'</span></li>';}).join("")+'</ul>':'')
+      +((D&&D.decisiones||[]).length?'<div class="sec">Decisiones del loop · las toma solo</div><ul>'+D.decisiones.map(function(c){return '<li><b>'+e(corto(c.fecha))+' · '+e(c.donde)+':</b> '+e(c.cambio)+' <span style="color:var(--muted)">'+e(c.motivo)+(c.como_se_mide?' Se mide así: '+e(c.como_se_mide):'')+'</span>'+(c.resultado?'<br><span style="font-size:14px">'+e(c.resultado)+'</span>':'')+'<br><span style="font-size:12.5px;color:'+(c.estado==="aplicada"?V:A)+'">'+e(c.estado)+'</span></li>';}).join("")+'</ul>':'')
       +(MD?'<div class="sec">Reglas, decisiones y notas</div>'+reglas():'');
     h.innerHTML=x;
   }
   function render(){
-    var s=JSON.stringify([D&&D.edicion,D&&D.sin_novedades,D&&D.chequeado,MD.length,LAB&&LAB.fecha,LAB&&LAB.probadas_total]); if(s===sig&&document.getElementById("pbSec")) return; sig=s;
+    var s=JSON.stringify([D&&D.edicion,D&&D.sin_novedades,D&&D.chequeado,MD.length,LAB&&LAB.fecha,LAB&&LAB.probadas_total,LAB2&&LAB2.probadas_total,(D&&D.decisiones||[]).length]); if(s===sig&&document.getElementById("pbSec")) return; sig=s;
     if(D&&D.tapa) sim(); pb();
   }
   document.addEventListener("click",function(ev){
@@ -115,6 +117,7 @@
   function load(){
     return Promise.all([
       fetch("./diario_data.json?ts="+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j)D=j;}).catch(function(){}),
+      fetch("./lab_chicas_data.json?ts="+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j)LAB2=j;}).catch(function(){}),
       fetch("./lab_loop_data.json?ts="+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j)LAB=j;}).catch(function(){}),
       fetch("./playbook.md?ts="+Date.now()).then(function(r){return r.ok?r.text():"";}).then(function(t){if(t)MD=t;}).catch(function(){})
     ]);
