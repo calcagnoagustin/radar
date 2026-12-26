@@ -6,9 +6,9 @@
   try{ modo=localStorage.getItem(KEY)==="ars"?"ars":"usd"; }catch(e){}
   var RE1=/^([+\-\u2212]?)\$(\d{1,3}(?:,\d{3})*(?:\.\d+)?)$/, RE2=/^([+\-\u2212]?)US\$\s?(\d{1,3}(?:\.\d{3})*(?:,\d+)?)$/;
   var css=document.createElement("style");
-  css.textContent='body.pv-pesos .pv-ars.pv-ars.pv-ars.pv-ars{font-size:0!important}body.pv-pesos .pv-ars.pv-ars.pv-ars.pv-ars::after{content:attr(data-ars);font-size:min(var(--pvfs),9vw);white-space:nowrap}';
+  css.textContent='body.pv-pesos .pv-ars.pv-ars.pv-ars.pv-ars{font-size:0!important}body.pv-pesos .pv-ars.pv-ars.pv-ars.pv-ars::after{content:attr(data-ars);font-size:min(var(--pvfs),7.4vw)!important;white-space:nowrap}';
   document.head.appendChild(css);
-  function ars(n){ var a=Math.abs(n); return "$\u00a0"+(a>=1e6?(a/1e6).toFixed(a>=1e7?1:2).replace(".",",")+" M":Math.round(a).toLocaleString("es-AR")); }
+  function ars(n){ return "$\u00a0"+Math.round(Math.abs(n)).toLocaleString("es-AR"); }
   function valor(t){
     var m=RE1.exec(t); if(m) return [m[1],parseFloat(m[2].replace(/,/g,""))];
     m=RE2.exec(t); if(m) return [m[1],parseFloat(m[2].replace(/\./g,"").replace(",","."))];
@@ -17,17 +17,21 @@
   function saltar(el){ while(el&&el!==document.body){ if(el.id==="pvHead"||el.id==="pvGate"||el.id==="monitorSec"||(el.hasAttribute&&el.hasAttribute("data-pesos"))||(el.id&&el.id.indexOf("rc")===0)) return true; el=el.parentNode; } return false; }
   /* No se cambia el texto (otros scripts lo leen para sumar): el importe en pesos se dibuja encima con CSS. */
   function pasada(){
-    document.body.classList.toggle("pv-pesos",modo==="ars"&&blue>0);
+    var enPesos=modo==="ars"&&blue>0;
+    document.body.classList.toggle("pv-pesos",enPesos);
+    /* el tamaño 0 va en el propio elemento (gana a cualquier hoja de estilo); al volver a dolares se restaura */
+    if(!enPesos){ Array.prototype.forEach.call(document.querySelectorAll("[data-pvz]"),function(el){ var o=el.getAttribute("data-pvz"); if(o) el.style.setProperty("font-size",o); else el.style.removeProperty("font-size"); el.removeAttribute("data-pvz"); }); }
     if(!blue) return;
     var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null), n, lista=[];
     while((n=w.nextNode())) lista.push(n);
     lista.forEach(function(n){
       var p=n.parentNode; if(!p||p.childNodes.length!==1||p.namespaceURI!=="http://www.w3.org/1999/xhtml"||/^(SCRIPT|STYLE|TEXTAREA|OPTION)$/.test(p.tagName)) return;
       var t=n.nodeValue.trim(); if(t.indexOf("$")<0){ if(p.classList.contains("pv-ars")){p.classList.remove("pv-ars");} return; }
-      var v=valor(t); if(!v||saltar(p)){ if(p.classList.contains("pv-ars")) p.classList.remove("pv-ars"); return; }
+      var v=valor(t); if(!v||saltar(p)){ if(p.classList.contains("pv-ars")){ p.classList.remove("pv-ars"); if(p.hasAttribute("data-pvz")){ var o=p.getAttribute("data-pvz"); if(o) p.style.setProperty("font-size",o); else p.style.removeProperty("font-size"); p.removeAttribute("data-pvz"); } } return; }
       var c=v[0]+ars(v[1]*blue);
-      if(!p.classList.contains("pv-ars")){ var was=document.body.classList.contains("pv-pesos"); p.style.setProperty("--pvfs",getComputedStyle(p).fontSize); p.classList.add("pv-ars"); }
+      if(!p.classList.contains("pv-ars")&&!p.hasAttribute("data-pvz")){ p.style.setProperty("--pvfs",getComputedStyle(p).fontSize); p.classList.add("pv-ars"); }
       if(p.getAttribute("data-ars")!==c) p.setAttribute("data-ars",c);
+      if(enPesos&&!p.hasAttribute("data-pvz")){ p.setAttribute("data-pvz",p.style.getPropertyValue("font-size")||""); p.style.setProperty("font-size","0","important"); }
     });
   }
   function boton(){
