@@ -107,11 +107,18 @@
 
   /* ---- Gastos adentro de la app ---- */
   var GURL="/finanzas/?emb=1";
-  function puedeEmbeber(){ var h=location.hostname; return h.indexOf("cripto.")===0||h==="vm.semillaredes.com"; }
+  /* Solo se abre adentro si el servidor de Gastos permite mostrarse dentro de esta misma página (X-Frame-Options distinto de DENY).
+     Si no lo permite, Gastos se abre aparte como siempre. Se revisa solo, sin tocar nada. */
+  var embOK=false, embVisto=false;
+  function puedeEmbeber(){ var h=location.hostname; return (h.indexOf("cripto.")===0||h==="vm.semillaredes.com")&&embOK; }
+  (function(){ var h=location.hostname; if(!(h.indexOf("cripto.")===0||h==="vm.semillaredes.com")){ embVisto=true; return; }
+    fetch(GURL,{method:"HEAD",credentials:"same-origin",cache:"no-store"}).then(function(r){ var x=(r.headers.get("x-frame-options")||"").toUpperCase(); embOK=r.ok&&x!=="DENY"; embVisto=true; }).catch(function(){ embVisto=true; });
+  })();
   function topGastos(){ var h=$("pvHead"); if(h) document.documentElement.style.setProperty("--d3top",Math.round(h.getBoundingClientRect().bottom)+"px"); }
   function marcarGastos(){
     var on=document.body.getAttribute("data-vista")==="gastos", g=document.querySelector('#pvTabs button[data-n="gastos"]');
     if(g){ g.classList.toggle("on",on); g.setAttribute("aria-selected",on); }
+    if(on&&!embOK){ if(embVisto){ var pf=document.querySelector('#pvTabs button[data-v="portfolio"]'); if(pf) pf.click(); } return; }
     if(on){
       Array.prototype.forEach.call(document.querySelectorAll('#pvTabs button[data-v],#pvSec button[data-s],#pvSec button[data-v]'),function(b){ b.classList.remove("on"); });
       var s=$("gastosSec"); if(!s){ s=document.createElement("div"); s.id="gastosSec"; document.body.appendChild(s); }
