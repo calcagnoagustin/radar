@@ -46,12 +46,14 @@ Cada entrada lleva fecha. Lo que está acá manda sobre lo que diga cualquier ar
 - 24/10/2026: Aumento del Colchón en USD 200, total actual USD 3.553.
 - 06/12/2026: Ingreso de USD 1.000 en billetes al Colchón (ahora USD 1.600 en casa, total Colchón USD 5.800).
 - 06/12/2026: Ingreso de USD 1.000 en billetes al Colchón (ahora USD 1.600 en casa, total Colchón USD 5.800).
+- 22/12/2026: Colchón actualizado a USD 6.441 (USD 4.841 en digital + USD 1.600 billetes).
 
 ## Ideas
 - Pata de acciones por convicción (ej. OpenAI en DCA cuando salga a bolsa).
 - Pasar cripto a hardware wallet y acciones a broker cuando el monto lo justifique.
 - Oro físico (lingotes chicos).
 - 09/10/2026: Oro físico (lingotes chicos) sigue como posibilidad a futuro, pero hoy priorizamos GLD en Inviu por practicidad y liquidez.
+- 25/12/2026: IonQ (IONQ): evaluar como candidata para el fondo de riesgo (Interactive Brokers) por ser una empresa de hardware de cómputo cuántico en etapa temprana.
 
 ## Preguntas abiertas
 - ¿Cuándo pasa el Fondo Abundancia a real y con cuánto?
