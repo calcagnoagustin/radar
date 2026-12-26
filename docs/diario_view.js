@@ -3,7 +3,7 @@
    - Vista Simulaciones: tapa + una nota por prueba (que pasa, por que, si hay esperanza).
    - Vista Playbook (data-vista="pb"): para que sirve, loops (idea -> prueba -> resultado -> cambio propuesto) y las reglas. */
 (function(){
-  var D=null, MD="", LAB=null, LAB2=null, sig="";
+  var D=null, MD="", LAB=null, LAB2=null, LAB3=null, sig="";
   var V="#c5e86c", A="#e9c765", R="#e58f7c", N="rgba(160,175,160,.85)", SE='Georgia,"Times New Roman",serif';
   var COL={bien:V,recuperando:A,regular:A,mal:R,parado:N,probando:A,confirmado:V,descartado:R};
   var NOM={bien:"Viene bien",recuperando:"Recuperando",mal:"Viene mal",parado:"Parado",probando:"Probando",confirmado:"Confirmado",descartado:"Descartado"};
@@ -72,7 +72,7 @@
     return out+(abierto?"</details>":"");
   }
   function pc(n){ return (n>0?"+":n<0?"\u2212":"")+Math.abs(n).toLocaleString("es-AR",{maximumFractionDigits:1})+"%"; }
-  function lab(){ return uno(LAB,"Laboratorio de acciones · prueba solo, todos los días")+uno(LAB2,"Laboratorio de monedas chicas · lo diminuto"); }
+  function lab(){ return uno(LAB,"Laboratorio de acciones · prueba solo, todos los días")+uno(LAB3,"Laboratorio de acciones chicas · lo diminuto")+uno(LAB2,"Laboratorio de monedas chicas · lo diminuto"); }
   function uno(LAB,tit){
     if(!LAB) return "";
     var fila=function(v){ var viv=v.vivo&&v.vivo.dias>0, c=v.estado==="descubrimiento"?V:(v.estado==="cortada"?R:A), h=v.hist||{};
@@ -106,7 +106,7 @@
     h.innerHTML=x;
   }
   function render(){
-    var s=JSON.stringify([D&&D.edicion,D&&D.sin_novedades,D&&D.chequeado,MD.length,LAB&&LAB.fecha,LAB&&LAB.probadas_total,LAB2&&LAB2.probadas_total,(D&&D.decisiones||[]).length]); if(s===sig&&document.getElementById("pbSec")) return; sig=s;
+    var s=JSON.stringify([D&&D.edicion,D&&D.sin_novedades,D&&D.chequeado,MD.length,LAB&&LAB.fecha,LAB&&LAB.probadas_total,LAB2&&LAB2.probadas_total,LAB3&&LAB3.probadas_total,(D&&D.decisiones||[]).length]); if(s===sig&&document.getElementById("pbSec")) return; sig=s;
     if(D&&D.tapa) sim(); pb();
   }
   document.addEventListener("click",function(ev){
@@ -117,10 +117,21 @@
   function load(){
     return Promise.all([
       fetch("./diario_data.json?ts="+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j)D=j;}).catch(function(){}),
+      fetch("./lab_acc_chicas_data.json?ts="+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j)LAB3=j;}).catch(function(){}),
       fetch("./lab_chicas_data.json?ts="+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j)LAB2=j;}).catch(function(){}),
       fetch("./lab_loop_data.json?ts="+Date.now()).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j)LAB=j;}).catch(function(){}),
       fetch("./playbook.md?ts="+Date.now()).then(function(r){return r.ok?r.text():"";}).then(function(t){if(t)MD=t;}).catch(function(){})
     ]);
   }
+  /* lo apagado no se muestra (pedido de Agus, 26/12/2026): Ganesha, Pescador y RS-BTC */
+  function apagados(){
+    ["ganesha","pescador","rs"].forEach(function(g){
+      var b=document.querySelector('.bot-bar[data-g="'+g+'"]'); if(!b) return;
+      b.style.setProperty("display","none","important");
+      var x=b.nextElementSibling;
+      while(x&&!(x.classList&&x.classList.contains("bot-bar"))&&!/^(FOOTER|SCRIPT)$/.test(x.tagName)&&!x.id){ x.style.setProperty("display","none","important"); x=x.nextElementSibling; }
+    });
+  }
+  setInterval(apagados,1500);
   load().then(render); setInterval(render,2500); setInterval(function(){load().then(render);},300000);
 })();
