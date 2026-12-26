@@ -1,24 +1,24 @@
 {
  "tapa": {
-  "titulo": "El Retiro real queda US$ 213 detrás del modelo",
-  "bajada": "El modelo gana 6,19% y el Retiro real pierde 5,69%, con los mismos aportes. En el torneo, solo cerca de 2 de cada 10 bots están en positivo.",
-  "tono": "mal"
+  "titulo": "El Fondo tiene su mejor semana del mes, pero sigue abajo",
+  "bajada": "Fondo Abundancia sumó US$ 33 en la semana y todavía pierde US$ 78 en total. El Retiro real sigue US$ 213 detrás del modelo.",
+  "tono": "regular"
  },
  "pruebas": [
   {
    "bot": "Fondo Abundancia",
    "estado": "recuperando",
-   "titular": "Diciembre suma un poco, el total sigue abajo",
-   "por_que": "En diciembre gana US$ 8 (0,65%), pero desde el inicio pierde US$ 78 sobre US$ 1307 puestos. En el mes llegó a tener una peor caída de 8,22%.",
-   "esperanza": "Tiene que recuperar los US$ 78 que le faltan. Los semáforos de acciones y cripto marcan tormenta, aunque son solo informativos, y la próxima rotación es el 1 de enero.",
-   "numero": "-US$ 78 en total"
+   "titular": "Buena semana, con el total todavía en rojo",
+   "por_que": "En la semana sumó US$ 33 (2,72%) y en diciembre va US$ 8 arriba. Desde el inicio puso US$ 1307 y hoy vale US$ 1228.",
+   "esperanza": "Necesita sostener semanas como esta para recuperar los US$ 78. La peor semana del mes restó US$ 28, así que todavía va y viene.",
+   "numero": "+US$ 33 en la semana"
   },
   {
    "bot": "Ganesha",
    "estado": "mal",
-   "titular": "Las últimas 20 operaciones siguen flojas",
-   "por_que": "En las últimas 20, por cada dólar que pierde gana 41 centavos, y en toda su historia 87. En los últimos 30 días hubo una sola operación, que ganó.",
-   "esperanza": "Hay una pista para probar: las monedas muy movedizas concentran las pérdidas. Con tan pocas operaciones, confirmarlo va a llevar tiempo.",
+   "titular": "Sigue perdiendo más de lo que gana",
+   "por_que": "En toda su historia, por cada dólar que pierde gana 87 centavos. En las últimas 20 operaciones medidas fueron apenas 41.",
+   "esperanza": "Se puede probar saltear las monedas muy movedizas. Ojo: ahí está la mayoría de las operaciones, así que el filtro lo haría operar mucho menos.",
    "numero": "-US$ 9,57 sobre lo puesto (-3,74%)"
   },
   {
@@ -40,24 +40,23 @@
   {
    "bot": "Torneo de reglas",
    "estado": "mal",
-   "titular": "Pocos bots en positivo; los rebotes asoman",
-   "por_que": "A 19 días, cerca de 2 de cada 10 bots ganan y el bot promedio vale US$ 983. La mejor regla de la tabla, comprar si la primera hora cae 2% o más, suma 1,57%.",
-   "esperanza": "Los rebotes tienen que sostenerse con más días. Las rupturas casi no operaron (1 operación por bot), así que todavía no se pueden comparar bien.",
-   "numero": "Mejor regla: +1,57% en 19 días"
+   "titular": "La mayoría abajo; los rebotes van adelante",
+   "por_que": "En 19 días de prueba, solo 23 de cada 100 bots están en positivo y el promedio vale US$ 983. La primera regla de la tabla, un rebote, suma 1,57%.",
+   "esperanza": "Los rebotes tienen que aguantar con más días. Las rupturas llevan cerca de 1 operación por bot y todavía no se pueden juzgar.",
+   "numero": "Bot promedio: US$ 983"
   },
   {
    "bot": "Retiro contra el modelo",
    "estado": "mal",
-   "titular": "El modelo sin operar le saca ventaja",
-   "por_que": "El Retiro real vale US$ 2195 y el modelo US$ 2409, con los mismos aportes y fechas. Los datos de hoy no dicen qué explica la diferencia.",
-   "esperanza": "La brecha se achica si lo que tiene el Retiro rinde más que la mezcla del modelo. Falta abrir la diferencia activo por activo para saber dónde nace.",
-   "numero": "-5,69% contra +6,19%"
+   "titular": "US$ 213 detrás de la mezcla que no opera",
+   "por_que": "El Retiro real pierde 5,69% y el modelo gana 6,19%, con los mismos aportes y fechas. Con solo SPY sería 8,93% arriba.",
+   "esperanza": "Para achicar la brecha, lo que tiene el Retiro debe rendir más que el modelo. Todavía no se sabe qué activos explican la diferencia.",
+   "numero": "US$ 2195 contra US$ 2409"
   }
  ],
  "aprendio_hoy": [
-  "En Ganesha, las 126 operaciones en monedas muy movedizas perdieron US$ 74, más que la pérdida total de US$ 46 del historial analizado.",
-  "En el torneo, haber brillado antes no alcanza: dos reglas con AGPU que venían con números altos pierden 12,73% y 17,86% desde que arrancaron.",
-  "Rebotes contra rupturas todavía no es una comparación pareja: las rupturas tienen apenas 1 operación por bot."
+  "Filtrar las monedas muy movedizas en Ganesha no es un ajuste chico: tocaría 126 de las 151 operaciones medidas en conjunto.",
+  "Una buena semana no alcanza para dar vuelta al Fondo: sumó US$ 33 y todavía le faltan US$ 78."
  ],
  "loops": [
   {
@@ -78,7 +77,7 @@
    "estado": "probando",
    "hipotesis": "Las reglas que compran una caída y salen al cierre pueden rendir mejor que las que compran un máximo de 60 días.",
    "prueba": "Comparar el resultado de cada grupo desde que arrancó, mirando también cuántas operaciones junta.",
-   "resultado": "La mejor regla de rebote suma 1,57% con unas 18 operaciones por bot. Las rupturas van entre -0,22% y +0,04% con 1 operación. Falta que las rupturas operen más.",
+   "resultado": "Los tres rebotes de la tabla suman entre 0,71% y 1,57%. Las dos rupturas van entre -0,22% y 0,04%, con cerca de 1 operación por bot. Falta que operen más.",
    "te_importa": "Ayuda a saber qué tipo de regla merece seguir probándose.",
    "cambio_propuesto": "Mantener los dos grupos sin cambios hasta que las rupturas junten más operaciones.",
    "abierto": "2026-12-25",
@@ -90,9 +89,9 @@
    "estado": "probando",
    "hipotesis": "Entrar en monedas cuyo movimiento típico supera el 4% empeora el resultado.",
    "prueba": "Correr con plata de mentira una versión que las saltee y compararla con la actual en las mismas fechas.",
-   "resultado": "En 126 operaciones de ese grupo gana 23 de cada 100, pierde US$ 74 y por cada dólar que pierde gana 76 centavos. Falta probar el filtro hacia adelante.",
-   "te_importa": "Es un dato que se conoce antes de entrar, así que se puede convertir en regla.",
-   "cambio_propuesto": "Crear una variante que no entre cuando el movimiento típico de la moneda supere el 4%.",
+   "resultado": "Ese grupo tiene 126 operaciones, pierde US$ 74 y por cada dólar que pierde gana 76 centavos. Es la mayoría de lo operado y el filtro todavía no se probó hacia adelante.",
+   "te_importa": "Se conoce antes de entrar, así que puede convertirse en regla, pero dejaría muchas menos operaciones para evaluar.",
+   "cambio_propuesto": "Crear una variante que no entre cuando el movimiento típico de la moneda supere el 4%, y contar cuántas operaciones le quedan.",
    "abierto": "2026-12-25",
    "actualizado": "2026-12-25"
   }
@@ -100,24 +99,14 @@
  "cambios_propuestos": [
   {
    "donde": "Ganesha",
-   "cambio": "Probar en paralelo, con plata de mentira, una variante que saltee las monedas con movimiento típico mayor a 4%.",
-   "motivo": "Ese grupo suma 126 operaciones y US$ 74 de pérdida."
-  },
-  {
-   "donde": "Retiro contra el modelo",
-   "cambio": "Agregar al informe cuánto aporta cada activo a la diferencia con el modelo.",
-   "motivo": "La brecha es de US$ 213 y con los datos de hoy no se sabe de dónde sale."
-  },
-  {
-   "donde": "Pescador",
-   "cambio": "Revisar por qué Pescador y Pescador Chico dejaron de actualizarse.",
-   "motivo": "Llevan 25 y 77 días sin datos nuevos."
+   "cambio": "Probar en paralelo, con plata de mentira, una variante que saltee las monedas con movimiento típico mayor al 4%.",
+   "motivo": "Ese grupo pierde US$ 74 en 126 operaciones. Comparar en las mismas fechas muestra si el filtro mejora o solo hace operar menos."
   }
  ],
  "fecha": "2026-12-25",
- "hora": "20:55",
- "edicion": 4,
+ "hora": "21:45",
+ "edicion": 5,
  "sin_novedades": false,
- "chequeado": "2026-12-25 20:55",
+ "chequeado": "2026-12-25 21:45",
  "modelo": "claude-sonnet-5-6"
 }
