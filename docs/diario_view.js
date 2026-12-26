@@ -75,7 +75,7 @@
     var h=document.getElementById("pbSec"); if(!h){ h=document.createElement("div"); h.id="pbSec"; h.className="dv"; h.setAttribute("data-pesos","1"); document.body.appendChild(h); }
     var L=(D&&D.loops)||[], C=(D&&D.cambios_propuestos)||[], n=function(k){return L.filter(function(l){return l.estado===k;}).length;};
     var x='<div class="mast"><h1>Playbook</h1><p>lo que vamos aprendiendo'+(D?' · al '+e(corto(D.fecha)):'')+'</p></div>'
-      +'<div class="pq"><small style="color:'+V+'">Por qué te importa</small><p>Acá no se arriesga plata real. Cada idea se prueba con plata de mentira, se mide y se cambia la regla. Así, vuelta tras vuelta, hasta dar con una que gane de verdad. Recién ahí se piensa en poner plata.</p></div>'
+      +'<div class="pq"><small style="color:'+V+'">Por qué te importa</small><p>Acá no se arriesga plata real. El loop prueba ideas con plata de mentira, mide, decide solo y cambia la regla, vuelta tras vuelta, hasta dar con una que gane de verdad. Pasar algo a plata real lo decidís vos.</p></div>'
       +(D?aviso():'')
       +'<div class="cnt"><div><b style="color:'+A+'">'+n("probando")+'</b><span>probando</span></div><div><b style="color:'+V+'">'+n("confirmado")+'</b><span>confirmados</span></div><div><b style="color:'+R+'">'+n("descartado")+'</b><span>descartados</span></div></div>'
       +'<div class="sec">Loops de aprendizaje</div>'
@@ -83,7 +83,7 @@
           return '<div class="lp" style="border-left-color:'+(COL[l.estado]||N)+'"><div class="ln">'+chip(l.estado)+'<span style="font-size:12.5px;color:var(--muted)">desde el '+e(corto(l.abierto))+'</span></div><h3>'+e(l.titulo)+'</h3>'
             +paso(1,"La idea",l.hipotesis)+paso(2,"Cómo se prueba",l.prueba)+paso(3,"Qué pasó hasta hoy",l.resultado)+paso(4,"Por qué te importa",l.te_importa)
             +(l.cambio_propuesto?'<div class="cam"><small>Cambio que propongo</small><p>'+e(l.cambio_propuesto)+'</p></div>':'')+'</div>';}).join(""):'<p style="color:var(--muted);font-size:15px">Todavía no hay loops abiertos.</p>')
-      +(C.length?'<div class="sec">Cambios propuestos · falta tu OK</div><ul>'+C.map(function(c){return '<li><b>'+e(c.donde)+':</b> '+e(c.cambio)+' <span style="color:var(--muted)">'+e(c.motivo)+'</span></li>';}).join("")+'</ul><button class="btn" data-ir="chat">Charlarlo con Claude</button>':'')
+      +((D&&D.decisiones||[]).length?'<div class="sec">Decisiones del loop · las toma solo</div><ul>'+D.decisiones.map(function(c){return '<li><b>'+e(corto(c.fecha))+' · '+e(c.donde)+':</b> '+e(c.cambio)+' <span style="color:var(--muted)">'+e(c.motivo)+(c.como_se_mide?' Se mide así: '+e(c.como_se_mide):'')+'</span><br><span style="font-size:12.5px;color:'+A+'">'+e(c.estado)+'</span></li>';}).join("")+'</ul>':'')
       +(MD?'<div class="sec">Reglas, decisiones y notas</div>'+reglas():'');
     h.innerHTML=x;
   }
