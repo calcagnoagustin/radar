@@ -1,7 +1,7 @@
 {
  "tapa": {
-  "titulo": "El laboratorio tiene 9 reglas distintas, aún sin resultados",
-  "bajada": "Figuran 10 lanzadas con plata de mentira, pero una está repetida. El torneo, el Fondo Abundancia y el Retiro muestran los mismos números que ayer.",
+  "titulo": "Nueve reglas nuevas en carrera, todavía sin resultados",
+  "bajada": "El laboratorio de acciones ya tiene 9 reglas con plata de mentira. El torneo pierde en promedio, aunque los rebotes siguen apenas arriba.",
   "tono": "regular"
  },
  "pruebas": [
@@ -9,40 +9,16 @@
    "bot": "Fondo Abundancia",
    "estado": "recuperando",
    "titular": "Diciembre apenas arriba, el total en rojo",
-   "por_que": "En diciembre va US$ 7,92 arriba y la última semana sumó US$ 33 (2,72%). En total puso US$ 1307 y hoy vale US$ 1228.",
-   "esperanza": "Tiene que sostener semanas buenas para recuperar los US$ 78; los semáforos siguen en tormenta, aunque son solo informativos.",
+   "por_que": "En diciembre va US$ 7,92 arriba, con US$ 32,50 ganados en la última semana. En total se pusieron US$ 1307 y hoy vale US$ 1228.",
+   "esperanza": "Tiene que sostener semanas buenas para recuperar los US$ 78 que faltan. Los semáforos marcan tormenta, pero son solo informativos.",
    "numero": "-US$ 78 en total"
-  },
-  {
-   "bot": "Ganesha",
-   "estado": "parado",
-   "titular": "Apagado a propósito",
-   "por_que": "Apagado a propósito desde el 1/12/2026, con la evaluación de noviembre.",
-   "esperanza": "",
-   "numero": "Apagado desde el 1/12"
-  },
-  {
-   "bot": "Pescador",
-   "estado": "parado",
-   "titular": "Apagado a propósito",
-   "por_que": "Apagado a propósito desde el 1/12/2026; no se actualiza desde el 30/11.",
-   "esperanza": "",
-   "numero": "Apagado desde el 1/12"
-  },
-  {
-   "bot": "Pescador Chico",
-   "estado": "parado",
-   "titular": "Apagado a propósito",
-   "por_que": "Apagado a propósito por Agus desde el 10/10/2026; no se actualiza desde el 9/10.",
-   "esperanza": "",
-   "numero": "Apagado desde el 10/10"
   },
   {
    "bot": "Torneo de reglas",
    "estado": "mal",
    "titular": "El promedio pierde; los rebotes asoman",
    "por_que": "Tras 19 días, el bot promedio vale US$ 983. Los tres rebotes de la tabla suman entre 0,71% y 1,57%, con datos hasta el 24/12.",
-   "esperanza": "Los rebotes tienen que sostenerse hasta los 60 días; en la otra medición de la tabla dieron entre -6,9% y 0%.",
+   "esperanza": "Los rebotes tienen que sostenerse hasta los 60 días. En la otra medición de la tabla dieron entre -6,9% y 0%, así que todavía no hay que creerles.",
    "numero": "Bot promedio: US$ 983"
   },
   {
@@ -50,29 +26,37 @@
    "estado": "mal",
    "titular": "US$ 213 detrás de la mezcla que no opera",
    "por_que": "El Retiro pierde 5,69% y el modelo gana 6,19%, con los mismos aportes y fechas. Con solo SPY estaría 8,93% arriba.",
-   "esperanza": "Para achicar la distancia tiene que rendir más que el modelo; con estos datos todavía no se sabe por qué quedó atrás.",
+   "esperanza": "Para achicar la distancia tiene que rendir más que el modelo. Con estos datos todavía no se sabe por qué quedó atrás.",
    "numero": "US$ 2195 contra US$ 2409"
   },
   {
    "bot": "Laboratorio de acciones",
    "estado": "bien",
    "titular": "En marcha, todavía sin nada para festejar",
-   "por_que": "Probó 642 reglas y figuran 10 vivas, que son 9 distintas. Las del 25/12 tienen 0 días medidos y las del 26/12 todavía no tienen medición.",
-   "esperanza": "Lo que vale es cómo les vaya desde el lanzamiento: a los 20 días se hace el primer corte.",
-   "numero": "9 reglas distintas, sin resultado"
+   "por_que": "Lleva 642 reglas probadas y tiene 9 vivas. Ninguna muestra todavía un resultado desde que fue lanzada.",
+   "esperanza": "Lo que vale es cómo les vaya de ahora en más: a los 20 días llega el primer corte.",
+   "numero": "9 vivas, sin resultado"
+  },
+  {
+   "bot": "Laboratorio de acciones chicas",
+   "estado": "mal",
+   "titular": "Ninguna regla en carrera",
+   "por_que": "Lleva 363 reglas probadas, hoy no pasó ninguna y no hay reglas vivas.",
+   "esperanza": "Hace falta que alguna pase el filtro y después gane desde su lanzamiento.",
+   "numero": "0 vivas de 363 probadas"
   },
   {
    "bot": "Laboratorio de monedas chicas",
    "estado": "mal",
-   "titular": "Ninguna regla en carrera",
+   "titular": "Todavía no pasa ninguna el filtro",
    "por_que": "Lleva 360 reglas probadas, hoy no pasó ninguna y no hay reglas vivas.",
-   "esperanza": "Hace falta que alguna pase el filtro y después gane desde su lanzamiento; por ahora no hay ninguna.",
+   "esperanza": "Hace falta que alguna pase el filtro y después gane desde su lanzamiento.",
    "numero": "0 vivas de 360 probadas"
   }
  ],
  "aprendio_hoy": [
-  "El laboratorio lanzó la misma regla de tendencia el 25 y el 26/12: contarla dos veces infla la cantidad de ideas en prueba.",
-  "Pasar el filtro de historia todavía no dice si una regla sirve: hay que ver qué hace después de lanzada."
+  "Pasar el filtro de historia no es ganar: las 9 reglas de acciones tienen que demostrarlo desde ahora.",
+  "El filtro dejó pasar 81 reglas de acciones hoy, y ninguna de acciones chicas ni de monedas chicas."
  ],
  "loops": [
   {
@@ -81,9 +65,9 @@
    "estado": "probando",
    "hipotesis": "Algunas reglas que pasaron los dos períodos de historia pueden seguir ganando después de lanzadas.",
    "prueba": "Corte a los 20 días si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, cuenta como descubrimiento.",
-   "resultado": "Hay 9 reglas distintas vivas y ninguna tiene resultado medido todavía. No hay descubrimientos ni cortes.",
+   "resultado": "Hay 9 reglas vivas y ninguna tiene resultado medido todavía. No hay descubrimientos ni cortes.",
    "te_importa": "Muestra si buscar reglas en la historia sirve para algo antes de pensar en plata real.",
-   "cambio_propuesto": "No lanzar una regla idéntica a otra que ya está viva.",
+   "cambio_propuesto": "",
    "abierto": "2026-12-26",
    "actualizado": "2026-12-26"
   },
@@ -93,7 +77,7 @@
    "estado": "probando",
    "hipotesis": "Las reglas que compran una caída y salen al cierre pueden rendir mejor que las que compran un máximo de 60 días.",
    "prueba": "Comparar los dos grupos desde que arrancaron, mirando también cuántas operaciones juntan.",
-   "resultado": "Mismos números que ayer: los tres rebotes suman entre 0,71% y 1,57%, y las dos rupturas van entre -0,22% y 0,04%, con cerca de 1 operación por bot. Faltan 41 días para llegar a 60.",
+   "resultado": "Los tres rebotes suman entre 0,71% y 1,57%, y las dos rupturas van entre -0,22% y 0,04%, con cerca de 1 operación por bot. Faltan 41 días para llegar a 60.",
    "te_importa": "Ayuda a saber qué tipo de regla merece seguir probándose.",
    "cambio_propuesto": "Mantener los dos grupos sin cambios y juzgar a los 60 días.",
    "abierto": "2026-12-25",
@@ -105,51 +89,14 @@
    "estado": "probando",
    "hipotesis": "Un bot que aparece arriba por su resultado anterior puede haber ganado por casualidad.",
    "prueba": "Seguir a los cinco mejores de la tabla en los días nuevos hasta que lleven 60 días.",
-   "resultado": "Siguen dos arriba (META 4,28% y GOOGL 6,29%), dos abajo (AGPU -12,73% y -17,86%) y uno sin cambios (INTC). Todavía no alcanza para decidir.",
+   "resultado": "Hay dos arriba (META 4,28% y GOOGL 6,29%), dos abajo (AGPU -12,73% y -17,86%) y uno sin cambios (INTC). Todavía no alcanza para decidir.",
    "te_importa": "Evita que confíes en una regla solo porque tuvo una buena racha.",
    "cambio_propuesto": "No dar por buena ninguna regla solo por su resultado anterior.",
    "abierto": "2026-12-25",
    "actualizado": "2026-12-26"
-  },
-  {
-   "id": "ganesha_pf_bajo",
-   "titulo": "Ganesha: gana poco por cada dólar que pierde",
-   "estado": "probando",
-   "hipotesis": "La regla de entrada puede haber dejado pasar operaciones flojas. Todavía no se sabe la causa.",
-   "prueba": "Centavos ganados por cada dólar perdido en las últimas 20 operaciones.",
-   "resultado": "En pausa: Ganesha está apagado a propósito desde el 1/12 y no junta operaciones. El último registro da 41 centavos.",
-   "te_importa": "Queda anotado como aprendizaje para no dar por buena esa regla.",
-   "cambio_propuesto": "",
-   "abierto": "2026-12-25",
-   "actualizado": "2026-12-26"
-  },
-  {
-   "id": "ganesha-movedizas",
-   "titulo": "Ganesha: filtrar monedas muy movedizas",
-   "estado": "probando",
-   "hipotesis": "Entrar en monedas cuyo movimiento típico supera el 4% empeora el resultado.",
-   "prueba": "Haría falta comparar hacia adelante una versión con filtro contra la regla original.",
-   "resultado": "En pausa con Ganesha apagado: la idea no se confirmó ni se descartó. La variante mencionada ayer queda sin efecto.",
-   "te_importa": "La pista queda guardada, sin darla por cierta.",
-   "cambio_propuesto": "",
-   "abierto": "2026-12-25",
-   "actualizado": "2026-12-26"
   }
  ],
- "cambios_propuestos": [
-  {
-   "donde": "Laboratorio de acciones",
-   "cambio": "Decidido, falta aplicarlo: sacar la copia del 26/12 (5a9d1a7ba8) de la regla de tendencia con promedio de 200 días, dejar la del 25/12 y bloquear lanzamientos idénticos a una regla viva.",
-   "motivo": "Las dos tienen el mismo texto y los mismos números de historia.",
-   "como_se_mide": "En la próxima edición con el cambio aplicado tiene que haber cero reglas vivas repetidas."
-  },
-  {
-   "donde": "Torneo de reglas",
-   "cambio": "Mantener rebotes y rupturas sin tocar, y no ascender a ningún bot por su resultado anterior.",
-   "motivo": "Van 19 días, las rupturas casi no operaron y los cinco mejores de antes dan resultados mezclados.",
-   "como_se_mide": "A los 60 días, comparar el rendimiento y las operaciones de cada grupo desde que arrancó."
-  }
- ],
+ "cambios_propuestos": [],
  "decisiones": [
   {
    "donde": "Torneo de reglas",
@@ -316,9 +263,9 @@
   }
  ],
  "fecha": "2026-12-26",
- "hora": "00:35",
- "edicion": 7,
+ "hora": "01:28",
+ "edicion": 8,
  "sin_novedades": false,
- "chequeado": "2026-12-26 00:35",
+ "chequeado": "2026-12-26 01:28",
  "modelo": "claude-sonnet-5-6"
 }
