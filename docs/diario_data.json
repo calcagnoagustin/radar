@@ -157,7 +157,7 @@
    "motivo": "Van 19 días, las rupturas casi no operaron y los cinco mejores de antes dan resultados mezclados.",
    "como_se_mide": "A los 60 días, comparar el rendimiento y las operaciones de cada grupo desde que arrancó.",
    "fecha": "2026-12-26",
-   "estado": "decidida, falta aplicarla"
+   "estado": "aplicada"
   },
   {
    "donde": "Laboratorio de acciones",
@@ -165,7 +165,7 @@
    "motivo": "Las dos tienen el mismo texto y los mismos números de historia.",
    "como_se_mide": "En la próxima edición con el cambio aplicado tiene que haber cero reglas vivas repetidas.",
    "fecha": "2026-12-26",
-   "estado": "decidida, falta aplicarla"
+   "estado": "aplicada"
   },
   {
    "donde": "Laboratorio",
