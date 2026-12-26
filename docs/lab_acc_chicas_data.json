@@ -3,9 +3,9 @@
  "datos_hasta": "2026-12-24",
  "acciones": 292,
  "conjunto": 292,
- "probadas_total": 3806,
- "probadas_hoy": 3443,
- "pasaron_hoy": 61,
+ "probadas_total": 4013,
+ "probadas_hoy": 207,
+ "pasaron_hoy": 5,
  "control": {
   "busqueda": {
    "dias": 877,
@@ -51,8 +51,22 @@
      "calmar": 2.625
     }
    },
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "azar",
    "cierre": null
   },
@@ -82,8 +96,22 @@
      "calmar": 2.409
     }
    },
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "azar",
    "cierre": null
   },
@@ -113,8 +141,22 @@
      "calmar": 2.176
     }
    },
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "azar",
    "cierre": null
   },
@@ -144,8 +186,22 @@
      "calmar": 1.933
     }
    },
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "azar",
    "cierre": null
   },
@@ -175,8 +231,22 @@
      "calmar": 1.824
     }
    },
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "azar",
    "cierre": null
   },
@@ -189,8 +259,22 @@
    "estado": "viva",
    "motivo": null,
    "hist": null,
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "sin historia",
    "cierre": null
   },
@@ -203,8 +287,22 @@
    "estado": "viva",
    "motivo": null,
    "hist": null,
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "sin historia",
    "cierre": null
   },
@@ -217,8 +315,22 @@
    "estado": "viva",
    "motivo": null,
    "hist": null,
-   "vivo": null,
-   "control_vivo": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
    "origen": "sin historia",
    "cierre": null
   },
@@ -231,9 +343,178 @@
    "estado": "viva",
    "motivo": null,
    "hist": null,
+   "vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 0,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "origen": "sin historia",
+   "cierre": null
+  },
+  {
+   "id": "cca89ae8a2",
+   "nombre": "Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 8% o más ese día y lo tiene 10 días (hasta 5 acciones chicas a la vez, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "idea": "",
+   "familia": "volumen",
+   "lanzada": "2026-12-26",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 877,
+     "ret": 14.85,
+     "anual": 4.06,
+     "caida": -40.79,
+     "ops": 116,
+     "calmar": 0.1
+    },
+    "control": {
+     "dias": 607,
+     "ret": 86.06,
+     "anual": 29.4,
+     "caida": -27.89,
+     "ops": 119,
+     "calmar": 1.054
+    }
+   },
    "vivo": null,
    "control_vivo": null,
-   "origen": "sin historia",
+   "origen": "azar",
+   "cierre": null
+  },
+  {
+   "id": "187613560e",
+   "nombre": "Volumen que se dispara: compra lo que mueve 5 veces su volumen normal de 20 días y sube 8% o más ese día y lo tiene 3 días (hasta 5 acciones chicas a la vez, salteando las que se mueven más de 6% por día)",
+   "idea": "",
+   "familia": "volumen",
+   "lanzada": "2026-12-26",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 877,
+     "ret": 4.19,
+     "anual": 1.19,
+     "caida": -43.25,
+     "ops": 279,
+     "calmar": 0.027
+    },
+    "control": {
+     "dias": 607,
+     "ret": 61.0,
+     "anual": 21.86,
+     "caida": -21.78,
+     "ops": 248,
+     "calmar": 1.004
+    }
+   },
+   "vivo": null,
+   "control_vivo": null,
+   "origen": "azar",
+   "cierre": null
+  },
+  {
+   "id": "638e335bd8",
+   "nombre": "Las más fuertes: cada 10 días se queda con las que más subieron en 20 días (hasta 10 acciones chicas a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
+   "idea": "",
+   "familia": "momentum",
+   "lanzada": "2026-12-26",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 877,
+     "ret": 69.12,
+     "anual": 16.3,
+     "caida": -39.18,
+     "ops": 356,
+     "calmar": 0.416
+    },
+    "control": {
+     "dias": 607,
+     "ret": 74.53,
+     "anual": 26.01,
+     "caida": -31.15,
+     "ops": 363,
+     "calmar": 0.835
+    }
+   },
+   "vivo": null,
+   "control_vivo": null,
+   "origen": "azar",
+   "cierre": null
+  },
+  {
+   "id": "a422c30de1",
+   "nombre": "Las más fuertes: cada 10 días se queda con las que más subieron en 60 días (hasta 10 acciones chicas a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
+   "idea": "",
+   "familia": "momentum",
+   "lanzada": "2026-12-26",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 877,
+     "ret": 151.77,
+     "anual": 30.38,
+     "caida": -31.27,
+     "ops": 223,
+     "calmar": 0.972
+    },
+    "control": {
+     "dias": 607,
+     "ret": 51.93,
+     "anual": 18.96,
+     "caida": -32.46,
+     "ops": 212,
+     "calmar": 0.584
+    }
+   },
+   "vivo": null,
+   "control_vivo": null,
+   "origen": "azar",
+   "cierre": null
+  },
+  {
+   "id": "edbcccaae1",
+   "nombre": "Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y lo tiene 20 días (hasta 10 acciones chicas a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
+   "idea": "",
+   "familia": "volumen",
+   "lanzada": "2026-12-26",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 877,
+     "ret": 19.67,
+     "anual": 5.3,
+     "caida": -38.87,
+     "ops": 230,
+     "calmar": 0.136
+    },
+    "control": {
+     "dias": 607,
+     "ret": 55.96,
+     "anual": 20.26,
+     "caida": -35.69,
+     "ops": 267,
+     "calmar": 0.568
+    }
+   },
+   "vivo": null,
+   "control_vivo": null,
+   "origen": "azar",
    "cierre": null
   }
  ],
@@ -242,57 +523,33 @@
  "decisiones_hoy": [
   {
    "donde": "Laboratorio de acciones chicas",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 3% o más ese día y lo tiene 20 días (hasta 10 acciones chicas a la vez)",
-   "motivo": "Pasó los dos períodos de historia: 15.27% por año con peor caída de -32.5% (primer tramo) y 46.67% por año con peor caída de -17.78% (segundo tramo).",
+   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 8% o más ese día y lo tiene 10 días (hasta 5 acciones chicas a la vez, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 4.06% por año con peor caída de -40.79% (primer tramo) y 29.4% por año con peor caída de -27.89% (segundo tramo).",
    "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
   },
   {
    "donde": "Laboratorio de acciones chicas",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 8% o más ese día y lo tiene 20 días (hasta 10 acciones chicas a la vez)",
-   "motivo": "Pasó los dos períodos de historia: 27.69% por año con peor caída de -24.14% (primer tramo) y 36.46% por año con peor caída de -15.13% (segundo tramo).",
+   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 5 veces su volumen normal de 20 días y sube 8% o más ese día y lo tiene 3 días (hasta 5 acciones chicas a la vez, salteando las que se mueven más de 6% por día)",
+   "motivo": "Pasó los dos períodos de historia: 1.19% por año con peor caída de -43.25% (primer tramo) y 21.86% por año con peor caída de -21.78% (segundo tramo).",
    "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
   },
   {
    "donde": "Laboratorio de acciones chicas",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 8% o más ese día y lo tiene 20 días (hasta 10 acciones chicas a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
-   "motivo": "Pasó los dos períodos de historia: 18.72% por año con peor caída de -21.97% (primer tramo) y 32.93% por año con peor caída de -15.13% (segundo tramo).",
+   "cambio": "Lancé con plata de mentira: Las más fuertes: cada 10 días se queda con las que más subieron en 20 días (hasta 10 acciones chicas a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
+   "motivo": "Pasó los dos períodos de historia: 16.3% por año con peor caída de -39.18% (primer tramo) y 26.01% por año con peor caída de -31.15% (segundo tramo).",
    "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
   },
   {
    "donde": "Laboratorio de acciones chicas",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 20 días y sube 3% o más ese día y lo tiene 20 días (hasta 10 acciones chicas a la vez)",
-   "motivo": "Pasó los dos períodos de historia: 24.59% por año con peor caída de -31.05% (primer tramo) y 34.9% por año con peor caída de -18.05% (segundo tramo).",
+   "cambio": "Lancé con plata de mentira: Las más fuertes: cada 10 días se queda con las que más subieron en 60 días (hasta 10 acciones chicas a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
+   "motivo": "Pasó los dos períodos de historia: 30.38% por año con peor caída de -31.27% (primer tramo) y 18.96% por año con peor caída de -32.46% (segundo tramo).",
    "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
   },
   {
    "donde": "Laboratorio de acciones chicas",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 8% o más ese día y lo tiene 10 días (hasta 5 acciones chicas a la vez)",
-   "motivo": "Pasó los dos períodos de historia: 14.15% por año con peor caída de -38.87% (primer tramo) y 50.86% por año con peor caída de -27.89% (segundo tramo).",
+   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y lo tiene 20 días (hasta 10 acciones chicas a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
+   "motivo": "Pasó los dos períodos de historia: 5.3% por año con peor caída de -38.87% (primer tramo) y 20.26% por año con peor caída de -35.69% (segundo tramo).",
    "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
-  },
-  {
-   "donde": "Laboratorio de acciones chicas",
-   "cambio": "Lancé con plata de mentira: Noticias: compra lo que tuvo 2 noticias o más en el día y lo tiene 3 días (hasta 5 acciones chicas a la vez)",
-   "motivo": "Señal nueva pedida por Agus. No se pudo probar con historia porque no hay noticias viejas guardadas.",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos abajo de tener todo el conjunto; a los 40 días y 15 operaciones, si gana, pasa a descubrimiento."
-  },
-  {
-   "donde": "Laboratorio de acciones chicas",
-   "cambio": "Lancé con plata de mentira: Noticias: compra lo que tuvo 2 noticias o más en el día y además subió 3% o más y lo tiene 10 días (hasta 5 acciones chicas a la vez)",
-   "motivo": "Señal nueva pedida por Agus. No se pudo probar con historia porque no hay noticias viejas guardadas.",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos abajo de tener todo el conjunto; a los 40 días y 15 operaciones, si gana, pasa a descubrimiento."
-  },
-  {
-   "donde": "Laboratorio de acciones chicas",
-   "cambio": "Lancé con plata de mentira: Noticias: compra lo que tuvo 4 noticias o más en el día y lo tiene 10 días (hasta 5 acciones chicas a la vez)",
-   "motivo": "Señal nueva pedida por Agus. No se pudo probar con historia porque no hay noticias viejas guardadas.",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos abajo de tener todo el conjunto; a los 40 días y 15 operaciones, si gana, pasa a descubrimiento."
-  },
-  {
-   "donde": "Laboratorio de acciones chicas",
-   "cambio": "Lancé con plata de mentira: Noticias: compra lo que tuvo 4 noticias o más en el día y además subió 3% o más y lo tiene 3 días (hasta 5 acciones chicas a la vez)",
-   "motivo": "Señal nueva pedida por Agus. No se pudo probar con historia porque no hay noticias viejas guardadas.",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos abajo de tener todo el conjunto; a los 40 días y 15 operaciones, si gana, pasa a descubrimiento."
   }
  ],
  "aviso": "Son empresas chicas: se mueven mucho, algunas valen centavos y varias pueden quebrar. El conjunto sale de las listas de hoy, así que la historia sale más linda de lo que fue. Solo cuenta lo que pasa después de lanzada cada regla. Comprarlas y venderlas cuesta más, y está descontado. Además del precio, mira el volumen que se dispara, lo recién listado y las noticias del día (las reglas de noticias no tienen historia: se miden solo de acá en adelante).",
