@@ -63,6 +63,34 @@
   function barra(lab,v,max,c){
     return '<div style="font-size:13px;color:'+F+';margin-top:8px">'+lab+'</div><div style="display:flex;align-items:center;gap:10px"><div style="flex:1;height:12px;border-radius:9px;background:rgba(160,175,160,.16);overflow:hidden"><div style="height:100%;width:'+Math.max(2,100*v/max)+'%;background:'+c+';border-radius:9px"></div></div><b class="mono" style="font-size:16px;min-width:74px;text-align:right">'+M(v)+'</b></div>';
   }
+  /* Vencimiento de cuotas entre todas las tarjetas (27/12/2026) */
+  var TC=["#8fb8d9","#e9c765","#c5d98f","#e58f7c","#b79fe0","#7fd1c4"];
+  function K(n){return n>=1e6?M(n):"$ "+Math.round(n/1000).toLocaleString("es-AR")+" mil";}
+  function cuotasCard(card){
+    var c=P.cuotas_tarjetas; if(!c||!c.meses||!c.meses.length) return "";
+    var n=c.meses.length, tot=c.meses.map(function(_,i){return c.series.reduce(function(a,s){return a+s.montos[i];},0);}), mx=Math.max.apply(null,tot)||1;
+    var W=340,H=150,T=22,bw=W/n,g="",lab="";
+    for(var i=0;i<n;i++){
+      var y=T+H;
+      c.series.forEach(function(s,j){var h=H*s.montos[i]/mx; if(h>0){y-=h; g+='<rect x="'+(i*bw+3).toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+(bw-6).toFixed(1)+'" height="'+Math.max(h,1).toFixed(1)+'" fill="'+TC[j%TC.length]+'"/>';}});
+      g+='<text x="'+(i*bw+bw/2).toFixed(1)+'" y="'+(y-5).toFixed(1)+'" font-size="11.5" font-weight="700" fill="currentColor" text-anchor="middle">'+Math.round(tot[i]/1000)+'</text>';
+      lab+='<text x="'+(i*bw+bw/2).toFixed(1)+'" y="'+(T+H+17)+'">'+MES[mi(c.meses[i])]+'</text>';
+    }
+    var ley=c.series.map(function(s,j){return '<span style="white-space:nowrap"><span style="color:'+TC[j%TC.length]+'">&#9632;</span> '+s.tarjeta+'</span>';}).join(" &nbsp; ");
+    var baja="", i2=-1; for(var k=1;k<n;k++){ if(tot[k]<=tot[0]*0.5){i2=k;break;} }
+    if(i2>0) baja=' En '+MESL[mi(c.meses[i2])]+' ya bajan a '+K(tot[i2])+'.';
+    var its=c.items.map(function(x){ var j=0; c.series.forEach(function(s,q){if(s.tarjeta===x.tarjeta)j=q;});
+      return '<div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:9px 0;border-top:1px solid rgba(160,175,160,.14)"><div style="min-width:0"><div style="font-size:14.5px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+x.detalle.replace(/^MERPAGO\*|^NSS\*|^MEP\*|^WWW\./,"")+'</div><div style="font-size:12px;color:'+F+'"><span style="color:'+TC[j%TC.length]+'">&#9632;</span> '+x.tarjeta+(/\d+\/\d+/.test(x.cuota)?' · cuota '+x.cuota:'')+'</div></div>'
+        +'<div style="text-align:right;white-space:nowrap"><b class="mono" style="font-size:15px">'+K(x.monto)+'</b><div style="font-size:12px;color:'+F+'">hasta '+MES[mi(x.hasta)].toLowerCase()+' · faltan '+x.faltan+'</div></div></div>'; }).join("");
+    var S=P.supuestos;
+    return '<div style="'+card+'margin-top:12px;padding:14px 12px 12px"><div style="display:flex;justify-content:space-between;align-items:center;padding:0 4px"><b style="font-size:16px">Cuotas de las tarjetas</b><span style="font-size:9.5px;letter-spacing:.2em;color:'+F+';font-weight:600">VENCIMIENTOS</span></div>'
+      +'<div style="padding:6px 4px 2px"><span class="mono" style="font-size:30px;font-weight:700;color:'+O+'">'+K(tot[0])+'</span> <span style="font-size:13px;color:'+F+'">en '+MESL[mi(c.meses[0])]+'</span><div style="font-size:14px;margin-top:2px">Terminan en <b>'+MESL[mi(c.meses[n-1])]+'</b> si no sumás cuotas nuevas.'+baja+'</div></div>'
+      +'<svg viewBox="0 0 '+W+' '+(T+H+24)+'" style="width:100%;display:block;margin-top:6px">'+g+'<g font-size="12" fill="'+F+'" text-anchor="middle">'+lab+'</g></svg>'
+      +'<div style="font-size:11.5px;color:'+F+';padding:0 4px">Arriba de cada barra: total del mes, en miles de pesos.</div>'
+      +'<div style="font-size:12.5px;font-weight:600;line-height:1.9;padding:6px 4px 4px">'+ley+'</div>'
+      +'<details style="margin-top:6px;padding:0 4px"><summary style="font-size:14px;font-weight:700;color:'+G+';cursor:pointer;padding:6px 0">Ver las '+c.items.length+' compras en cuotas</summary>'+its+'</details>'
+      +'<div style="font-size:12px;line-height:1.5;color:'+F+';margin-top:8px;padding:0 4px">Sale del último resumen de cada tarjeta, sin lo del negocio.'+(S.compras_nuevas_tarjeta>0?' Todavía no están las compras nuevas con la tarjeta de Mercado Pago ('+M(S.compras_nuevas_tarjeta)+' en total): entran cuando cierre ese resumen.':'')+'</div></div>';
+  }
   function render(){
     if(!ensure()) return;
     var s=st+(P?P.actualizado+P.saldo_usd:""); if(s===sig) return; sig=s;
@@ -81,6 +109,7 @@
       +tile(R,"rgba(229,143,124,.07)","Si no entra nada",N(P.cero.meses),"hasta "+P.cero.hasta)
       +tile(G,"rgba(197,217,143,.07)","Con tus números",N(P.real.meses),P.real.meses==null?"no se termina en 18 meses":"hasta "+P.real.hasta)+'</div>'
       +'<div style="'+card+'margin-top:12px;padding:14px 12px 12px"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;padding:0 4px"><b style="font-size:16px">Cómo se va gastando</b><span style="font-size:9.5px;letter-spacing:.2em;color:'+F+';font-weight:600">PROYECCIÓN</span></div>'+grafico()+'</div>'
+      +cuotasCard(card)
       +'<div style="'+card+'margin-top:12px"><div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:16px;text-transform:capitalize">'+MESL[mi(m.mes)]+'</b>'
       +'<span style="font-size:12.5px;font-weight:700;border-radius:99px;padding:5px 11px;background:'+(falta?"rgba(233,199,101,.16);color:#e9c765":"rgba(197,217,143,.16);color:"+G)+'">'+(falta?"te faltan ":"te sobran ")+M(m.falta)+'</span></div>'
       +barra("Entra",m.entra,mx,G)+barra("Sale",m.sale,mx,R)
