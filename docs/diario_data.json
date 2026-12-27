@@ -1,7 +1,7 @@
 {
  "tapa": {
-  "titulo": "Los tres laboratorios ya tienen 32 reglas en carrera",
-  "bajada": "Las acciones chicas y las monedas chicas sumaron sus primeras reglas. Ninguna de las 32 tiene todavía un resultado para juzgar.",
+  "titulo": "Ya hay 43 reglas en los laboratorios, sin resultado todavía",
+  "bajada": "Hoy entraron reglas nuevas en acciones, acciones chicas y monedas chicas. El torneo y el Retiro contra el modelo siguen en rojo.",
   "tono": "regular"
  },
  "pruebas": [
@@ -9,16 +9,16 @@
    "bot": "Fondo Abundancia",
    "estado": "recuperando",
    "titular": "Diciembre apenas arriba, el total en rojo",
-   "por_que": "En diciembre va US$ 7,92 arriba, y su última semana sumó US$ 32,50. En total se pusieron US$ 1307 y hoy vale US$ 1228.",
-   "esperanza": "Tiene que encadenar semanas buenas para recuperar los US$ 78 que faltan.",
+   "por_que": "En diciembre va US$ 7,92 arriba y su última semana sumó US$ 32,50. En total se pusieron US$ 1307 y hoy vale US$ 1228.",
+   "esperanza": "Tiene que encadenar semanas buenas para recuperar los US$ 78 que faltan; la próxima rotación es el 1 de enero.",
    "numero": "-US$ 78 en total"
   },
   {
    "bot": "Torneo de reglas",
    "estado": "mal",
-   "titular": "El promedio pierde; los rebotes siguen apenas arriba",
+   "titular": "El promedio pierde; los rebotes van apenas arriba",
    "por_que": "Tras 19 días, el bot promedio vale US$ 983. Los tres rebotes de la tabla van entre 0,71% y 1,57% arriba, con datos hasta el 24/12.",
-   "esperanza": "Los rebotes tienen que sostenerse hasta los 60 días. En la otra medición de la tabla dieron entre -6,9% y 0%, así que todavía no hay que creerles.",
+   "esperanza": "Los rebotes tienen que sostenerse hasta los 60 días; en la otra medición dieron entre -6,9% y 0%, así que todavía no hay que creerles.",
    "numero": "Bot promedio: US$ 983"
   },
   {
@@ -26,38 +26,37 @@
    "estado": "mal",
    "titular": "US$ 213 detrás de la mezcla que no opera",
    "por_que": "El Retiro pierde 5,69% y el modelo gana 6,19%, con los mismos aportes y fechas. Con solo SPY estaría 8,93% arriba.",
-   "esperanza": "Para achicar la distancia tiene que rendir más que el modelo. Con estos datos todavía no se sabe por qué quedó atrás.",
+   "esperanza": "Para achicar la distancia tiene que rendir más que el modelo; con estos datos todavía no se sabe por qué quedó atrás.",
    "numero": "US$ 2195 contra US$ 2409"
   },
   {
    "bot": "Laboratorio de acciones",
    "estado": "bien",
-   "titular": "Ya son 18 reglas en carrera, sin resultado aún",
-   "por_que": "Lleva 2810 reglas probadas y hoy lanzó nuevas de volumen y de noticias. Ninguna muestra todavía ganancia ni pérdida desde su lanzamiento.",
-   "esperanza": "Lo que vale es cómo les vaya de ahora en más, y a los 20 días llega el primer corte.",
-   "numero": "18 vivas, sin resultado"
+   "titular": "23 reglas en carrera, todavía sin resultado",
+   "por_que": "Lleva 3066 reglas probadas y en las últimas lanzadas hay 3 de tendencia y 2 de ruptura. Ninguna muestra ganancia ni pérdida desde su lanzamiento.",
+   "esperanza": "Vale lo que hagan de ahora en más, y a los 20 días llega el primer corte.",
+   "numero": "23 vivas, sin resultado"
   },
   {
    "bot": "Laboratorio de acciones chicas",
    "estado": "bien",
-   "titular": "Arrancó con 9 reglas",
-   "por_que": "Lleva 3806 reglas probadas. Las vivas son 5 de volumen que se dispara y 4 de noticias, todas lanzadas hoy.",
-   "esperanza": "A los 20 días se corta la que vaya 10 puntos por debajo de tener todo el conjunto. Las de noticias no tienen historia, así que todo está por verse.",
-   "numero": "9 vivas, sin resultado"
+   "titular": "Ya son 14 reglas, con dos de las más fuertes",
+   "por_que": "Lleva 4013 reglas probadas. Las vivas son 8 de volumen que se dispara, 4 de noticias y 2 que compran las que más subieron.",
+   "esperanza": "A los 20 días se corta la que vaya 10 puntos por debajo de tener todo el conjunto.",
+   "numero": "14 vivas, sin resultado"
   },
   {
    "bot": "Laboratorio de monedas chicas",
    "estado": "bien",
-   "titular": "Primeras 5 reglas, todas de volumen",
-   "por_que": "Lleva 3783 reglas probadas y lanzó 5 hoy. Compran monedas cuyo volumen se multiplica y el precio sube ese día.",
-   "esperanza": "Tienen que ganar desde hoy, porque lo que mostraron en la historia no cuenta como resultado.",
-   "numero": "5 vivas, sin resultado"
+   "titular": "Se sumó la primera regla de monedas tranquilas",
+   "por_que": "Lleva 3999 reglas probadas y tiene 6 vivas: 5 de volumen y 1 que se queda con las monedas más calmas.",
+   "esperanza": "Tienen que ganar desde su lanzamiento; la nueva entró con una historia floja y una peor caída de casi 45% en un tramo.",
+   "numero": "6 vivas, sin resultado"
   }
  ],
  "aprendio_hoy": [
-  "Que una regla pase el filtro de historia es solo la entrada: falta ver qué hace después.",
-  "Con más de 10.000 reglas probadas entre los tres laboratorios, alguna puede quedar arriba de pura casualidad.",
-  "Las reglas de noticias no se pudieron probar para atrás: se van a juzgar solo por lo que hagan de ahora en más."
+  "La historia deja pasar reglas muy flojas: una de acciones chicas ganó apenas 1,19% por año en un tramo, con una peor caída de 43%.",
+  "Pasar el filtro no es ganar: ninguna de las 43 reglas tiene todavía un resultado desde su lanzamiento."
  ],
  "loops": [
   {
@@ -66,9 +65,9 @@
    "estado": "probando",
    "hipotesis": "Algunas reglas que pasaron los dos períodos de historia pueden seguir ganando después de lanzadas.",
    "prueba": "Corte a los 20 días si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, cuenta como descubrimiento.",
-   "resultado": "Hay 32 reglas vivas entre los tres laboratorios (18, 9 y 5) y ninguna tiene resultado todavía. No hay descubrimientos ni cortes.",
+   "resultado": "Hay 43 reglas vivas entre los tres laboratorios (23, 14 y 6) y ninguna tiene resultado todavía. No hay descubrimientos ni cortes.",
    "te_importa": "Muestra si buscar reglas en la historia sirve para algo antes de pensar en plata real.",
-   "cambio_propuesto": "",
+   "cambio_propuesto": "Mirar aparte las 5 reglas que ganaron menos de 5% por año en el primer tramo de historia, para ver si rinden peor que el resto.",
    "abierto": "2026-12-26",
    "actualizado": "2026-12-26"
   },
@@ -102,8 +101,8 @@
    "estado": "probando",
    "hipotesis": "Comprar lo que de golpe mueve mucho más que lo normal puede ganarle a tener todo el conjunto.",
    "prueba": "Seguir las reglas de volumen de los tres laboratorios desde su lanzamiento, con corte a los 20 días y revisión a los 40 días y 15 operaciones.",
-   "resultado": "Hay 15 reglas vivas, 5 en cada laboratorio, todas sin resultado todavía.",
-   "te_importa": "Es la misma idea puesta a prueba en acciones, acciones chicas y monedas chicas, así que se puede ver dónde funciona.",
+   "resultado": "Hay 18 reglas vivas (5 en acciones, 8 en acciones chicas y 5 en monedas chicas), todas sin resultado todavía.",
+   "te_importa": "Es la misma idea probada en tres mercados, así que se puede ver dónde funciona.",
    "cambio_propuesto": "",
    "abierto": "2026-12-26",
    "actualizado": "2026-12-26"
@@ -115,7 +114,7 @@
    "hipotesis": "Las acciones con varias noticias en el día pueden seguir subiendo en los días siguientes.",
    "prueba": "Medir las reglas de noticias solo de acá en adelante, contra tener todo el conjunto, a los 20 y a los 40 días.",
    "resultado": "Hay 8 reglas vivas, 4 en acciones y 4 en acciones chicas, sin historia y sin resultado todavía.",
-   "te_importa": "Es una señal nueva que pediste probar, y solo se va a saber si sirve con los días.",
+   "te_importa": "Es una señal nueva y solo se va a saber si sirve con los días.",
    "cambio_propuesto": "",
    "abierto": "2026-12-26",
    "actualizado": "2026-12-26"
@@ -124,12 +123,108 @@
  "cambios_propuestos": [
   {
    "donde": "Los tres laboratorios",
-   "cambio": "Las reglas de volumen y de noticias se leen por grupo y no solo por la mejor de cada una.",
-   "motivo": "Con tantas reglas probadas, una sola ganadora puede ser casualidad.",
-   "como_se_mide": "A los 20 y a los 40 días se cuenta cuántas de cada grupo le ganan a tener todo el conjunto. Si gana menos de la mitad, el grupo no se da por bueno."
+   "cambio": "Cuando haya resultados, mirar en un grupo aparte las 5 reglas que ganaron menos de 5% por año en el primer tramo de historia (2 de acciones chicas y 3 de monedas chicas).",
+   "motivo": "Pasaron el filtro con muy poco margen y sirven para saber si el filtro es demasiado blando.",
+   "como_se_mide": "A los 20 y a los 40 días desde su lanzamiento, cuántas siguen vivas y cuánto ganan frente a tener todo el conjunto, comparadas con las otras reglas con historia de su laboratorio."
   }
  ],
  "decisiones": [
+  {
+   "donde": "Los tres laboratorios",
+   "cambio": "Cuando haya resultados, mirar en un grupo aparte las 5 reglas que ganaron menos de 5% por año en el primer tramo de historia (2 de acciones chicas y 3 de monedas chicas).",
+   "motivo": "Pasaron el filtro con muy poco margen y sirven para saber si el filtro es demasiado blando.",
+   "como_se_mide": "A los 20 y a los 40 días desde su lanzamiento, cuántas siguen vivas y cuánto ganan frente a tener todo el conjunto, comparadas con las otras reglas con historia de su laboratorio.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio de acciones chicas",
+   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y lo tiene 20 días (hasta 10 acciones chicas a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
+   "motivo": "Pasó los dos períodos de historia: 5.3% por año con peor caída de -38.87% (primer tramo) y 20.26% por año con peor caída de -35.69% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio de acciones chicas",
+   "cambio": "Lancé con plata de mentira: Las más fuertes: cada 10 días se queda con las que más subieron en 60 días (hasta 10 acciones chicas a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
+   "motivo": "Pasó los dos períodos de historia: 30.38% por año con peor caída de -31.27% (primer tramo) y 18.96% por año con peor caída de -32.46% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio de acciones chicas",
+   "cambio": "Lancé con plata de mentira: Las más fuertes: cada 10 días se queda con las que más subieron en 20 días (hasta 10 acciones chicas a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
+   "motivo": "Pasó los dos períodos de historia: 16.3% por año con peor caída de -39.18% (primer tramo) y 26.01% por año con peor caída de -31.15% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio de acciones chicas",
+   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 5 veces su volumen normal de 20 días y sube 8% o más ese día y lo tiene 3 días (hasta 5 acciones chicas a la vez, salteando las que se mueven más de 6% por día)",
+   "motivo": "Pasó los dos períodos de historia: 1.19% por año con peor caída de -43.25% (primer tramo) y 21.86% por año con peor caída de -21.78% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio de acciones chicas",
+   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 8% o más ese día y lo tiene 10 días (hasta 5 acciones chicas a la vez, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 4.06% por año con peor caída de -40.79% (primer tramo) y 29.4% por año con peor caída de -27.89% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Ruptura: compra lo que marca el precio más alto de 120 días y sale si baja de su promedio de 50 (hasta 3 acciones a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 200 días)",
+   "motivo": "Pasó los dos períodos de historia: 16.62% por año con peor caída de -33.89% (primer tramo) y 112.82% por año con peor caída de -25.55% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Tendencia: tiene lo que está arriba de su promedio de 100 días mientras ese promedio sube (hasta 10 acciones a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 15.39% por año con peor caída de -29.24% (primer tramo) y 191.64% por año con peor caída de -24.94% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Tendencia: tiene lo que está arriba de su promedio de 200 días mientras ese promedio sube (hasta 5 acciones a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 19.18% por año con peor caída de -29.24% (primer tramo) y 143.72% por año con peor caída de -24.06% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Tendencia: tiene lo que está arriba de su promedio de 100 días mientras ese promedio sube (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 27.2% por año con peor caída de -39.24% (primer tramo) y 241.36% por año con peor caída de -36.18% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio",
+   "cambio": "Lancé con plata de mentira: Ruptura: compra lo que marca el precio más alto de 120 días y sale si baja de su promedio de 50 (hasta 10 acciones a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
+   "motivo": "Pasó los dos períodos de historia: 17.94% por año con peor caída de -24.68% (primer tramo) y 129.99% por año con peor caída de -19.57% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
+  {
+   "donde": "Laboratorio de monedas chicas",
+   "cambio": "Lancé con plata de mentira: Calma: tiene las más tranquilas (movimiento de 60 días) que estén arriba de su promedio de 200 (hasta 10 monedas a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "motivo": "Pasó los dos períodos de historia: 3.77% por año con peor caída de -44.76% (primer tramo) y 3.25% por año con peor caída de -22.45% (segundo tramo).",
+   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
+   "fecha": "2026-12-26",
+   "estado": "aplicada"
+  },
   {
    "donde": "Los tres laboratorios",
    "cambio": "Las reglas de volumen y de noticias se leen por grupo y no solo por la mejor de cada una.",
@@ -273,108 +368,12 @@
    "como_se_mide": "A los 20 días se corta si va 10 puntos abajo de tener todo el conjunto; a los 40 días y 15 operaciones, si gana, pasa a descubrimiento.",
    "fecha": "2026-12-26",
    "estado": "aplicada"
-  },
-  {
-   "donde": "Laboratorio de acciones chicas",
-   "cambio": "Lancé con plata de mentira: Noticias: compra lo que tuvo 2 noticias o más en el día y lo tiene 3 días (hasta 5 acciones chicas a la vez)",
-   "motivo": "Señal nueva pedida por Agus. No se pudo probar con historia porque no hay noticias viejas guardadas.",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos abajo de tener todo el conjunto; a los 40 días y 15 operaciones, si gana, pasa a descubrimiento.",
-   "fecha": "2026-12-26",
-   "estado": "aplicada"
-  },
-  {
-   "donde": "Laboratorio de acciones chicas",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 8% o más ese día y lo tiene 10 días (hasta 5 acciones chicas a la vez)",
-   "motivo": "Pasó los dos períodos de historia: 14.15% por año con peor caída de -38.87% (primer tramo) y 50.86% por año con peor caída de -27.89% (segundo tramo).",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
-   "fecha": "2026-12-26",
-   "estado": "aplicada"
-  },
-  {
-   "donde": "Laboratorio de acciones chicas",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 20 días y sube 3% o más ese día y lo tiene 20 días (hasta 10 acciones chicas a la vez)",
-   "motivo": "Pasó los dos períodos de historia: 24.59% por año con peor caída de -31.05% (primer tramo) y 34.9% por año con peor caída de -18.05% (segundo tramo).",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
-   "fecha": "2026-12-26",
-   "estado": "aplicada"
-  },
-  {
-   "donde": "Laboratorio de acciones chicas",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 8% o más ese día y lo tiene 20 días (hasta 10 acciones chicas a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
-   "motivo": "Pasó los dos períodos de historia: 18.72% por año con peor caída de -21.97% (primer tramo) y 32.93% por año con peor caída de -15.13% (segundo tramo).",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
-   "fecha": "2026-12-26",
-   "estado": "aplicada"
-  },
-  {
-   "donde": "Laboratorio de acciones chicas",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 8% o más ese día y lo tiene 20 días (hasta 10 acciones chicas a la vez)",
-   "motivo": "Pasó los dos períodos de historia: 27.69% por año con peor caída de -24.14% (primer tramo) y 36.46% por año con peor caída de -15.13% (segundo tramo).",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
-   "fecha": "2026-12-26",
-   "estado": "aplicada"
-  },
-  {
-   "donde": "Laboratorio de acciones chicas",
-   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y sube 3% o más ese día y lo tiene 20 días (hasta 10 acciones chicas a la vez)",
-   "motivo": "Pasó los dos períodos de historia: 15.27% por año con peor caída de -32.5% (primer tramo) y 46.67% por año con peor caída de -17.78% (segundo tramo).",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
-   "fecha": "2026-12-26",
-   "estado": "aplicada"
-  },
-  {
-   "donde": "Torneo de reglas",
-   "cambio": "Mantener rebotes y rupturas sin tocar, y no ascender a ningún bot por su resultado anterior.",
-   "motivo": "Van 19 días, las rupturas casi no operaron y los cinco mejores de antes dan resultados mezclados.",
-   "como_se_mide": "A los 60 días, comparar el rendimiento y las operaciones de cada grupo desde que arrancó.",
-   "fecha": "2026-12-26",
-   "estado": "aplicada"
-  },
-  {
-   "donde": "Laboratorio de acciones",
-   "cambio": "Decidido, falta aplicarlo: sacar la copia del 26/12 (5a9d1a7ba8) de la regla de tendencia con promedio de 200 días, dejar la del 25/12 y bloquear lanzamientos idénticos a una regla viva.",
-   "motivo": "Las dos tienen el mismo texto y los mismos números de historia.",
-   "como_se_mide": "En la próxima edición con el cambio aplicado tiene que haber cero reglas vivas repetidas.",
-   "fecha": "2026-12-26",
-   "estado": "aplicada"
-  },
-  {
-   "donde": "Laboratorio",
-   "cambio": "Lancé con plata de mentira: Ruptura: compra lo que marca el precio más alto de 120 días y sale si baja de su promedio de 50 (hasta 3 acciones a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
-   "motivo": "Pasó los dos períodos de historia: 18.74% por año con peor caída de -27.04% (primer tramo) y 116.23% por año con peor caída de -20.62% (segundo tramo).",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
-   "fecha": "2026-12-26",
-   "estado": "aplicada"
-  },
-  {
-   "donde": "Laboratorio",
-   "cambio": "Lancé con plata de mentira: Las más fuertes: cada 21 días se queda con las que más subieron en 120 días (hasta 10 acciones a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
-   "motivo": "Pasó los dos períodos de historia: 21.97% por año con peor caída de -30.06% (primer tramo) y 142.87% por año con peor caída de -24.66% (segundo tramo).",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
-   "fecha": "2026-12-26",
-   "estado": "aplicada"
-  },
-  {
-   "donde": "Laboratorio",
-   "cambio": "Lancé con plata de mentira: Tendencia: tiene lo que está arriba de su promedio de 50 días mientras ese promedio sube (hasta 10 acciones a la vez, solo si el conjunto viene arriba de su promedio de 200 días)",
-   "motivo": "Pasó los dos períodos de historia: 31.68% por año con peor caída de -31.8% (primer tramo) y 220.99% por año con peor caída de -36.46% (segundo tramo).",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
-   "fecha": "2026-12-26",
-   "estado": "aplicada"
-  },
-  {
-   "donde": "Laboratorio",
-   "cambio": "Lancé con plata de mentira: Ruptura: compra lo que marca el precio más alto de 40 días y sale si baja de su promedio de 10 (hasta 5 acciones a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 50 días)",
-   "motivo": "Pasó los dos períodos de historia: 21.01% por año con peor caída de -29.11% (primer tramo) y 153.6% por año con peor caída de -22.94% (segundo tramo).",
-   "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento.",
-   "fecha": "2026-12-26",
-   "estado": "aplicada"
   }
  ],
  "fecha": "2026-12-26",
- "hora": "02:40",
- "edicion": 9,
+ "hora": "21:45",
+ "edicion": 10,
  "sin_novedades": false,
- "chequeado": "2026-12-26 02:40",
+ "chequeado": "2026-12-26 21:45",
  "modelo": "claude-sonnet-5-6"
 }
