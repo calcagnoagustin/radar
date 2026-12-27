@@ -1,27 +1,27 @@
 {
- "fecha": "2026-12-26",
- "datos_hasta": "2026-12-25",
- "acciones": 194,
- "conjunto": 194,
- "probadas_total": 3999,
- "probadas_hoy": 216,
+ "fecha": "2026-12-27",
+ "datos_hasta": "2026-12-26",
+ "acciones": 180,
+ "conjunto": 180,
+ "probadas_total": 4222,
+ "probadas_hoy": 223,
  "pasaron_hoy": 1,
  "control": {
   "busqueda": {
    "dias": 504,
-   "ret": -47.12,
-   "anual": -27.28,
-   "caida": -71.95,
+   "ret": -51.55,
+   "anual": -30.4,
+   "caida": -74.83,
    "ops": 0,
-   "calmar": -0.379
+   "calmar": -0.406
   },
   "control": {
    "dias": 456,
-   "ret": -68.43,
-   "anual": -47.13,
-   "caida": -72.61,
+   "ret": -70.85,
+   "anual": -49.4,
+   "caida": -74.88,
    "ops": 0,
-   "calmar": -0.649
+   "calmar": -0.66
   }
  },
  "vivas": [
@@ -52,7 +52,7 @@
     }
    },
    "vivo": {
-    "dias": 0,
+    "dias": 1,
     "ret": 0.0,
     "anual": 0.0,
     "caida": 0.0,
@@ -60,7 +60,7 @@
     "calmar": 0.0
    },
    "control_vivo": {
-    "dias": 0,
+    "dias": 1,
     "ret": 0.0,
     "anual": 0.0,
     "caida": 0.0,
@@ -97,7 +97,7 @@
     }
    },
    "vivo": {
-    "dias": 0,
+    "dias": 1,
     "ret": 0.0,
     "anual": 0.0,
     "caida": 0.0,
@@ -105,7 +105,7 @@
     "calmar": 0.0
    },
    "control_vivo": {
-    "dias": 0,
+    "dias": 1,
     "ret": 0.0,
     "anual": 0.0,
     "caida": 0.0,
@@ -142,7 +142,7 @@
     }
    },
    "vivo": {
-    "dias": 0,
+    "dias": 1,
     "ret": 0.0,
     "anual": 0.0,
     "caida": 0.0,
@@ -150,7 +150,7 @@
     "calmar": 0.0
    },
    "control_vivo": {
-    "dias": 0,
+    "dias": 1,
     "ret": 0.0,
     "anual": 0.0,
     "caida": 0.0,
@@ -187,7 +187,7 @@
     }
    },
    "vivo": {
-    "dias": 0,
+    "dias": 1,
     "ret": 0.0,
     "anual": 0.0,
     "caida": 0.0,
@@ -195,7 +195,7 @@
     "calmar": 0.0
    },
    "control_vivo": {
-    "dias": 0,
+    "dias": 1,
     "ret": 0.0,
     "anual": 0.0,
     "caida": 0.0,
@@ -232,7 +232,7 @@
     }
    },
    "vivo": {
-    "dias": 0,
+    "dias": 1,
     "ret": 0.0,
     "anual": 0.0,
     "caida": 0.0,
@@ -240,7 +240,7 @@
     "calmar": 0.0
    },
    "control_vivo": {
-    "dias": 0,
+    "dias": 1,
     "ret": 0.0,
     "anual": 0.0,
     "caida": 0.0,
@@ -276,6 +276,51 @@
      "calmar": 0.145
     }
    },
+   "vivo": {
+    "dias": 1,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "control_vivo": {
+    "dias": 1,
+    "ret": 0.0,
+    "anual": 0.0,
+    "caida": 0.0,
+    "ops": 0,
+    "calmar": 0.0
+   },
+   "origen": "azar",
+   "cierre": null
+  },
+  {
+   "id": "ea3b6d2bd6",
+   "nombre": "Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y lo tiene 10 días (hasta 10 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "idea": "",
+   "familia": "volumen",
+   "lanzada": "2026-12-27",
+   "estado": "viva",
+   "motivo": null,
+   "hist": {
+    "busqueda": {
+     "dias": 504,
+     "ret": 4.77,
+     "anual": 2.36,
+     "caida": -10.07,
+     "ops": 34,
+     "calmar": 0.234
+    },
+    "control": {
+     "dias": 456,
+     "ret": 15.68,
+     "anual": 8.38,
+     "caida": -13.4,
+     "ops": 100,
+     "calmar": 0.626
+    }
+   },
    "vivo": null,
    "control_vivo": null,
    "origen": "azar",
@@ -287,8 +332,8 @@
  "decisiones_hoy": [
   {
    "donde": "Laboratorio de monedas chicas",
-   "cambio": "Lancé con plata de mentira: Calma: tiene las más tranquilas (movimiento de 60 días) que estén arriba de su promedio de 200 (hasta 10 monedas a la vez, salteando las que se mueven más de 6% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
-   "motivo": "Pasó los dos períodos de historia: 3.77% por año con peor caída de -44.76% (primer tramo) y 3.25% por año con peor caída de -22.45% (segundo tramo).",
+   "cambio": "Lancé con plata de mentira: Volumen que se dispara: compra lo que mueve 10 veces su volumen normal de 60 días y lo tiene 10 días (hasta 10 monedas a la vez, salteando las que se mueven más de 4% por día, solo si el conjunto viene arriba de su promedio de 100 días)",
+   "motivo": "Pasó los dos períodos de historia: 2.36% por año con peor caída de -10.07% (primer tramo) y 8.38% por año con peor caída de -13.4% (segundo tramo).",
    "como_se_mide": "A los 20 días se corta si va 10 puntos por debajo de tener todo el conjunto. A los 40 días y 15 operaciones, si sigue ganando, es descubrimiento."
   }
  ],
