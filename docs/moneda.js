@@ -32,8 +32,12 @@
       if(!p.classList.contains("pv-ars")&&!p.hasAttribute("data-pvz")){ p.style.setProperty("--pvfs",getComputedStyle(p).fontSize); p.classList.add("pv-ars"); }
       if(p.getAttribute("data-ars")!==c) p.setAttribute("data-ars",c);
       if(enPesos&&!p.hasAttribute("data-pvz")){ p.setAttribute("data-pvz",p.style.getPropertyValue("font-size")||""); p.style.setProperty("font-size","0","important"); }
-      if(enPesos){ var par=p.parentNode, cs=getComputedStyle(par), cab=par.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight), w=p.getBoundingClientRect().width;
-        if(cab>40&&w>cab){ var ef=parseFloat(getComputedStyle(p,"::after").fontSize)||0; if(ef>0) p.style.setProperty("--pvfs",(ef*cab/w*0.97).toFixed(1)+"px"); } }
+      /* 27/12/2026: el ajuste de tamaño se media contra el ancho de la caja, que en un bloque es siempre igual al del padre;
+         con anchos con decimales (iPhone) daba "no entra" en cada pasada y achicaba el importe sin parar. Ahora se mide el texto real. */
+      if(enPesos){ var par=p.parentNode, cab, w;
+        if(getComputedStyle(p).display.indexOf("inline")<0){ cab=p.clientWidth; w=p.scrollWidth; }
+        else { var cs=getComputedStyle(par); cab=par.getBoundingClientRect().width-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-parseFloat(cs.borderLeftWidth)-parseFloat(cs.borderRightWidth); w=p.getBoundingClientRect().width; }
+        if(cab>40&&w>cab+1){ var ef=parseFloat(getComputedStyle(p,"::after").fontSize)||0; if(ef>0) p.style.setProperty("--pvfs",Math.max(11,ef*cab/w*0.97).toFixed(1)+"px"); } }
     });
   }
   function boton(){
