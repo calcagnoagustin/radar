@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T00:20:07Z",
+ "generated": "2026-12-31T00:20:08Z",
  "nota": "solo informativo; nada se aplica automaticamente",
  "metricas": {
   "todo": {
@@ -321,55 +321,55 @@
  "abiertas_ganesha": [],
  "n_trades_consolidados": 151,
  "fondo": {
-  "generated": "2026-12-30T00:20",
+  "generated": "2026-12-31T00:20",
   "modo": "paper",
   "desde": "2026-08-28",
-  "hasta": "2026-12-29",
-  "dias": 124,
+  "hasta": "2026-12-30",
+  "dias": 125,
   "min_dias_evidencia": 90,
   "estado": "medible",
-  "veredicto": "124 dias de muestra. El Fondo le gana a 3 de 4 controles (congelado, btc_100, btc_eth_5050).",
-  "equity": 1238.91,
+  "veredicto": "125 dias de muestra. El Fondo le gana a 3 de 4 controles (congelado, btc_100, btc_eth_5050).",
+  "equity": 1192.81,
   "aportado": 1306.52,
-  "pnl": -67.61,
-  "pnl_pct": -5.17,
+  "pnl": -113.71,
+  "pnl_pct": -8.7,
   "comparativa": {
    "fondo": {
-    "ret_pct": -5.11,
+    "ret_pct": -8.64,
     "max_dd_pct": -22.18,
-    "vol_anual_pct": 33.9,
-    "n": 124
+    "vol_anual_pct": 34.3,
+    "n": 125
    },
    "congelado": {
-    "ret_pct": -35.35,
+    "ret_pct": -33.75,
     "max_dd_pct": -46.5,
     "vol_anual_pct": 46.7,
-    "n": 124
+    "n": 125
    },
    "btc_100": {
-    "ret_pct": -38.24,
+    "ret_pct": -35.77,
     "max_dd_pct": -50.27,
-    "vol_anual_pct": 54.4,
-    "n": 124
+    "vol_anual_pct": 54.6,
+    "n": 125
    },
    "btc_eth_5050": {
-    "ret_pct": -37.65,
+    "ret_pct": -35.21,
     "max_dd_pct": -51.19,
-    "vol_anual_pct": 53.8,
-    "n": 124
+    "vol_anual_pct": 54.0,
+    "n": 125
    },
    "spy_100": {
-    "ret_pct": -4.3,
+    "ret_pct": -5.17,
     "max_dd_pct": -11.62,
     "vol_anual_pct": 19.5,
-    "n": 124
+    "n": 125
    }
   },
   "vs_controles_pp": {
-   "congelado": 30.24,
-   "btc_100": 33.13,
-   "btc_eth_5050": 32.54,
-   "spy_100": -0.81
+   "congelado": 25.11,
+   "btc_100": 27.13,
+   "btc_eth_5050": 26.57,
+   "spy_100": -3.47
   },
   "bloques": {
    "nucleo": {
@@ -479,7 +479,6 @@
   "nota": "auditoria de control: el Fondo se mide contra no hacer nada, no contra cero.",
   "series": {
    "fondo": [
-    1299.24,
     1296.44,
     1340.1,
     1342.38,
@@ -598,10 +597,10 @@
     1228.23,
     1228.23,
     1191.2,
-    1238.91
+    1238.91,
+    1192.81
    ],
    "congelado": [
-    1297.56,
     1297.91,
     1340.3,
     1342.8,
@@ -720,10 +719,10 @@
     865.98,
     865.12,
     862.01,
-    845.42
+    845.42,
+    866.34
    ],
    "btc_100": [
-    1298.86,
     1297.2,
     1363.12,
     1336.12,
@@ -842,10 +841,10 @@
     827.66,
     826.59,
     822.27,
-    806.34
+    806.34,
+    838.63
    ],
    "btc_eth_5050": [
-    1295.79,
     1287.84,
     1351.69,
     1324.39,
@@ -964,10 +963,10 @@
     835.96,
     835.28,
     831.97,
-    814.14
+    814.14,
+    845.9
    ],
    "spy_100": [
-    1292.83,
     1298.57,
     1312.16,
     1307.11,
@@ -1086,11 +1085,11 @@
     1256.26,
     1256.26,
     1253.46,
-    1249.54
+    1249.54,
+    1238.24
    ]
   },
   "dias_lista": [
-   "2026-09-01",
    "2026-09-02",
    "2026-09-03",
    "2026-09-04",
@@ -1209,7 +1208,8 @@
    "2026-12-26",
    "2026-12-27",
    "2026-12-28",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ]
  }
 }
