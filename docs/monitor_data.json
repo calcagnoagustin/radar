@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31 09:25",
+ "generado": "2026-12-31 18:25",
  "cadena": [
   {
    "eslabon": "Energía",
@@ -231,7 +231,7 @@
     "grupo": "Energía",
     "caida_12m": -18,
     "d": "La más tranquila de la cadena.",
-    "precio_ars": 5015
+    "precio_ars": 5000
    },
    {
     "t": "SMH",
@@ -239,7 +239,7 @@
     "grupo": "Datacenters",
     "caida_12m": -40,
     "d": "Canasta de chips; se mueve mucho.",
-    "precio_ars": 15290
+    "precio_ars": 15240
    },
    {
     "t": "URA",
@@ -247,7 +247,7 @@
     "grupo": "Energía",
     "caida_12m": -57,
     "d": "Energía nuclear; la más movida.",
-    "precio_ars": 10330
+    "precio_ars": 10310
    },
    {
     "t": "IGPT",
@@ -342,7 +342,7 @@
   {
    "n": "Vigía (avisa si algo no corrió)",
    "cuando": "todos los días 13:00",
-   "ultima": "2026-12-30 13:00"
+   "ultima": "2026-12-31 13:00"
   }
  ]
 }
