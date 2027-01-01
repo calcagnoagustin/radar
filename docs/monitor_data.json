@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01 09:25",
+ "generado": "2027-01-01 18:25",
  "cadena": [
   {
    "eslabon": "Energía",
@@ -332,7 +332,7 @@
   {
    "n": "Reporte por WhatsApp",
    "cuando": "viernes 12:00",
-   "ultima": "2026-12-25"
+   "ultima": "2027-01-01"
   },
   {
    "n": "Candidatas para la compra del mes",
@@ -342,7 +342,7 @@
   {
    "n": "Vigía (avisa si algo no corrió)",
    "cuando": "todos los días 13:00",
-   "ultima": "2026-12-31 13:00"
+   "ultima": "2027-01-01 13:00"
   }
  ]
 }
