@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:50",
+ "generated_at": "2027-01-01T23:50",
  "modo": "paper",
  "diseno": {
   "modelo": "rotativo",
@@ -9,93 +9,93 @@
  "rotativo": {
   "ranking": [
    {
+    "sym": "XLE",
+    "score": 0.1697,
+    "mes": "2026-12"
+   },
+   {
     "sym": "XLV",
-    "score": 0.1278,
-    "mes": "2026-11"
+    "score": 0.094,
+    "mes": "2026-12"
    },
    {
     "sym": "XLP",
-    "score": 0.1167,
-    "mes": "2026-11"
-   },
-   {
-    "sym": "XLE",
-    "score": 0.0908,
-    "mes": "2026-11"
-   },
-   {
-    "sym": "XLF",
-    "score": 0.0525,
-    "mes": "2026-11"
-   },
-   {
-    "sym": "XLB",
-    "score": 0.0497,
-    "mes": "2026-11"
+    "score": 0.0787,
+    "mes": "2026-12"
    },
    {
     "sym": "VNQ",
-    "score": 0.037,
-    "mes": "2026-11"
-   },
-   {
-    "sym": "XLY",
-    "score": 0.0227,
-    "mes": "2026-11"
+    "score": 0.0456,
+    "mes": "2026-12"
    },
    {
     "sym": "EWU",
-    "score": 0.0206,
-    "mes": "2026-11"
-   },
-   {
-    "sym": "XLU",
-    "score": 0.0102,
-    "mes": "2026-11"
+    "score": 0.0178,
+    "mes": "2026-12"
    },
    {
     "sym": "EWC",
-    "score": -0.0021,
-    "mes": "2026-11"
+    "score": 0.0152,
+    "mes": "2026-12"
    },
    {
-    "sym": "EFA",
-    "score": -0.0064,
-    "mes": "2026-11"
+    "sym": "XLU",
+    "score": 0.0146,
+    "mes": "2026-12"
    },
    {
-    "sym": "IWM",
-    "score": -0.0067,
-    "mes": "2026-11"
+    "sym": "XLF",
+    "score": 0.0129,
+    "mes": "2026-12"
+   },
+   {
+    "sym": "XLB",
+    "score": 0.0102,
+    "mes": "2026-12"
+   },
+   {
+    "sym": "XLY",
+    "score": 0.0092,
+    "mes": "2026-12"
+   },
+   {
+    "sym": "EWJ",
+    "score": 0.0004,
+    "mes": "2026-12"
+   },
+   {
+    "sym": "SPY",
+    "score": -0.0028,
+    "mes": "2026-12"
    }
   ],
   "objetivo": {
+   "XLE": 0.2,
    "XLV": 0.2,
    "XLP": 0.2,
-   "XLE": 0.2,
-   "XLF": 0.2,
-   "XLB": 0.2
+   "VNQ": 0.2,
+   "EWU": 0.2
   },
-  "mes_senal": "2026-11",
-  "fecha": "2026-12-01T15:10"
+  "mes_senal": "2026-12",
+  "fecha": "2027-01-01T15:10"
  },
- "equity": 1208.09,
+ "equity": 1176.37,
  "aportado": 1306.52,
- "pnl": -98.43,
+ "pnl": -130.15,
  "cash_espera": 0.0,
- "caja": 9.0,
+ "caja": 0.0,
  "semaforos": {
   "acciones": "tormenta",
   "cripto": "tormenta",
-  "eval": "2026-12",
+  "eval": "2027-01",
   "informativo": true
  },
  "posiciones": {
   "XLE": {
    "qty": 3.50763262867378,
    "cost": 230.16,
-   "px": 63.735,
-   "val": 223.56,
+   "px": 62.86,
+   "val": 220.49,
    "nombre": "Energia EE.UU."
   },
   "XLV": {
@@ -108,31 +108,26 @@
   "XLP": {
    "qty": 2.8687493649181275,
    "cost": 256.57,
-   "px": 91.25999999999999,
-   "val": 261.8,
+   "px": 87.935,
+   "val": 252.26,
    "nombre": "Consumo basico EE.UU."
   },
-  "XLB": {
-   "qty": 4.675250788150072,
-   "cost": 256.57,
-   "px": 50.980000000000004,
-   "val": 238.34,
-   "nombre": "Materiales EE.UU."
+  "VNQ": {
+   "qty": 2.347693777566014,
+   "cost": 232.61,
+   "px": 99.03,
+   "val": 232.49,
+   "nombre": "Inmobiliario EE.UU."
   },
-  "XLF": {
-   "qty": 4.308121054061506,
-   "cost": 246.01,
-   "px": 54.955,
-   "val": 236.75,
-   "nombre": "Financieras EE.UU."
+  "EWU": {
+   "qty": 4.873026929204829,
+   "cost": 232.61,
+   "px": 47.71,
+   "val": 232.49,
+   "nombre": "Reino Unido"
   }
  },
  "equity_hist": [
-  {
-   "d": "2026-09-03",
-   "eq": 1340.1,
-   "aportado": 1306.52
-  },
   {
    "d": "2026-09-04",
    "eq": 1342.38,
@@ -727,60 +722,14 @@
    "d": "2026-12-31",
    "eq": 1208.09,
    "aportado": 1306.52
+  },
+  {
+   "d": "2027-01-01",
+   "eq": 1176.37,
+   "aportado": 1306.52
   }
  ],
  "eventos": [
-  {
-   "type": "REDISENO",
-   "nota": "09/10/2026 decision Agus: nucleo BTC20/QQQ25/SMH15/PAXG10 rebalanceable, sale ETH, caja 0, semaforos informativos. Backtest: _experimentos/bt_mix_nucleo.py",
-   "ts": 1791557494.7017574,
-   "iso": "2026-10-09T14:51"
-  },
-  {
-   "type": "PAPER_SELL",
-   "sym": "BTC/USDT",
-   "usd": 489.24,
-   "px": 83052.21,
-   "qty": 0.005896598266575356,
-   "ts": 1791557498.3354359,
-   "iso": "2026-10-09T14:51"
-  },
-  {
-   "type": "PAPER_BUY",
-   "sym": "QQQB/USDT",
-   "usd": 347.59,
-   "px": 750.98,
-   "qty": 0.46238464411058783,
-   "ts": 1791557498.6011755,
-   "iso": "2026-10-09T14:51"
-  },
-  {
-   "type": "PAPER_BUY",
-   "sym": "SMHB/USDT",
-   "usd": 208.55,
-   "px": 605.55,
-   "qty": 0.34405907360333843,
-   "ts": 1791557498.8608153,
-   "iso": "2026-10-09T14:51"
-  },
-  {
-   "type": "PAPER_BUY",
-   "sym": "PAXG/USDT",
-   "usd": 139.04,
-   "px": 4182.09,
-   "qty": 0.033212257032648206,
-   "ts": 1791557499.1231358,
-   "iso": "2026-10-09T14:51"
-  },
-  {
-   "type": "PAPER_BUY",
-   "sym": "LITEB/USDT",
-   "usd": 29.06,
-   "px": 1120.28,
-   "qty": 0.025911891056618716,
-   "ts": 1791557499.8991482,
-   "iso": "2026-10-09T14:51"
-  },
   {
    "type": "PAPER_BUY",
    "sym": "AXTIB/USDT",
@@ -1212,8 +1161,95 @@
    ],
    "ts": 1796137836.0220423,
    "iso": "2026-12-01T15:10"
+  },
+  {
+   "type": "PAPER_SELL",
+   "sym": "XLB",
+   "usd": 229.81,
+   "px": 49.18,
+   "qty": 4.675250788150072,
+   "ts": 1798816230.159026,
+   "iso": "2027-01-01T15:10"
+  },
+  {
+   "type": "PAPER_SELL",
+   "sym": "XLF",
+   "usd": 226.41,
+   "px": 52.58,
+   "qty": 4.308121054061506,
+   "ts": 1798816230.159257,
+   "iso": "2027-01-01T15:10"
+  },
+  {
+   "type": "PAPER_BUY",
+   "sym": "VNQ",
+   "usd": 232.61,
+   "px": 99.03,
+   "qty": 2.347693777566014,
+   "ts": 1798816230.4529402,
+   "iso": "2027-01-01T15:10"
+  },
+  {
+   "type": "PAPER_BUY",
+   "sym": "EWU",
+   "usd": 232.61,
+   "px": 47.71,
+   "qty": 4.873026929204829,
+   "ts": 1798816230.7355614,
+   "iso": "2027-01-01T15:10"
+  },
+  {
+   "type": "REBALANCE",
+   "motivo": "mensual",
+   "equity": 1176.83,
+   "antes": {
+    "XLE": 220.49,
+    "XLV": 238.63,
+    "XLP": 252.26,
+    "XLB": 229.93,
+    "XLF": 226.52
+   },
+   "objetivo": {
+    "XLE": 235.37,
+    "XLV": 235.37,
+    "XLP": 235.37,
+    "VNQ": 235.37,
+    "EWU": 235.37
+   },
+   "despues": {
+    "XLE": 220.49,
+    "XLV": 238.63,
+    "XLP": 252.26,
+    "VNQ": 232.49,
+    "EWU": 232.49
+   },
+   "caja": 0.0,
+   "ts": 1798816230.7357433,
+   "iso": "2027-01-01T15:10"
+  },
+  {
+   "type": "MENSUAL_OK",
+   "modelo": "rotativo",
+   "equity": 1176.37,
+   "aportado": 1306.52,
+   "elegidos": [
+    "XLE",
+    "XLV",
+    "XLP",
+    "VNQ",
+    "EWU"
+   ],
+   "top": [
+    "XLE",
+    "XLV",
+    "XLP",
+    "VNQ",
+    "EWU"
+   ],
+   "ts": 1798816230.7371812,
+   "iso": "2027-01-01T15:10"
   }
  ],
- "proxima_rotacion": "1 ene",
+ "proxima_rotacion": "1 feb",
  "politica_pesos": "rotativo top-5 en partes iguales, rebalanceo mensual con banda +-20%; sol/tormenta solo informativo"
 }
