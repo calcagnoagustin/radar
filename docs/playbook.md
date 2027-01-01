@@ -54,6 +54,7 @@ Cada entrada lleva fecha. Lo que está acá manda sobre lo que diga cualquier ar
 - Oro físico (lingotes chicos).
 - 09/10/2026: Oro físico (lingotes chicos) sigue como posibilidad a futuro, pero hoy priorizamos GLD en Inviu por practicidad y liquidez.
 - 25/12/2026: IonQ (IONQ): evaluar como candidata para el fondo de riesgo (Interactive Brokers) por ser una empresa de hardware de cómputo cuántico en etapa temprana.
+- 01/01/2027: IonQ (IONQ): evaluar como candidata para el fondo de riesgo (Interactive Brokers) por ser una empresa de hardware de cómputo cuántico en etapa temprana.
 
 ## Preguntas abiertas
 - ¿Cuándo pasa el Fondo Abundancia a real y con cuánto?
