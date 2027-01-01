@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T00:20:08Z",
+ "generated": "2027-01-01T00:20:08Z",
  "nota": "solo informativo; nada se aplica automaticamente",
  "metricas": {
   "todo": {
@@ -321,55 +321,55 @@
  "abiertas_ganesha": [],
  "n_trades_consolidados": 151,
  "fondo": {
-  "generated": "2026-12-31T00:20",
+  "generated": "2027-01-01T00:20",
   "modo": "paper",
   "desde": "2026-08-28",
-  "hasta": "2026-12-30",
-  "dias": 125,
+  "hasta": "2026-12-31",
+  "dias": 126,
   "min_dias_evidencia": 90,
   "estado": "medible",
-  "veredicto": "125 dias de muestra. El Fondo le gana a 3 de 4 controles (congelado, btc_100, btc_eth_5050).",
-  "equity": 1192.81,
+  "veredicto": "126 dias de muestra. El Fondo le gana a 3 de 4 controles (congelado, btc_100, btc_eth_5050).",
+  "equity": 1208.09,
   "aportado": 1306.52,
-  "pnl": -113.71,
-  "pnl_pct": -8.7,
+  "pnl": -98.43,
+  "pnl_pct": -7.53,
   "comparativa": {
    "fondo": {
-    "ret_pct": -8.64,
+    "ret_pct": -7.47,
     "max_dd_pct": -22.18,
     "vol_anual_pct": 34.3,
-    "n": 125
+    "n": 126
    },
    "congelado": {
-    "ret_pct": -33.75,
+    "ret_pct": -34.5,
     "max_dd_pct": -46.5,
-    "vol_anual_pct": 46.7,
-    "n": 125
+    "vol_anual_pct": 46.6,
+    "n": 126
    },
    "btc_100": {
-    "ret_pct": -35.77,
+    "ret_pct": -36.56,
     "max_dd_pct": -50.27,
-    "vol_anual_pct": 54.6,
-    "n": 125
+    "vol_anual_pct": 54.4,
+    "n": 126
    },
    "btc_eth_5050": {
-    "ret_pct": -35.21,
+    "ret_pct": -35.54,
     "max_dd_pct": -51.19,
-    "vol_anual_pct": 54.0,
-    "n": 125
+    "vol_anual_pct": 53.8,
+    "n": 126
    },
    "spy_100": {
-    "ret_pct": -5.17,
+    "ret_pct": -5.97,
     "max_dd_pct": -11.62,
     "vol_anual_pct": 19.5,
-    "n": 125
+    "n": 126
    }
   },
   "vs_controles_pp": {
-   "congelado": 25.11,
-   "btc_100": 27.13,
-   "btc_eth_5050": 26.57,
-   "spy_100": -3.47
+   "congelado": 27.03,
+   "btc_100": 29.09,
+   "btc_eth_5050": 28.07,
+   "spy_100": -1.5
   },
   "bloques": {
    "nucleo": {
@@ -474,12 +474,19 @@
    {
     "nivel": "aviso",
     "txt": "caja pesa 100.0% contra 0.0% de diseño (+100.0 pp)."
+   },
+   {
+    "nivel": "alerta",
+    "txt": "la corrida mensual de 2027-01 no se ejecuto (last_month_run=2026-12)."
+   },
+   {
+    "nivel": "aviso",
+    "txt": "semaforos evaluados en 2026-12, no en 2027-01."
    }
   ],
   "nota": "auditoria de control: el Fondo se mide contra no hacer nada, no contra cero.",
   "series": {
    "fondo": [
-    1296.44,
     1340.1,
     1342.38,
     1347.66,
@@ -598,10 +605,10 @@
     1228.23,
     1191.2,
     1238.91,
-    1192.81
+    1192.81,
+    1208.09
    ],
    "congelado": [
-    1297.91,
     1340.3,
     1342.8,
     1347.79,
@@ -720,10 +727,10 @@
     865.12,
     862.01,
     845.42,
-    866.34
+    866.34,
+    856.59
    ],
    "btc_100": [
-    1297.2,
     1363.12,
     1336.12,
     1338.99,
@@ -842,10 +849,10 @@
     826.59,
     822.27,
     806.34,
-    838.63
+    838.63,
+    828.28
    ],
    "btc_eth_5050": [
-    1287.84,
     1351.69,
     1324.39,
     1332.37,
@@ -964,10 +971,10 @@
     835.28,
     831.97,
     814.14,
-    845.9
+    845.9,
+    841.64
    ],
    "spy_100": [
-    1298.57,
     1312.16,
     1307.11,
     1307.11,
@@ -1086,11 +1093,11 @@
     1256.26,
     1253.46,
     1249.54,
-    1238.24
+    1238.24,
+    1227.71
    ]
   },
   "dias_lista": [
-   "2026-09-02",
    "2026-09-03",
    "2026-09-04",
    "2026-09-05",
@@ -1209,7 +1216,8 @@
    "2026-12-27",
    "2026-12-28",
    "2026-12-29",
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ]
  }
 }
