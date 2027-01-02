@@ -1,15 +1,15 @@
 {
- "generated_at": "2027-01-01T00:15:02Z",
+ "generated_at": "2027-01-02T00:15:01Z",
  "errores": [],
  "faro": {
-  "dias": 92,
-  "estado": "OFF",
-  "equity": 949.17,
-  "btc_hold": 581.8,
-  "transiciones": 1,
-  "positivos": 1,
+  "dias": 93,
+  "estado": "ON",
+  "equity": 947.27,
+  "btc_hold": 558.21,
+  "transiciones": 2,
+  "positivos": 2,
   "desde": "2026-10-01",
-  "fees": 3.9,
+  "fees": 5.79,
   "ultimas_transiciones": [
    {
     "d": "2026-10-01",
@@ -22,14 +22,20 @@
     "a": "OFF",
     "px": 80888.16,
     "positivos": 1
+   },
+   {
+    "d": "2027-01-01",
+    "a": "ON",
+    "px": 47381.01,
+    "positivos": 2
    }
   ],
   "upside_capture": 15.3,
-  "downside_capture": 12.9,
-  "btc_en_periodos_off_pct": -38.95,
-  "dias_off": 68,
-  "vs_hold_pct": 63.14,
-  "gate": "SIN_COBERTURA (3/6 meses, 1/3 transiciones)",
+  "downside_capture": 12.7,
+  "btc_en_periodos_off_pct": -41.42,
+  "dias_off": 69,
+  "vs_hold_pct": 69.7,
+  "gate": "SIN_COBERTURA (3/6 meses, 2/3 transiciones)",
   "curva": [
    {
     "d": "2026-10-01",
@@ -582,6 +588,12 @@
     "eq": 949.17,
     "btc": 581.8,
     "on": false
+   },
+   {
+    "d": "2027-01-01",
+    "eq": 947.27,
+    "btc": 558.21,
+    "on": true
    }
   ]
  },
@@ -1300,33 +1312,33 @@
   ]
  },
  "positioning": {
-  "hoy_simbolos": 23,
-  "dias_logueados": 92,
+  "hoy_simbolos": 26,
+  "dias_logueados": 93,
   "objetivo_dias": 90,
   "btc": {
-   "d": "2027-01-01",
+   "d": "2027-01-02",
    "sym": "BTC/USDT",
    "funding_8h": [
-    0.0001,
-    0.0001,
-    -2.534e-05
+    6.31e-06,
+    2.312e-05,
+    -6.064e-05
    ],
-   "top_ls_ratio": 2.1821,
-   "global_ls_ratio": 1.9189,
-   "oi_usd": 5732852782.4641
+   "top_ls_ratio": 1.812,
+   "global_ls_ratio": 2.1746,
+   "oi_usd": 5632197996.016177
   },
   "eth": {
-   "d": "2027-01-01",
+   "d": "2027-01-02",
    "sym": "ETH/USDT",
    "funding_8h": [
-    0.0001,
-    2.573e-05,
-    3.392e-05
+    3.871e-05,
+    7.656e-05,
+    -1.773e-05
    ],
-   "top_ls_ratio": 1.9279,
-   "global_ls_ratio": 1.656,
-   "oi_usd": 4400356652.303886
+   "top_ls_ratio": 1.8528,
+   "global_ls_ratio": 1.6961,
+   "oi_usd": 4322045135.540377
   },
-  "estado": "LOGGER (92/90 dias)"
+  "estado": "LOGGER (93/90 dias)"
  }
 }
