@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T00:20:08Z",
+ "generated": "2027-01-02T00:20:09Z",
  "nota": "solo informativo; nada se aplica automaticamente",
  "metricas": {
   "todo": {
@@ -321,80 +321,80 @@
  "abiertas_ganesha": [],
  "n_trades_consolidados": 151,
  "fondo": {
-  "generated": "2027-01-01T00:20",
+  "generated": "2027-01-02T00:20",
   "modo": "paper",
   "desde": "2026-08-28",
-  "hasta": "2026-12-31",
-  "dias": 126,
+  "hasta": "2027-01-01",
+  "dias": 127,
   "min_dias_evidencia": 90,
   "estado": "medible",
-  "veredicto": "126 dias de muestra. El Fondo le gana a 3 de 4 controles (congelado, btc_100, btc_eth_5050).",
-  "equity": 1208.09,
+  "veredicto": "127 dias de muestra. El Fondo le gana a 3 de 4 controles (congelado, btc_100, btc_eth_5050).",
+  "equity": 1176.37,
   "aportado": 1306.52,
-  "pnl": -98.43,
-  "pnl_pct": -7.53,
+  "pnl": -130.15,
+  "pnl_pct": -9.96,
   "comparativa": {
    "fondo": {
-    "ret_pct": -7.47,
+    "ret_pct": -9.9,
     "max_dd_pct": -22.18,
-    "vol_anual_pct": 34.3,
-    "n": 126
+    "vol_anual_pct": 34.4,
+    "n": 127
    },
    "congelado": {
-    "ret_pct": -34.5,
+    "ret_pct": -36.31,
     "max_dd_pct": -46.5,
     "vol_anual_pct": 46.6,
-    "n": 126
+    "n": 127
    },
    "btc_100": {
-    "ret_pct": -36.56,
+    "ret_pct": -39.14,
     "max_dd_pct": -50.27,
-    "vol_anual_pct": 54.4,
-    "n": 126
+    "vol_anual_pct": 54.6,
+    "n": 127
    },
    "btc_eth_5050": {
-    "ret_pct": -35.54,
+    "ret_pct": -37.84,
     "max_dd_pct": -51.19,
-    "vol_anual_pct": 53.8,
-    "n": 126
+    "vol_anual_pct": 53.9,
+    "n": 127
    },
    "spy_100": {
     "ret_pct": -5.97,
     "max_dd_pct": -11.62,
-    "vol_anual_pct": 19.5,
-    "n": 126
+    "vol_anual_pct": 19.4,
+    "n": 127
    }
   },
   "vs_controles_pp": {
-   "congelado": 27.03,
-   "btc_100": 29.09,
-   "btc_eth_5050": 28.07,
-   "spy_100": -1.5
+   "congelado": 26.41,
+   "btc_100": 29.24,
+   "btc_eth_5050": 27.94,
+   "spy_100": -3.93
   },
   "bloques": {
    "nucleo": {
     "val": 0.0,
     "cost": 0.0,
     "pnl": 0.0,
-    "peso_pct": 0.0,
+    "peso_pct": null,
     "objetivo_pct": 70.0,
-    "drift_pp": -70.0
+    "drift_pp": null
    },
    "satelite": {
     "val": 0.0,
     "cost": 0.0,
     "pnl": 0.0,
-    "peso_pct": 0.0,
+    "peso_pct": null,
     "objetivo_pct": 30.0,
-    "drift_pp": -30.0
+    "drift_pp": null
    },
    "caja": {
-    "val": 9.0,
-    "cost": 9.0,
+    "val": 0.0,
+    "cost": 0.0,
     "pnl": 0.0,
-    "peso_pct": 100.0,
+    "peso_pct": null,
     "objetivo_pct": 0.0,
-    "drift_pp": 100.0
+    "drift_pp": null
    }
   },
   "posiciones": [
@@ -423,17 +423,17 @@
     "pnl_pct": null
    },
    {
-    "sym": "XLB",
+    "sym": "VNQ",
     "bloque": "otro",
-    "cost": 256.57,
+    "cost": 232.61,
     "val": null,
     "pnl": null,
     "pnl_pct": null
    },
    {
-    "sym": "XLF",
+    "sym": "EWU",
     "bloque": "otro",
-    "cost": 246.01,
+    "cost": 232.61,
     "val": null,
     "pnl": null,
     "pnl_pct": null
@@ -442,52 +442,37 @@
   "semaforos": {
    "acciones": "tormenta",
    "cripto": "tormenta",
-   "eval": "2026-12",
+   "eval": "2027-01",
    "informativo": true
   },
   "rotacion": {
-   "corridas": 6,
+   "corridas": 7,
    "ult_top": [
+    "XLE",
     "XLV",
     "XLP",
-    "XLE",
-    "XLF",
-    "XLB"
+    "VNQ",
+    "EWU"
    ],
    "entraron": [
-    "XLF"
+    "EWU",
+    "VNQ"
    ],
    "salieron": [
-    "EWY"
+    "XLB",
+    "XLF"
    ],
-   "last_month_run": "2026-12"
+   "last_month_run": "2027-01"
   },
   "checks": [
    {
-    "nivel": "aviso",
-    "txt": "nucleo pesa 0.0% contra 70.0% de diseño (-70.0 pp)."
-   },
-   {
-    "nivel": "aviso",
-    "txt": "satelite pesa 0.0% contra 30.0% de diseño (-30.0 pp)."
-   },
-   {
-    "nivel": "aviso",
-    "txt": "caja pesa 100.0% contra 0.0% de diseño (+100.0 pp)."
-   },
-   {
-    "nivel": "alerta",
-    "txt": "la corrida mensual de 2027-01 no se ejecuto (last_month_run=2026-12)."
-   },
-   {
-    "nivel": "aviso",
-    "txt": "semaforos evaluados en 2026-12, no en 2027-01."
+    "nivel": "ok",
+    "txt": "sin desvios: pesos, semaforos y rotacion en regla."
    }
   ],
   "nota": "auditoria de control: el Fondo se mide contra no hacer nada, no contra cero.",
   "series": {
    "fondo": [
-    1340.1,
     1342.38,
     1347.66,
     1357.69,
@@ -606,10 +591,10 @@
     1191.2,
     1238.91,
     1192.81,
-    1208.09
+    1208.09,
+    1176.37
    ],
    "congelado": [
-    1340.3,
     1342.8,
     1347.79,
     1355.59,
@@ -728,10 +713,10 @@
     862.01,
     845.42,
     866.34,
-    856.59
+    856.59,
+    832.86
    ],
    "btc_100": [
-    1363.12,
     1336.12,
     1338.99,
     1347.54,
@@ -850,10 +835,10 @@
     822.27,
     806.34,
     838.63,
-    828.28
+    828.28,
+    794.7
    ],
    "btc_eth_5050": [
-    1351.69,
     1324.39,
     1332.37,
     1345.77,
@@ -972,10 +957,10 @@
     831.97,
     814.14,
     845.9,
-    841.64
+    841.64,
+    811.67
    ],
    "spy_100": [
-    1312.16,
     1307.11,
     1307.11,
     1307.11,
@@ -1094,11 +1079,11 @@
     1253.46,
     1249.54,
     1238.24,
+    1227.71,
     1227.71
    ]
   },
   "dias_lista": [
-   "2026-09-03",
    "2026-09-04",
    "2026-09-05",
    "2026-09-06",
@@ -1217,7 +1202,8 @@
    "2026-12-28",
    "2026-12-29",
    "2026-12-30",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-01"
   ]
  }
 }
